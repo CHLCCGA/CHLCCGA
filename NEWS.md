@@ -1,82 +1,79 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-11-27 (Europe/Warsaw) · 覆盖 2026-11-24 — 2026-11-27
-> 数据源：21 个站点 · 本期 15 条 · [JSON](news/data/2026-11-27.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-11-30 (Europe/Warsaw) · 覆盖 2026-11-27 — 2026-11-30
+> 数据源：21 个站点 · 本期 17 条 · [JSON](news/data/2026-11-30.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
-
 ## ◆ Warsaw Now
 
-**华沙市政府下令终止宪法法庭外的抗议**
-华沙市政府称，宪法法庭外的示威威胁公共安全，下令结束抗议。
-*Notes From Poland · 2026-11-25 · [原文 →](https://notesfrompoland.com/2026/11/25/warsaw-orders-protest-outside-constitutional-court-to-end/)*
+**法院撤销华沙市长对宪法法庭外抗议的禁令**
+法院认为完全禁止该集会过于“激进”，撤销了华沙市长的禁令。
+*Notes From Poland · 2026-11-27 · [原文 →](https://notesfrompoland.com/2026/11/27/court-overturns-warsaw-mayors-ban-on-protest-outside-constitutional-tribunal/)*
 
+**华沙游行呼吁总统签署堕胎相关法案**
+华沙举行游行，呼吁总统签署堕胎相关法案。
+*Polskie Radio · 2026-11-28 · [原文 →](https://www.polskieradio.pl/395/7784/Artykul/3758088,warsaw-march-calls-on-president-to-sign-abortion-bills)*
 
 ---
 
 ## · Poland Brief
 
-- **波兰拟在东部边境设禁飞区** — 外长称计划在东部边境设禁飞区以便击落俄罗斯导弹，并提出应获准在乌克兰上空击落俄导弹。 (Notes From Poland, 11/25)
-- **政府责令国有银行为宪法法庭提供资金** — 波兰政府责令国有银行为宪法法庭提供资金。 (Polskie Radio, 11/26)
-- **移民局：不再签发临时保护证明** — 移民局（UdSC）提醒：自2026年3月5日起，局长不再签发确认临时保护的证明。 (Urząd do Spraw Cudzoziemców, 11/25)
+- **波兰将继续维持白俄罗斯边境限制** — 波兰将继续维持对白俄罗斯边境的限制措施。 (Polskie Radio, 11/28)
+- **波兰南部霜冻预警，最低或至零下17度** — 波兰气象部门发布霜冻预警，北极冷空气致喀尔巴阡山谷地夜间或降至零下17摄氏度。 (Euronews, 11/29)
+- **总统否决政府的中产减税方案** — 总统否决了政府的中产减税措施，原方案拟靠提高大企业和最高收入者的税收来筹资。 (Notes From Poland, 11/27)
+- **宪法法院宣布将首席法官停职12个月** — 有争议的宪法法院宣布停职首席法官 Bogdan Święczkowski 12个月，他称该决定非法、无法律效力。 (Notes From Poland, 11/27)
+- **NASK OSINT CTF 2026 决出优胜者** — 1280 名注册者中有 149 人晋级决赛，优胜者在华沙的颁奖典礼上领奖。 (NASK, 11/27)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟就消费者保护对 Temu 采取协调行动** — 欧盟委员会与消费者保护合作网络协调行动后，Temu 承诺使多项商业做法符合欧盟消费者保护法，该承诺11月26日获接受。 (European Commission, 11/26)
-- **EES 误判逾期，英国女子被意大利遣返** — 一名英国女子被意大利遣返，原因是 EES 边检系统错误地将她标记为逾期滞留。 (The Local, 11/25)
-- **欧洲之星员工突然罢工，巴黎—伦敦列车停运** — 欧洲之星员工未预先通知即罢工，巴黎—伦敦列车停运，可能还有更多中断。 (Euronews, 11/25)
-- **欧盟峰会在预算与乌克兰援助上出现分歧** — 欧盟领导人在峰会上就预算、国防、农业补贴和乌克兰援助出现分歧。 (Euronews, 11/26)
+- **欧盟2028–2034预算峰会破裂** — 欧盟 2028–2034 预算峰会未能达成协议，各国对保留现有开支还是转向新优先事项分歧明显。 (Euronews, 11/27)
+- **爱沙尼亚将于12月1日关闭俄罗斯边境** — 爱沙尼亚外长称，该国将于 12 月 1 日关闭与俄罗斯的边境。 (Euronews, 11/27)
+- **西班牙大选：人民党与Vox赢得议会多数** — 人民党与极右翼 Vox 合计过半，Feijóo 将出任首相，社工党失去议席。 (Euronews, 11/29)
+- **西班牙的Hernández de Cos将接任欧洲央行行长** — 据外交官向 AFP 透露，Pablo Hernández de Cos 将接替 Christine Lagarde 执掌欧洲央行。 (The Local, 11/27)
 
 ---
 
 ## ◇ Cool Finds
 
-*（本期无）*
+**Ujazdowski 项目空间：Piotr Stechura《Not So Far from Yokohama》** · 11月26日 起
+Piotr Stechura 在 CSW Zamek Ujazdowski 的 Project Room 展出，展期 11月26日–2027年1月10日。
+*CSW Zamek Ujazdowski · 2026-11-30 · [原文 →](https://www.u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-)*
 
+**《Tarcze i cienie》：射击靶展** · 12月3日 起
+展出 20 世纪初至今的射击靶，多来自全球北方国家，按约 180 厘米的真人高度陈列。展期 12月3日–31日。
+*PIK Warszawa · 2026-11-27 · [原文 →](https://pik.warszawa.pl/art/tarcze-i-cienie-wystawa-w-warszawie-bilety/)*
 
 ---
 
 ## ▸ New Spots
 
-**Fryday Burgers：来自阿塞拜疆的汉堡店落户 Chmielna（Chmielna）**
-阿塞拜疆汉堡连锁在波兰的首家店开在 Chmielna，菜单简短，主打土豆面包的经典汉堡。
-*Warsaw Foodie · 2026-11-26 · [原文 →](https://warsawfoodie.pl/2026/11/fryday-burgers-nowa-burgerownia-przy-chmielnej/)*
-
-**YUKI：Piękna 街的日式三明治店（Piękna）**
-位于 Piękna 的日式三明治店，主打用 shokupan 吐司做的法式吐司和 Sando。
-*Warsaw Foodie · 2026-11-25 · [原文 →](https://warsawfoodie.pl/2026/11/yuki-nowe-miejsce-z-japonskimi-kanapkami-przy-pieknej/)*
-
+*（本期无）*
 
 ---
 
 ## ⤷ Upcoming Events
 
-**本周末华沙做什么（11月27–29日）** · 11月27日
-周五、周六在 Kino Wisła 有 Tilda Swinton 的《Bliss #2》（英语，无翻译）；周六 Jethro Tull 在 Arena Ursynów 演出，周五 IRA 在 Stodoła 开唱；11月27–29日 plac Defilad 的 Jarmark Warszawski 每天11:00–22:00。
-*dlastudenta · [原文 →](https://warszawa.dlastudenta.pl/wiadomosci/artykul/weekend-w-warszawie-2729-listopada-2026-tilda-swinton-jethro-tull-i-jarmark-w-wilanowie,161644.html)*
+**国家爱乐《Double Bach》音乐会** · 12月3日
+12月3日 19:00，Wrocławska Orkiestra Barokowa 与独奏家在 Jarosław Thiel 指挥下演出。 · Filharmonia Narodowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/double-bach)*
 
-**Kinoteka 放映《La Gradiva》** · 11月27日
-Kinoteka 11月27日20:00放映《La Gradiva》。 · Kinoteka
-*Kinoteka · [原文 →](https://kinoteka.pl/film/la-gradiva/)*
+**Filharmonia：交响音乐会（Duncan Ward / Alexander Melnikov）** · 12月4日
+12月4日 19:30，Duncan Ward 指挥，Alexander Melnikov 任独奏；12月5日 18:00 另有一场。 · Filharmonia Narodowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-605688084)*
 
-**Kościół św. Jacka 室内参观导览** · 11月28日
-11月28日10:00，Śródmieście 的圣雅各教堂内部导览，费用为自愿捐助。 · Śródmieście
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162333-kosciol-sw-jacka-zwiedzanie-wnetrz-spacer-z-przewodnikiem)*
+**圣诞灯饰季开幕（12月4日起）** · 12月4日
+12月4日起至 2027年2月14日，在 Plac Zamkowy 点灯开幕，另有 Pałac Staszica 3D 投影；页面称所有景点免费。 · Plac Zamkowy
+*PIK Warszawa · [原文 →](https://pik.warszawa.pl/press-room/swiateczne-iluminacje-w-warszawie/)*
 
-**大剧院《Salome》** · 11月28日
-Teatr Wielki 11月28日19:00 上演《Salome》。 · Teatr Wielki
-*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/salome/termin/2026-11-28_19-00/)*
-
-**Golec uOrkiestra 音乐会** · 12月5日
-12月5日19:30，Praga-Północ 举行 Golec uOrkiestra 音乐会。 · Praga-Północ
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162322-koncert-golec-uorkiestra)*
-
+**Ochota 圣尼古拉节活动“O!Choinka 2026”** · 12月6日
+12月6日（周日）15:00，Ochota，活动含儿童、音乐会、市集与工作坊等标签。 · Ochota
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162185-mikolajki-na-ochocie-czas-na-o-choinke-2026)*
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ✅ dlastudenta 周末清单 · ⚠ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ⚠ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ✅ 欧盟委员会新闻稿 · ✅ UdSC 移民局 · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ⚠ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ✅ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ⚠ Teatr Wielki · ⚠ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ European Commission · ⚠ UdSC · ⚠ 中国驻波兰使馆

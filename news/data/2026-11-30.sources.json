@@ -1,0 +1,23 @@
+[
+{"name":"Notes From Poland","status":"ok","note":""},
+{"name":"Warsaw Foodie","status":"warn","note":"窗口内无新条目"},
+{"name":"Usta Magazyn","status":"fail","note":"503"},
+{"name":"Warsaw Insider","status":"warn","note":"窗口内无新条目"},
+{"name":"Polskie Radio","status":"ok","note":""},
+{"name":"waw4free","status":"ok","note":""},
+{"name":"dlastudenta 周末清单","status":"warn","note":"本周清单未发布（最新一篇为 27–29 日，已过期）"},
+{"name":"PIK Warszawa","status":"ok","note":""},
+{"name":"Muzeum Narodowe","status":"ok","note":""},
+{"name":"Zachęta","status":"ok","note":""},
+{"name":"CSW Zamek Ujazdowski","status":"ok","note":""},
+{"name":"Filharmonia Narodowa","status":"ok","note":""},
+{"name":"Teatr Wielki","status":"warn","note":"页面只列到 11 月底，窗口内无场次"},
+{"name":"Kinoteka","status":"warn","note":"仅显示当日排片，未收录"},
+{"name":"NASK","status":"ok","note":""},
+{"name":"IDEAS NCBR","status":"warn","note":"暂无活动"},
+{"name":"The Local","status":"ok","note":""},
+{"name":"Euronews Europe","status":"ok","note":""},
+{"name":"European Commission","status":"warn","note":"窗口内无符合筛选的新闻稿"},
+{"name":"UdSC","status":"warn","note":"窗口内无新条目"},
+{"name":"中国驻波兰使馆","status":"warn","note":"窗口内无新条目"}
+]
