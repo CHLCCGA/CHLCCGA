@@ -1,0 +1,224 @@
+[
+ {
+  "id": "8b4e6da694",
+  "category": "poland_brief",
+  "title_zh": "总统否决放宽堕胎法案",
+  "title_original": "President vetoes bills seeking to liberalise Poland's strict abortion laws",
+  "summary_zh": "总统 Nawrocki 否决了放宽波兰严格堕胎法的法案，称是捍卫未出生儿童的生命权。",
+  "source_name": "Notes From Poland",
+  "source_url": "https://notesfrompoland.com/2026/11/30/president-vetoes-bills-seeking-to-liberalise-polands-strict-abortion-laws/",
+  "published_date": "2026-11-30",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "politics",
+   "veto"
+  ]
+ },
+ {
+  "id": "dc2d7c6b6d",
+  "category": "poland_brief",
+  "title_zh": "总统否决法官任命地位法案",
+  "title_original": "Poland's president vetoes government bill to resolve status of illegitimately appointed judges",
+  "summary_zh": "总统否决政府关于违规任命法官地位的法案，涉及约 3000 名经全国司法委员会任命的法官。",
+  "source_name": "Notes From Poland",
+  "source_url": "https://notesfrompoland.com/2026/12/01/polands-president-vetoes-government-bill-to-resolve-status-of-illegitimately-appointed-judges/",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "politics",
+   "judiciary"
+  ]
+ },
+ {
+  "id": "97af5b3c8d",
+  "category": "poland_brief",
+  "title_zh": "国防部长：北约东翼遭袭将立即支援",
+  "title_original": "Poland to provide immediate support if NATO's eastern flank attacked: defence minister",
+  "summary_zh": "国防部长表示，若北约东翼遭到攻击，波兰将立即提供支援。",
+  "source_name": "Polskie Radio",
+  "source_url": "https://www.polskieradio.pl/395/7784/Artykul/3759018,poland-to-provide-immediate-support-if-natos-eastern-flank-attacked-defence-minister",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "nato",
+   "security"
+  ]
+ },
+ {
+  "id": "af7500eb35",
+  "category": "poland_brief",
+  "title_zh": "移民局：Profil Zaufany 将计划停机",
+  "title_original": "Planned break in access to the Trusted Profile",
+  "summary_zh": "移民局通知，Profil Zaufany、国家节点和电子签名服务将有计划地中断访问。",
+  "source_name": "UdSC",
+  "source_url": "https://www.gov.pl/web/udsc/planowana-przerwa-techniczna-w-dostepie-do-profilu-zaufanego",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "udsc",
+   "egov"
+  ]
+ },
+ {
+  "id": "9a292519ad",
+  "category": "europe_brief",
+  "title_zh": "欧盟就数字旅行系统达成政治协议",
+  "title_original": "Commission welcomes political agreement on an EU Digital Travel system for easier and safer travel",
+  "summary_zh": "欧盟委员会欢迎议会与理事会达成协议，旅客可在进出申根区前提交数字旅行凭证。",
+  "source_name": "European Commission",
+  "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2641",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "schengen",
+   "travel"
+  ]
+ },
+ {
+  "id": "f5472733fe",
+  "category": "europe_brief",
+  "title_zh": "欧委会：塞浦路斯已具备加入申根条件",
+  "title_original": "Commission concludes that Cyprus is ready to fully integrate into the Schengen Area",
+  "summary_zh": "欧委会认定塞浦路斯满足申根条件，下一步由欧盟理事会决定是否取消其内部边境管制。",
+  "source_name": "European Commission",
+  "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2639",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "schengen",
+   "cyprus"
+  ]
+ },
+ {
+  "id": "2b4bf10a85",
+  "category": "europe_brief",
+  "title_zh": "爱沙尼亚无限期关闭对俄全部口岸",
+  "title_original": "Scenes from Estonia's border with Russia as all crossings shut down",
+  "summary_zh": "爱沙尼亚因涉嫌针对其国防工业的破坏活动，无限期关闭五个对俄边境口岸。",
+  "source_name": "Euronews",
+  "source_url": "https://www.euronews.com/2026/12/01/scenes-from-estonias-border-with-russia-as-all-crossings-shut-down",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "border",
+   "estonia"
+  ]
+ },
+ {
+  "id": "67f9ba49fc",
+  "category": "europe_brief",
+  "title_zh": "欧盟对中国混动汽车实施进口限制",
+  "title_original": "EU imposes import restrictions on Chinese hybrid cars",
+  "summary_zh": "欧盟对插电式及其他混合动力汽车进口引入临时配额。",
+  "source_name": "Euronews",
+  "source_url": "https://www.euronews.com/2026/12/01/eu-imposes-import-restrictions-on-chinese-hybrid-cars",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "trade",
+   "china"
+  ]
+ },
+ {
+  "id": "7a361e249b",
+  "category": "warsaw_now",
+  "title_zh": "国家博物馆展出华沙动物园黑猩猩的画作",
+  "title_original": "Poland's National Museum displays painting by chimpanzee from Warsaw Zoo",
+  "summary_zh": "国家博物馆展出华沙动物园一只黑猩猩十年前创作的抽象画《飞翔的蝴蝶》。",
+  "source_name": "Notes From Poland",
+  "source_url": "https://notesfrompoland.com/2026/12/01/polands-national-museum-displays-painting-by-chimpanzee-from-warsaw-zoo/",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": "Muzeum Narodowe",
+  "tags": [
+   "museum"
+  ]
+ },
+ {
+  "id": "200483c635",
+  "category": "warsaw_now",
+  "title_zh": "UNESCO 将波兰平安夜传统列入遗产名录",
+  "title_original": "UNESCO adds Poland, Lithuania and Ukraine's Christmas Eve traditions to heritage list",
+  "summary_zh": "波兰、立陶宛、乌克兰共有的平安夜传统入选 UNESCO 名录，评审称其体现跨文化特质。",
+  "source_name": "Notes From Poland",
+  "source_url": "https://notesfrompoland.com/2026/12/01/unesco-adds-poland-lithuania-and-ukraines-christmas-eve-traditions-to-heritage-list/",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "venue": null,
+  "tags": [
+   "unesco",
+   "christmas"
+  ]
+ },
+ {
+  "id": "a92ece7f05",
+  "category": "new_spots",
+  "title_zh": "Zacna：Ursynów 的冰淇淋与披萨店",
+  "title_original": "Zacna Lodziarnia & Pizzeria – lody i pizza na Ursynowie",
+  "summary_zh": "位于 al. KEN 的店，自制冰淇淋，披萨用长时间发酵的面团。",
+  "source_name": "Warsaw Foodie",
+  "source_url": "https://warsawfoodie.pl/2026/11/zacna-lodziarnia-pizzeria-lody-i-pizza-na-ursynowie/",
+  "published_date": "2026-11-30",
+  "event_date": null,
+  "venue": "Ursynów, al. KEN",
+  "tags": [
+   "pizza",
+   "gelato"
+  ]
+ },
+ {
+  "id": "d7594ca13b",
+  "category": "upcoming_events",
+  "title_zh": "国家爱乐交响音乐会（12月11日）",
+  "title_original": "Koncert symfoniczny",
+  "summary_zh": "国家爱乐 12月11日 19:30 举行交响音乐会，Mikhail Pletnev 指挥并作曲，Steven Isserlis 担任大提琴。",
+  "source_name": "Filharmonia Narodowa",
+  "source_url": "https://filharmonia.pl/repertuar/koncert-symfoniczny-863517805",
+  "published_date": "2026-12-02",
+  "event_date": "2026-12-11",
+  "venue": "Filharmonia Narodowa",
+  "tags": [
+   "concert"
+  ]
+ },
+ {
+  "id": "9a6a3324aa",
+  "category": "upcoming_events",
+  "title_zh": "大剧院芭蕾《Coppélia》首演",
+  "title_original": "Coppélia (premiere)",
+  "summary_zh": "Teatr Wielki 12月6日 18:00 首演三幕芭蕾《Coppélia》，12月内另有多场。",
+  "source_name": "Teatr Wielki",
+  "source_url": "https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-06_18-00/",
+  "published_date": "2026-12-02",
+  "event_date": "2026-12-06",
+  "venue": "Teatr Wielki – Opera Narodowa",
+  "tags": [
+   "ballet",
+   "premiere"
+  ]
+ },
+ {
+  "id": "590c36e124",
+  "category": "upcoming_events",
+  "title_zh": "国家博物馆：侦探与流浪者实地游戏",
+  "title_original": "Najgorsi detektywi i Wędrowcy. Gra terenowa z elementami improwizacji i LARP.",
+  "summary_zh": "国家博物馆 12月12日 17:00 举办结合喜剧、即兴和沉浸式游戏的活动，配合《Bestiariusz》展览。",
+  "source_name": "Muzeum Narodowe",
+  "source_url": "https://mnw.pl/wydarzenia/dawni-mistrzowie-wspolczesni-widzowie-dr-grazyna-bastek-wloskie-weduty-i-kaprysy-xvii-xvii-en/najgorsi-detektywi-i-wedrowcy-gra-terenowa-z-elementami-improwizacji-i-larp-2",
+  "published_date": "2026-12-02",
+  "event_date": "2026-12-12",
+  "venue": "Muzeum Narodowe",
+  "tags": [
+   "museum",
+   "game"
+  ]
+ }
+]

@@ -1,79 +1,73 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-11-30 (Europe/Warsaw) · 覆盖 2026-11-27 — 2026-11-30
-> 数据源：21 个站点 · 本期 17 条 · [JSON](news/data/2026-11-30.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-02 (Europe/Warsaw) · 覆盖 2026-11-29 — 2026-12-02
+> 数据源：21 个站点 · 本期 14 条 · [JSON](news/data/2026-12-02.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
 ## ◆ Warsaw Now
 
-**法院撤销华沙市长对宪法法庭外抗议的禁令**
-法院认为完全禁止该集会过于“激进”，撤销了华沙市长的禁令。
-*Notes From Poland · 2026-11-27 · [原文 →](https://notesfrompoland.com/2026/11/27/court-overturns-warsaw-mayors-ban-on-protest-outside-constitutional-tribunal/)*
+**国家博物馆展出华沙动物园黑猩猩的画作**
+国家博物馆展出华沙动物园一只黑猩猩十年前创作的抽象画《飞翔的蝴蝶》。
+*Notes From Poland · 2026-12-01 · [原文 →](https://notesfrompoland.com/2026/12/01/polands-national-museum-displays-painting-by-chimpanzee-from-warsaw-zoo/)*
 
-**华沙游行呼吁总统签署堕胎相关法案**
-华沙举行游行，呼吁总统签署堕胎相关法案。
-*Polskie Radio · 2026-11-28 · [原文 →](https://www.polskieradio.pl/395/7784/Artykul/3758088,warsaw-march-calls-on-president-to-sign-abortion-bills)*
+**UNESCO 将波兰平安夜传统列入遗产名录**
+波兰、立陶宛、乌克兰共有的平安夜传统入选 UNESCO 名录，评审称其体现跨文化特质。
+*Notes From Poland · 2026-12-01 · [原文 →](https://notesfrompoland.com/2026/12/01/unesco-adds-poland-lithuania-and-ukraines-christmas-eve-traditions-to-heritage-list/)*
+
 
 ---
 
 ## · Poland Brief
 
-- **波兰将继续维持白俄罗斯边境限制** — 波兰将继续维持对白俄罗斯边境的限制措施。 (Polskie Radio, 11/28)
-- **波兰南部霜冻预警，最低或至零下17度** — 波兰气象部门发布霜冻预警，北极冷空气致喀尔巴阡山谷地夜间或降至零下17摄氏度。 (Euronews, 11/29)
-- **总统否决政府的中产减税方案** — 总统否决了政府的中产减税措施，原方案拟靠提高大企业和最高收入者的税收来筹资。 (Notes From Poland, 11/27)
-- **宪法法院宣布将首席法官停职12个月** — 有争议的宪法法院宣布停职首席法官 Bogdan Święczkowski 12个月，他称该决定非法、无法律效力。 (Notes From Poland, 11/27)
-- **NASK OSINT CTF 2026 决出优胜者** — 1280 名注册者中有 149 人晋级决赛，优胜者在华沙的颁奖典礼上领奖。 (NASK, 11/27)
+- **总统否决放宽堕胎法案** — 总统 Nawrocki 否决了放宽波兰严格堕胎法的法案，称是捍卫未出生儿童的生命权。 (Notes From Poland, 11/30)
+- **总统否决法官任命地位法案** — 总统否决政府关于违规任命法官地位的法案，涉及约 3000 名经全国司法委员会任命的法官。 (Notes From Poland, 12/1)
+- **国防部长：北约东翼遭袭将立即支援** — 国防部长表示，若北约东翼遭到攻击，波兰将立即提供支援。 (Polskie Radio, 12/1)
+- **移民局：Profil Zaufany 将计划停机** — 移民局通知，Profil Zaufany、国家节点和电子签名服务将有计划地中断访问。 (UdSC, 12/1)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟2028–2034预算峰会破裂** — 欧盟 2028–2034 预算峰会未能达成协议，各国对保留现有开支还是转向新优先事项分歧明显。 (Euronews, 11/27)
-- **爱沙尼亚将于12月1日关闭俄罗斯边境** — 爱沙尼亚外长称，该国将于 12 月 1 日关闭与俄罗斯的边境。 (Euronews, 11/27)
-- **西班牙大选：人民党与Vox赢得议会多数** — 人民党与极右翼 Vox 合计过半，Feijóo 将出任首相，社工党失去议席。 (Euronews, 11/29)
-- **西班牙的Hernández de Cos将接任欧洲央行行长** — 据外交官向 AFP 透露，Pablo Hernández de Cos 将接替 Christine Lagarde 执掌欧洲央行。 (The Local, 11/27)
+- **欧盟就数字旅行系统达成政治协议** — 欧盟委员会欢迎议会与理事会达成协议，旅客可在进出申根区前提交数字旅行凭证。 (European Commission, 12/1)
+- **欧委会：塞浦路斯已具备加入申根条件** — 欧委会认定塞浦路斯满足申根条件，下一步由欧盟理事会决定是否取消其内部边境管制。 (European Commission, 12/1)
+- **爱沙尼亚无限期关闭对俄全部口岸** — 爱沙尼亚因涉嫌针对其国防工业的破坏活动，无限期关闭五个对俄边境口岸。 (Euronews, 12/1)
+- **欧盟对中国混动汽车实施进口限制** — 欧盟对插电式及其他混合动力汽车进口引入临时配额。 (Euronews, 12/1)
 
 ---
 
 ## ◇ Cool Finds
 
-**Ujazdowski 项目空间：Piotr Stechura《Not So Far from Yokohama》** · 11月26日 起
-Piotr Stechura 在 CSW Zamek Ujazdowski 的 Project Room 展出，展期 11月26日–2027年1月10日。
-*CSW Zamek Ujazdowski · 2026-11-30 · [原文 →](https://www.u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-)*
-
-**《Tarcze i cienie》：射击靶展** · 12月3日 起
-展出 20 世纪初至今的射击靶，多来自全球北方国家，按约 180 厘米的真人高度陈列。展期 12月3日–31日。
-*PIK Warszawa · 2026-11-27 · [原文 →](https://pik.warszawa.pl/art/tarcze-i-cienie-wystawa-w-warszawie-bilety/)*
+*（本期无）*
 
 ---
 
 ## ▸ New Spots
 
-*（本期无）*
+**Zacna：Ursynów 的冰淇淋与披萨店**（Ursynów, al. KEN）
+位于 al. KEN 的店，自制冰淇淋，披萨用长时间发酵的面团。
+*Warsaw Foodie · 2026-11-30 · [原文 →](https://warsawfoodie.pl/2026/11/zacna-lodziarnia-pizzeria-lody-i-pizza-na-ursynowie/)*
+
 
 ---
 
 ## ⤷ Upcoming Events
 
-**国家爱乐《Double Bach》音乐会** · 12月3日
-12月3日 19:00，Wrocławska Orkiestra Barokowa 与独奏家在 Jarosław Thiel 指挥下演出。 · Filharmonia Narodowa
-*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/double-bach)*
+**大剧院芭蕾《Coppélia》首演** · 12月6日
+Teatr Wielki 12月6日 18:00 首演三幕芭蕾《Coppélia》，12月内另有多场。 · Teatr Wielki – Opera Narodowa
+*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-06_18-00/)*
 
-**Filharmonia：交响音乐会（Duncan Ward / Alexander Melnikov）** · 12月4日
-12月4日 19:30，Duncan Ward 指挥，Alexander Melnikov 任独奏；12月5日 18:00 另有一场。 · Filharmonia Narodowa
-*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-605688084)*
+**国家爱乐交响音乐会（12月11日）** · 12月11日
+国家爱乐 12月11日 19:30 举行交响音乐会，Mikhail Pletnev 指挥并作曲，Steven Isserlis 担任大提琴。 · Filharmonia Narodowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-863517805)*
 
-**圣诞灯饰季开幕（12月4日起）** · 12月4日
-12月4日起至 2027年2月14日，在 Plac Zamkowy 点灯开幕，另有 Pałac Staszica 3D 投影；页面称所有景点免费。 · Plac Zamkowy
-*PIK Warszawa · [原文 →](https://pik.warszawa.pl/press-room/swiateczne-iluminacje-w-warszawie/)*
+**国家博物馆：侦探与流浪者实地游戏** · 12月12日
+国家博物馆 12月12日 17:00 举办结合喜剧、即兴和沉浸式游戏的活动，配合《Bestiariusz》展览。 · Muzeum Narodowe
+*Muzeum Narodowe · [原文 →](https://mnw.pl/wydarzenia/dawni-mistrzowie-wspolczesni-widzowie-dr-grazyna-bastek-wloskie-weduty-i-kaprysy-xvii-xvii-en/najgorsi-detektywi-i-wedrowcy-gra-terenowa-z-elementami-improwizacji-i-larp-2)*
 
-**Ochota 圣尼古拉节活动“O!Choinka 2026”** · 12月6日
-12月6日（周日）15:00，Ochota，活动含儿童、音乐会、市集与工作坊等标签。 · Ochota
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162185-mikolajki-na-ochocie-czas-na-o-choinke-2026)*
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ⚠ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ✅ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ⚠ Teatr Wielki · ⚠ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ European Commission · ⚠ UdSC · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ⚠ The Local · ✅ Euronews Europe · ✅ 欧盟委员会新闻稿 · ✅ UdSC 移民局 · ⚠ 中国驻波兰使馆
