@@ -1,73 +1,69 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-12-02 (Europe/Warsaw) · 覆盖 2026-11-29 — 2026-12-02
-> 数据源：21 个站点 · 本期 14 条 · [JSON](news/data/2026-12-02.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-04 (Europe/Warsaw) · 覆盖 2026-12-01 — 2026-12-04
+> 数据源：21 个站点 · 本期 12 条 · [JSON](news/data/2026-12-04.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
 ## ◆ Warsaw Now
 
-**国家博物馆展出华沙动物园黑猩猩的画作**
-国家博物馆展出华沙动物园一只黑猩猩十年前创作的抽象画《飞翔的蝴蝶》。
-*Notes From Poland · 2026-12-01 · [原文 →](https://notesfrompoland.com/2026/12/01/polands-national-museum-displays-painting-by-chimpanzee-from-warsaw-zoo/)*
-
-**UNESCO 将波兰平安夜传统列入遗产名录**
-波兰、立陶宛、乌克兰共有的平安夜传统入选 UNESCO 名录，评审称其体现跨文化特质。
-*Notes From Poland · 2026-12-01 · [原文 →](https://notesfrompoland.com/2026/12/01/unesco-adds-poland-lithuania-and-ukraines-christmas-eve-traditions-to-heritage-list/)*
-
+*（本期无）*
 
 ---
 
 ## · Poland Brief
 
-- **总统否决放宽堕胎法案** — 总统 Nawrocki 否决了放宽波兰严格堕胎法的法案，称是捍卫未出生儿童的生命权。 (Notes From Poland, 11/30)
-- **总统否决法官任命地位法案** — 总统否决政府关于违规任命法官地位的法案，涉及约 3000 名经全国司法委员会任命的法官。 (Notes From Poland, 12/1)
-- **国防部长：北约东翼遭袭将立即支援** — 国防部长表示，若北约东翼遭到攻击，波兰将立即提供支援。 (Polskie Radio, 12/1)
-- **移民局：Profil Zaufany 将计划停机** — 移民局通知，Profil Zaufany、国家节点和电子签名服务将有计划地中断访问。 (UdSC, 12/1)
+- **欧盟再次豁免波兰承担移民重新安置** — 欧盟将波兰继续排除在移民重新安置机制之外，为期一年，理由是波兰仍面临移民压力。 (Notes From Poland, 12/3)
+- **冻雨致路面结冰，图斯克提醒司机与行人当心** — 总理图斯克呼吁司机和行人注意安全，因冻雨使道路变得危险。 (Polskie Radio, 12/3)
+- **NASK新报告：十一月导弹与无人机事件在网上如何发酵** — NASK专家分析十一月导弹和无人机事件相关叙事在波兰网络讨论中的传播，报告名为《Drony w sieci narracji》。 (NASK, 12/2)
+- **波兰安全机构拘留一名涉嫌策划恐袭的14岁少年** — 波兰安全机构拘留了一名涉嫌策划恐怖袭击的14岁嫌疑人。 (Polskie Radio, 12/3)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟就数字旅行系统达成政治协议** — 欧盟委员会欢迎议会与理事会达成协议，旅客可在进出申根区前提交数字旅行凭证。 (European Commission, 12/1)
-- **欧委会：塞浦路斯已具备加入申根条件** — 欧委会认定塞浦路斯满足申根条件，下一步由欧盟理事会决定是否取消其内部边境管制。 (European Commission, 12/1)
-- **爱沙尼亚无限期关闭对俄全部口岸** — 爱沙尼亚因涉嫌针对其国防工业的破坏活动，无限期关闭五个对俄边境口岸。 (Euronews, 12/1)
-- **欧盟对中国混动汽车实施进口限制** — 欧盟对插电式及其他混合动力汽车进口引入临时配额。 (Euronews, 12/1)
+- **欧盟将推出新旅行App，缩短边境排队时间** — 本周达成协议后，欧盟将发布一款免费数字旅行应用，旨在缩短外部边境等候时间并加强安全。 (The Local, 12/2)
+- **欧盟称塞浦路斯已准备好加入申根区** — 欧盟移民事务专员表示塞浦路斯已准备就绪，加入后申根区将扩至30国。 (The Local, 12/1)
+- **欧盟拟取消强制性天然气储备目标** — 欧盟将取消2022年俄乌战争后出台的强制性天然气储备目标。 (Euronews, 12/2)
 
 ---
 
 ## ◇ Cool Finds
 
-*（本期无）*
+**Zachęta新展：Tobias Zielony《如何在黑暗中看见？》** · 11月27日 起
+摄影师Tobias Zielony个展，主题是可见性、排斥与主流社会边缘的生活，展期至2027年2月14日。
+*Zachęta · 2026-12-04 · [原文 →](https://zacheta.art.pl/pl/wystawy/tobias-zielony-jak-widziec-w-ciemnosci)*
+
 
 ---
 
 ## ▸ New Spots
 
-**Zacna：Ursynów 的冰淇淋与披萨店**（Ursynów, al. KEN）
-位于 al. KEN 的店，自制冰淇淋，披萨用长时间发酵的面团。
-*Warsaw Foodie · 2026-11-30 · [原文 →](https://warsawfoodie.pl/2026/11/zacna-lodziarnia-pizzeria-lody-i-pizza-na-ursynowie/)*
-
+*（本期无）*
 
 ---
 
 ## ⤷ Upcoming Events
 
-**大剧院芭蕾《Coppélia》首演** · 12月6日
-Teatr Wielki 12月6日 18:00 首演三幕芭蕾《Coppélia》，12月内另有多场。 · Teatr Wielki – Opera Narodowa
-*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-06_18-00/)*
+**本周末华沙做什么（12月4–6日）** · 12月4日
+周五18:00在Plac Zamkowy点亮圣诞树；周五、周六Dżem在Stodoła演出；周六19:00 Golec uOrkiestra在Praga的圣心大教堂演出圣诞歌曲，据文章称免费入场；周六Ich Troje在COS Torwar。
+*dlastudenta · [原文 →](https://warszawa.dlastudenta.pl/wiadomosci/artykul/co-robic-w-mikolajkowy-weekend-w-warszawie-46-grudnia-2026-jarmarki-lodowiska-i-koledy-na-pradze,161706.html)*
 
-**国家爱乐交响音乐会（12月11日）** · 12月11日
-国家爱乐 12月11日 19:30 举行交响音乐会，Mikhail Pletnev 指挥并作曲，Steven Isserlis 担任大提琴。 · Filharmonia Narodowa
-*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-863517805)*
+**Kinoteka放映《洛奇》上映50周年纪念场** · 12月4日
+12月4日18:00举行1976年影片《Rocky》的上映50周年特别放映。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/rocky-50-rocznica-premiery/)*
 
-**国家博物馆：侦探与流浪者实地游戏** · 12月12日
-国家博物馆 12月12日 17:00 举办结合喜剧、即兴和沉浸式游戏的活动，配合《Bestiariusz》展览。 · Muzeum Narodowe
-*Muzeum Narodowe · [原文 →](https://mnw.pl/wydarzenia/dawni-mistrzowie-wspolczesni-widzowie-dr-grazyna-bastek-wloskie-weduty-i-kaprysy-xvii-xvii-en/najgorsi-detektywi-i-wedrowcy-gra-terenowa-z-elementami-improwizacji-i-larp-2)*
+**圣诞灯饰季：12月4日起全城点亮至2月14日** · 12月4日
+12月4日在Plac Zamkowy点灯后，灯饰展至2027年2月14日，含互动装置、灯光迷宫和Pałac Staszica新3D投影，据页面称免费。 · 华沙市区
+*PIK Warszawa · [原文 →](https://pik.warszawa.pl/polecane/swiateczne-iluminacje-w-warszawie/)*
+
+**Serge Tisseron大师讲座：人类与被模拟的人** · 12月10日
+12月10日18:00在Mokotów举行，Serge Tisseron博士的大师讲座。 · Mokotów
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162127-istota-ludzka-a-czlowiek-symulowany-dialog-bez-kompromisow-dr-serge-tisseron-wyklad-mistrzowski)*
 
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ⚠ The Local · ✅ Euronews Europe · ✅ 欧盟委员会新闻稿 · ✅ UdSC 移民局 · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ⚠ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ✅ dlastudenta 周末清单 · ✅ PIK Warszawa · ⚠ Muzeum Narodowe · ✅ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ 欧盟委员会新闻稿 · ✅ UdSC 移民局 · ⚠ 中国驻波兰使馆
