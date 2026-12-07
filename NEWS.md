@@ -1,69 +1,81 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-12-04 (Europe/Warsaw) · 覆盖 2026-12-01 — 2026-12-04
-> 数据源：21 个站点 · 本期 12 条 · [JSON](news/data/2026-12-04.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-07 (Europe/Warsaw) · 覆盖 2026-12-04 — 2026-12-07
+> 数据源：21 个站点 · 本期 16 条 · [JSON](news/data/2026-12-07.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
 ## ◆ Warsaw Now
 
-*（本期无）*
+**华沙订购170辆可改装为伤员转运的特种公交**
+华沙正订购170辆经特殊改装的公交车，危机时可转为伤员后送车辆。
+*Polskie Radio · 2026-12-05 · [原文 →](https://www.polskieradio.pl/395/7789/Artykul/3760415,warsaw-orders-special-buses-to-evacuate-casualties-in-times-of-crisis)*
+
+**华沙新一季圣诞灯饰点亮**
+新灯饰以城市传说和历史名人为灵感，含 Basilisk、Stone Bear、Golden Duck 等造型，12月4日 18:00 在 Castle Square 举行点灯仪式，展出至2月14日，免费。
+*Warsaw Insider · 2026-12-04 · [原文 →](https://warsawinsider.pl/warsaw-lights-up-for-christmas/)*
 
 ---
 
 ## · Poland Brief
 
-- **欧盟再次豁免波兰承担移民重新安置** — 欧盟将波兰继续排除在移民重新安置机制之外，为期一年，理由是波兰仍面临移民压力。 (Notes From Poland, 12/3)
-- **冻雨致路面结冰，图斯克提醒司机与行人当心** — 总理图斯克呼吁司机和行人注意安全，因冻雨使道路变得危险。 (Polskie Radio, 12/3)
-- **NASK新报告：十一月导弹与无人机事件在网上如何发酵** — NASK专家分析十一月导弹和无人机事件相关叙事在波兰网络讨论中的传播，报告名为《Drony w sieci narracji》。 (NASK, 12/2)
-- **波兰安全机构拘留一名涉嫌策划恐袭的14岁少年** — 波兰安全机构拘留了一名涉嫌策划恐怖袭击的14岁嫌疑人。 (Polskie Radio, 12/3)
+- **欧盟2027年继续免除波兰接收移民** — 波兰2027年无需接收被重新安置的移民，也无需向团结基金出资。 (Euronews, 12/4)
+- **波兰下院通过2027年预算** — 下院通过2027年预算，目标经济增长3%、平均通胀2.8%。 (Polskie Radio, 12/4)
+- **特朗普：波兰可自行决定是否击落俄导弹** — 特朗普表示，是否在乌克兰上空击落俄罗斯导弹由相关国家自行决定。 (Euronews, 12/4)
+- **NASK解读后量子密码学** — Prof. Mirosław Kutyłowski谈AI与量子计算已成现实的威胁，以及波兰应如何准备。 (NASK, 12/4)
+- **波兰战机拦截波罗的海上空俄侦察机** — 国防部长称俄Il-20侦察机未侵入波兰领空，但对其他飞机构成风险。 (Euronews, 12/6)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟将推出新旅行App，缩短边境排队时间** — 本周达成协议后，欧盟将发布一款免费数字旅行应用，旨在缩短外部边境等候时间并加强安全。 (The Local, 12/2)
-- **欧盟称塞浦路斯已准备好加入申根区** — 欧盟移民事务专员表示塞浦路斯已准备就绪，加入后申根区将扩至30国。 (The Local, 12/1)
-- **欧盟拟取消强制性天然气储备目标** — 欧盟将取消2022年俄乌战争后出台的强制性天然气储备目标。 (Euronews, 12/2)
+- **欧盟同意简化跨国迁移车辆登记手续** — 欧盟新措施旨在简化在成员国间搬迁者的车辆登记，但定期车检规则将有变化。 (The Local, 12/4)
+- **欧盟拟自1月1日起禁止俄罗斯LNG** — 欧盟计划自1月1日起禁止进口俄罗斯液化天然气，有政治策略师称其为“历史性时刻”。 (Euronews, 12/4)
 
 ---
 
 ## ◇ Cool Finds
 
-**Zachęta新展：Tobias Zielony《如何在黑暗中看见？》** · 11月27日 起
-摄影师Tobias Zielony个展，主题是可见性、排斥与主流社会边缘的生活，展期至2027年2月14日。
-*Zachęta · 2026-12-04 · [原文 →](https://zacheta.art.pl/pl/wystawy/tobias-zielony-jak-widziec-w-ciemnosci)*
-
+*（本期无）*
 
 ---
 
 ## ▸ New Spots
 
-*（本期无）*
+**Doenji Korean Food：Wola 新开韩餐馆**（Wola, ul. Kaczej）
+位于 Wola 的 ul. Kaczej，9月下旬开业，前身是 Górczewska 街的餐车，经营四年；菜单有 tteokbokki、mandu、薯条和汤。
+*Warsaw Foodie · 2026-12-04 · [原文 →](https://warsawfoodie.pl/2026/12/doenji-korean-food-nowa-koreanska-restauracja-na-woli/)*
 
 ---
 
 ## ⤷ Upcoming Events
 
-**本周末华沙做什么（12月4–6日）** · 12月4日
-周五18:00在Plac Zamkowy点亮圣诞树；周五、周六Dżem在Stodoła演出；周六19:00 Golec uOrkiestra在Praga的圣心大教堂演出圣诞歌曲，据文章称免费入场；周六Ich Troje在COS Torwar。
-*dlastudenta · [原文 →](https://warszawa.dlastudenta.pl/wiadomosci/artykul/co-robic-w-mikolajkowy-weekend-w-warszawie-46-grudnia-2026-jarmarki-lodowiska-i-koledy-na-pradze,161706.html)*
+**Kinoteka：TEDE纪录片《Forever Rap》特别场及见面会** · 12月7日
+12月7日在 Kinoteka 放映纪录片《Forever Rap》，并设与 TEDE 的见面环节。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/tede-forever-rap-spotkanie-z-tede/)*
 
-**Kinoteka放映《洛奇》上映50周年纪念场** · 12月4日
-12月4日18:00举行1976年影片《Rocky》的上映50周年特别放映。 · Kinoteka
-*Kinoteka · [原文 →](https://kinoteka.pl/film/rocky-50-rocznica-premiery/)*
+**威尔第歌剧《福斯塔夫》** · 12月10日
+12月10日（周四）19:00 在 Sala Moniuszki 上演，三幕歌剧，意大利语演唱、配波兰语字幕。 · Teatr Wielki – Opera Narodowa, Sala Moniuszki
+*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-10_19-00/)*
 
-**圣诞灯饰季：12月4日起全城点亮至2月14日** · 12月4日
-12月4日在Plac Zamkowy点灯后，灯饰展至2027年2月14日，含互动装置、灯光迷宫和Pałac Staszica新3D投影，据页面称免费。 · 华沙市区
-*PIK Warszawa · [原文 →](https://pik.warszawa.pl/polecane/swiateczne-iluminacje-w-warszawie/)*
+**Zachęta 研讨会：与 Susan Hiller 一起探索非凡** · 12月10日
+12月10日 16:00 举行的一日研讨会，配合 Susan Hiller 展览。 · Zachęta
+*Zachęta · [原文 →](https://zacheta.art.pl/pl/kalendarz/zarchiwum-x-przywolujac-imapujac-niezwykle-zsusan-hiller)*
 
-**Serge Tisseron大师讲座：人类与被模拟的人** · 12月10日
-12月10日18:00在Mokotów举行，Serge Tisseron博士的大师讲座。 · Mokotów
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162127-istota-ludzka-a-czlowiek-symulowany-dialog-bez-kompromisow-dr-serge-tisseron-wyklad-mistrzowski)*
+**《情感旅馆》作者儿童见面会与国家图书馆导览** · 12月12日
+12月12日（周六）12:00 在 Śródmieście，Lidia Branković 与儿童见面并办工作坊，另有国家图书馆儿童导览。 · Śródmieście
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-161951-spotkanie-i-warsztaty-dla-dzieci-z-autorka-hotelu-dla-uczuc-lidia-brankovic-oraz-oprowadzanie-po-bibliotece-narodowej-dla-dzieci)*
 
+**国家农村文化遗产研究所圣诞集市** · 12月12日
+12月12日（周六）13:00 起，免费入场；有民间手工艺品、各地特产、儿童与成人工作坊，并有 Trebunie-Tutki 与 Czułe Echo 的音乐会。 · Krakowskie Przedmieście 66
+*PIK Warszawa · [原文 →](https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-nikidw/)*
+
+**Sokolov 钢琴独奏会（国家爱乐）** · 12月13日
+12月13日（周日）18:00 在国家爱乐音乐厅举行，演奏者为 Grigory Sokolov。 · Filharmonia Narodowa, Sala Koncertowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/recital-fortepianowy-982938640)*
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ⚠ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ✅ dlastudenta 周末清单 · ✅ PIK Warszawa · ⚠ Muzeum Narodowe · ✅ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ 欧盟委员会新闻稿 · ✅ UdSC 移民局 · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio English · ✅ waw4free · ⚠ dlastudenta 周末清单 · ✅ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ 欧盟委员会新闻稿 · ⚠ UDSC 移民局 · ⚠ 中国驻波兰使馆

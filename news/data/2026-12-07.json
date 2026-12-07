@@ -1,0 +1,257 @@
+[
+  {
+    "id": "1a6992d979",
+    "category": "poland_brief",
+    "title_zh": "欧盟2027年继续免除波兰接收移民",
+    "title_original": "No migrant relocations or payments for Poland under EU deal for 2027",
+    "summary_zh": "波兰2027年无需接收被重新安置的移民，也无需向团结基金出资。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/04/poland-spared-from-taking-in-migrants-under-eu-migration-pact-for-second-year",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "migration",
+      "eu"
+    ]
+  },
+  {
+    "id": "50d6da57d6",
+    "category": "poland_brief",
+    "title_zh": "波兰下院通过2027年预算",
+    "title_original": "Polish MPs pass 2027 budget",
+    "summary_zh": "下院通过2027年预算，目标经济增长3%、平均通胀2.8%。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7786/Artykul/3760191,polish-mps-pass%202027-budget",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "budget",
+      "economy"
+    ]
+  },
+  {
+    "id": "302f664073",
+    "category": "poland_brief",
+    "title_zh": "特朗普：波兰可自行决定是否击落俄导弹",
+    "title_original": "Trump says it's up to Poland whether to shoot down Russian missiles",
+    "summary_zh": "特朗普表示，是否在乌克兰上空击落俄罗斯导弹由相关国家自行决定。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "security",
+      "nato"
+    ]
+  },
+  {
+    "id": "8072e61522",
+    "category": "poland_brief",
+    "title_zh": "NASK解读后量子密码学",
+    "title_original": "Kryptografia postkwantowa. Czy to nas wszystkich uratuje? NASK wyjaśnia",
+    "summary_zh": "Prof. Mirosław Kutyłowski谈AI与量子计算已成现实的威胁，以及波兰应如何准备。",
+    "source_name": "NASK",
+    "source_url": "https://www.nask.pl/aktualnosci/kryptografia-postkwantowa-czy-to-nas-wszystkich-uratuje-nask-wyjasnia",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "cybersecurity",
+      "ai"
+    ]
+  },
+  {
+    "id": "1c9352a7fb",
+    "category": "poland_brief",
+    "title_zh": "波兰战机拦截波罗的海上空俄侦察机",
+    "title_original": "Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea",
+    "summary_zh": "国防部长称俄Il-20侦察机未侵入波兰领空，但对其他飞机构成风险。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
+    "published_date": "2026-12-06",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "cd52c94095",
+    "category": "europe_brief",
+    "title_zh": "欧盟同意简化跨国迁移车辆登记手续",
+    "title_original": "EU agrees on simpler paperwork for car owners moving abroad in Europe",
+    "summary_zh": "欧盟新措施旨在简化在成员国间搬迁者的车辆登记，但定期车检规则将有变化。",
+    "source_name": "The Local",
+    "source_url": "https://www.thelocal.com/20261204/eu-agrees-on-simpler-paperwork-for-car-owners-moving-abroad-in-europe",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "eu",
+      "vehicles"
+    ]
+  },
+  {
+    "id": "c2c1379ae1",
+    "category": "europe_brief",
+    "title_zh": "欧盟拟自1月1日起禁止俄罗斯LNG",
+    "title_original": "Russian LNG ban a 'historic moment for Europe', hails political strategist",
+    "summary_zh": "欧盟计划自1月1日起禁止进口俄罗斯液化天然气，有政治策略师称其为“历史性时刻”。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/04/russian-lng-ban-a-historic-moment-for-europe-hails-political-strategist",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "energy",
+      "eu"
+    ]
+  },
+  {
+    "id": "f4b7da238d",
+    "category": "warsaw_now",
+    "title_zh": "华沙订购170辆可改装为伤员转运的特种公交",
+    "title_original": "Warsaw orders special buses to evacuate casualties in times of crisis",
+    "summary_zh": "华沙正订购170辆经特殊改装的公交车，危机时可转为伤员后送车辆。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7789/Artykul/3760415,warsaw-orders-special-buses-to-evacuate-casualties-in-times-of-crisis",
+    "published_date": "2026-12-05",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "transport",
+      "safety"
+    ]
+  },
+  {
+    "id": "c7d6faa6f8",
+    "category": "warsaw_now",
+    "title_zh": "华沙新一季圣诞灯饰点亮",
+    "title_original": "Warsaw lights up for Christmas",
+    "summary_zh": "新灯饰以城市传说和历史名人为灵感，含 Basilisk、Stone Bear、Golden Duck 等造型，12月4日 18:00 在 Castle Square 举行点灯仪式，展出至2月14日，免费。",
+    "source_name": "Warsaw Insider",
+    "source_url": "https://warsawinsider.pl/warsaw-lights-up-for-christmas/",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "christmas",
+      "lights"
+    ]
+  },
+  {
+    "id": "0e067ff8bf",
+    "category": "new_spots",
+    "title_zh": "Doenji Korean Food：Wola 新开韩餐馆",
+    "title_original": "Doenji Korean Food – nowa koreańska restauracja na Woli",
+    "summary_zh": "位于 Wola 的 ul. Kaczej，9月下旬开业，前身是 Górczewska 街的餐车，经营四年；菜单有 tteokbokki、mandu、薯条和汤。",
+    "source_name": "Warsaw Foodie",
+    "source_url": "https://warsawfoodie.pl/2026/12/doenji-korean-food-nowa-koreanska-restauracja-na-woli/",
+    "published_date": "2026-12-04",
+    "event_date": null,
+    "venue": "Wola, ul. Kaczej",
+    "tags": [
+      "korean",
+      "restaurant"
+    ]
+  },
+  {
+    "id": "cb37b78071",
+    "category": "upcoming_events",
+    "title_zh": "《情感旅馆》作者儿童见面会与国家图书馆导览",
+    "title_original": "Spotkanie i Warsztaty dla dzieci z autorką „Hotelu dla Uczuć” Lidią Branković, oraz oprowadzanie po Bibliotece Narodowej dla dzieci",
+    "summary_zh": "12月12日（周六）12:00 在 Śródmieście，Lidia Branković 与儿童见面并办工作坊，另有国家图书馆儿童导览。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-161951-spotkanie-i-warsztaty-dla-dzieci-z-autorka-hotelu-dla-uczuc-lidia-brankovic-oraz-oprowadzanie-po-bibliotece-narodowej-dla-dzieci",
+    "published_date": "2026-12-07",
+    "event_date": "2026-12-12",
+    "venue": "Śródmieście",
+    "tags": [
+      "kids",
+      "workshop"
+    ]
+  },
+  {
+    "id": "ec481cbbeb",
+    "category": "upcoming_events",
+    "title_zh": "国家农村文化遗产研究所圣诞集市",
+    "title_original": "Jarmark Bożonarodzeniowy w Narodowy Instytut Kultury i Dziedzictwa Wsi",
+    "summary_zh": "12月12日（周六）13:00 起，免费入场；有民间手工艺品、各地特产、儿童与成人工作坊，并有 Trebunie-Tutki 与 Czułe Echo 的音乐会。",
+    "source_name": "PIK Warszawa",
+    "source_url": "https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-nikidw/",
+    "published_date": "2026-12-07",
+    "event_date": "2026-12-12",
+    "venue": "Krakowskie Przedmieście 66",
+    "tags": [
+      "christmas",
+      "market",
+      "free"
+    ]
+  },
+  {
+    "id": "65715608aa",
+    "category": "upcoming_events",
+    "title_zh": "Sokolov 钢琴独奏会（国家爱乐）",
+    "title_original": "Recital fortepianowy",
+    "summary_zh": "12月13日（周日）18:00 在国家爱乐音乐厅举行，演奏者为 Grigory Sokolov。",
+    "source_name": "Filharmonia Narodowa",
+    "source_url": "https://filharmonia.pl/repertuar/recital-fortepianowy-982938640",
+    "published_date": "2026-12-07",
+    "event_date": "2026-12-13",
+    "venue": "Filharmonia Narodowa, Sala Koncertowa",
+    "tags": [
+      "classical",
+      "piano"
+    ]
+  },
+  {
+    "id": "95292f6b49",
+    "category": "upcoming_events",
+    "title_zh": "威尔第歌剧《福斯塔夫》",
+    "title_original": "Falstaff",
+    "summary_zh": "12月10日（周四）19:00 在 Sala Moniuszki 上演，三幕歌剧，意大利语演唱、配波兰语字幕。",
+    "source_name": "Teatr Wielki",
+    "source_url": "https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-10_19-00/",
+    "published_date": "2026-12-07",
+    "event_date": "2026-12-10",
+    "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+    "tags": [
+      "opera"
+    ]
+  },
+  {
+    "id": "aea49fa7a7",
+    "category": "upcoming_events",
+    "title_zh": "Zachęta 研讨会：与 Susan Hiller 一起探索非凡",
+    "title_original": "Z archiwum X: przywołując i mapując niezwykłe z Susan Hiller",
+    "summary_zh": "12月10日 16:00 举行的一日研讨会，配合 Susan Hiller 展览。",
+    "source_name": "Zachęta",
+    "source_url": "https://zacheta.art.pl/pl/kalendarz/zarchiwum-x-przywolujac-imapujac-niezwykle-zsusan-hiller",
+    "published_date": "2026-12-07",
+    "event_date": "2026-12-10",
+    "venue": "Zachęta",
+    "tags": [
+      "art",
+      "symposium"
+    ]
+  },
+  {
+    "id": "08466c6d69",
+    "category": "upcoming_events",
+    "title_zh": "Kinoteka：TEDE纪录片《Forever Rap》特别场及见面会",
+    "title_original": "TEDE. Forever Rap + SPOTKANIE z TEDE",
+    "summary_zh": "12月7日在 Kinoteka 放映纪录片《Forever Rap》，并设与 TEDE 的见面环节。",
+    "source_name": "Kinoteka",
+    "source_url": "https://kinoteka.pl/film/tede-forever-rap-spotkanie-z-tede/",
+    "published_date": "2026-12-07",
+    "event_date": "2026-12-07",
+    "venue": "Kinoteka",
+    "tags": [
+      "documentary",
+      "screening"
+    ]
+  }
+]
