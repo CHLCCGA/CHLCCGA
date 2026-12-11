@@ -1,0 +1,23 @@
+[
+{"name":"Notes From Poland","status":"ok","note":""},
+{"name":"Warsaw Foodie","status":"fail","note":"反爬验证页，无内容"},
+{"name":"Usta Magazyn","status":"fail","note":"503"},
+{"name":"Warsaw Insider","status":"warn","note":"窗口内仅商业合作软文，未收"},
+{"name":"Polskie Radio","status":"ok","note":""},
+{"name":"waw4free","status":"ok","note":""},
+{"name":"dlastudenta 周末清单","status":"ok","note":""},
+{"name":"PIK Warszawa","status":"ok","note":"候选活动多为 2027 年，仅 1 条在窗口内"},
+{"name":"Muzeum Narodowe","status":"ok","note":"仅导览/工作坊，未收"},
+{"name":"Zachęta","status":"ok","note":"窗口内无新开展览"},
+{"name":"CSW Zamek Ujazdowski","status":"ok","note":"窗口内无新开展览"},
+{"name":"Filharmonia Narodowa","status":"ok","note":""},
+{"name":"Teatr Wielki","status":"ok","note":""},
+{"name":"Kinoteka","status":"warn","note":"仅抓到当日排片，未收"},
+{"name":"NASK","status":"ok","note":""},
+{"name":"IDEAS NCBR","status":"warn","note":"当前无活动"},
+{"name":"The Local","status":"ok","note":"窗口内无符合筛选的条目"},
+{"name":"Euronews Europe","status":"ok","note":""},
+{"name":"欧盟委员会新闻稿","status":"ok","note":"条目已由 Euronews 覆盖"},
+{"name":"波兰移民局 UdSC","status":"ok","note":"唯一条目与上期重复"},
+{"name":"中国驻波兰使馆","status":"warn","note":"窗口内无新条目"}
+]
