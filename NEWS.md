@@ -1,37 +1,34 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-12-11 (Europe/Warsaw) · 覆盖 2026-12-08 — 2026-12-11
-> 数据源：21 个站点 · 本期 14 条 · [JSON](news/data/2026-12-11.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-14 (Europe/Warsaw) · 覆盖 2026-12-11 — 2026-12-14
+> 数据源：21 个站点 · 本期 15 条 · [JSON](news/data/2026-12-14.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
 ## ◆ Warsaw Now
 
-**华沙将设战后重建主题博物馆**
-博物馆计划设在新世界街（Nowy Świat）的一栋历史建筑内，目标 2030–2031 年前后开放。
-*Notes From Poland · 2026-12-09 · [原文 →](https://notesfrompoland.com/2026/12/09/warsaw-to-launch-museum-dedicated-to-its-postwar-reconstruction/)*
+**华沙免费滑冰去哪儿**
+Park Bródnowski 今季恢复免费入场；Rembertów 免费入场并可免费借冰鞋（押金10 zł）；文化科学宫旁可免费借冰鞋（押金50 zł）。
+*Warsaw Insider · 2026-12-11 · [原文 →](https://warsawinsider.pl/where-to-go-ice-skating-for-free-in-warsaw/)*
 
-**法院支持华沙把运输碳排放作为电车招标标准**
-法院认可华沙在电车招标中使用运输排放这一标准，这对厂址离华沙更近的制造商有利。
-*Notes From Poland · 2026-12-10 · [原文 →](https://notesfrompoland.com/2026/12/10/warsaws-wins-right-to-use-carbon-cost-of-transport-as-criterion-in-tram-tender/)*
 
 ---
 
 ## · Poland Brief
 
-- **波兰拟为发达国家公民开通居留许可快速通道** — 内阁通过法案，加快美、英、日等高度发达非欧盟国家公民的临时居留许可办理；仍需议会和总统批准。 (Notes From Poland, 12/9)
-- **图斯克访华：签署农业等协议，LOT 航班恢复** — 图斯克在北京会见中方领导人，双方签署农业和政府间合作协议，并提到恢复 LOT 航班；波方同时提出贸易失衡问题。 (Notes From Poland, 12/8)
-- **波兰逮捕 17 岁乌克兰少年，涉嫌间谍与破坏** — 该少年涉嫌策划间谍和破坏活动，属针对俄罗斯背景网络的联合行动。 (Notes From Poland, 12/10)
-- **NASK 表彰预测虚假信息反应的 AI 项目** — WAT 的 Arkadiusz Oleksy 开发了预测人们对虚假信息反应的 AI 系统，在 NASK 的评选中获得嘉奖。 (NASK, 12/10)
+- **波兰总统签署夜间禁售酒精及酒类广告禁令** — 总统 Nawrocki 签署法律，限制商店夜间售酒并全面禁止酒类广告，多数条款2027年6月生效。 (Notes From Poland, 12/11)
+- **波兰航空 LOT 遭数据泄露** — 黑客攻击了运营 LOT 投诉系统的外部公司，窃取了该航空公司的数据。 (Polskie Radio, 12/12)
+- **波兰铁路新时刻表：更快、班次更多** — 波兰铁路新时刻表将让列车更快、更繁忙。 (Polskie Radio, 12/11)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟就数字欧元达成协议** — 数字欧元最早可能 2029 年可用，免费使用，持有额上限约 3000 欧元。 (Euronews, 12/10)
-- **欧盟军事机动协议：部队调动审批提速** — 运输许可须在五天内签发；规则可能延伸到乌克兰和摩尔多瓦。 (Euronews, 12/10)
-- **AfD 在萨克森-安哈尔特州掌权** — 这是二战后德国首个由极右翼主导的州政府，各方反应两极分化。 (Euronews, 12/9)
-- **欧盟预算关键会谈被取消** — 科斯塔取消峰会上的预算会谈，因西班牙看守政府无法作出关键决定。 (Euronews, 12/10)
+- **比利时政府垮台，首相德韦弗辞职获准** — 德韦弗因未能与联合执政伙伴就预算达成一致而辞职，国王已接受。 (Euronews, 12/12)
+- **欧盟预算谈判推迟至1月** — 西班牙表示在产生新首相前无法支持任何协议，科斯塔将下周的长期预算谈判推迟到1月。 (The Local, 12/11)
+- **欧盟支持乌克兰圣诞新年停火倡议** — 科斯塔支持节日停火，并邀请泽连斯基赴布鲁塞尔与冯德莱恩会谈。 (Euronews, 12/12)
+- **瑞安航空数据泄露，约50万乘客受影响** — 瑞安航空称第三方支付服务商出现漏洞，约50万客户受影响。 (The Local, 12/12)
+- **欧盟对俄罗斯银行等新增制裁** — 保加利亚撤回对运动员限制的异议后，欧盟通过新一轮对俄制裁。 (Euronews, 12/11)
 
 ---
 
@@ -49,24 +46,33 @@
 
 ## ⤷ Upcoming Events
 
-**本周末华沙做什么（12月11–13日）** · 12月11日
-周六 10:00 起 Mokotów 车库观看华沙电车 160 周年大游行（12:00 出发）；周六、周日 16:00–19:30 Krakowskie Przedmieście 有 Warszawski Festiwal Świąteczny；周日 15:00–18:25 Muzeum POLIN 举办 Chanuka 家庭活动；周五至周日 plac Defilad 有 Jarmark Warszawski。
-*dlastudenta · [原文 →](https://warszawa.dlastudenta.pl/wiadomosci/artykul/co-robic-w-weekend-w-warszawie-1113-grudnia-2026,161768.html)*
+**Kinoteka 瓦伊达影展：WSZYSTKO NA SPRZEDAŻ** · 12月14日
+Kinoteka 12月14日放映，属纪念 Andrzej Wajda 百年诞辰的 Wajda 回顾展。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/wszystko-na-sprzedaz-wajda-re-wizje-przeglad-filmow-andrzeja-wajdy-w-100-rocznice-urodzin/)*
 
-**国家爱乐：Pletnev 指挥、Isserlis 大提琴交响音乐会** · 12月12日
-12月12日 18:00，Mikhail Pletnev 指挥并担任作曲，Steven Isserlis 演奏大提琴，国家爱乐乐团演出。 · Filharmonia Narodowa
-*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-137356511)*
+**国家大剧院芭蕾《葛蓓莉娅》12月15日场** · 12月15日
+Teatr Wielki 12月15日19:00在 Sala Moniuszki 上演芭蕾《Coppélia》，音乐 Léo Delibes，编舞 Manuel Legris。 · Teatr Wielki, Sala Moniuszki
+*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-15_19-00/)*
 
-**大剧院芭蕾《Coppélia》** · 12月12日
-12月12日 19:00 在 Sala Moniuszki 上演芭蕾《Coppélia》。 · Sala Moniuszki
-*Teatr Wielki – Opera Narodowa · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-12_19-00/)*
+**Zachęta 讲座《嗅觉未来主义》** · 12月15日
+Zachęta 12月15日18:00举办活动“Osmofuturyzm. O zapachu i bezużytecznym spojrzeniu”。 · Zachęta
+*Zachęta · [原文 →](https://zacheta.art.pl/pl/kalendarz/osmofuturyzm-o-zapachu-i-bezuzytecznym-spojrzeniu)*
 
-**三十字架广场与圣亚历山大教堂内部导览** · 12月12日
-12月12日 11:00 在市中心（Śródmieście）的导览步行，参加方式为自愿付费。 · Śródmieście
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162945-plac-trzech-krzyzy-i-kosciol-sw-aleksandra-wnetrza-spacer-z-przewodnikiem)*
+**Stand Up Open Mic 第31期（Ursynów）** · 12月15日
+12月15日（周二）18:30在 Ursynów 的 New Vegas，票价最高20 zł。 · New Vegas, Ursynów
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-160297-stand-up-open-mic-uwaga-zarty-vol-31-new-vegas-ursynow)*
+
+**国家大剧院歌剧《福斯塔夫》12月18日场** · 12月18日
+Teatr Wielki 12月18日19:00在 Sala Moniuszki 上演威尔第歌剧《Falstaff》。 · Teatr Wielki, Sala Moniuszki
+*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-18_19-00/)*
+
+**圣诞亲子读书会与工作坊** · 12月19日
+12月19日（周六）11:00在 Śródmieście，面向儿童的圣诞见面会与工作坊，作者为 Małgorzata Starosta。 · Śródmieście
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162964-czytanie-rzadzi-swiateczne-spotkanie-i-warsztaty-dla-dzieci-z-autorka-malgorzata-starosta)*
+
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ❌ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ✅ dlastudenta 周末清单 · ✅ PIK Warszawa · ✅ Muzeum Narodowe · ✅ Zachęta · ✅ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ⚠ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ✅ 欧盟委员会新闻稿 · ✅ 波兰移民局 UdSC · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ⚠ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ✅ Zachęta · ⚠ CSW Zamek Ujazdowski · ❌ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ 欧盟委员会新闻稿 · ⚠ UDSC 移民局 · ⚠ 中国驻波兰使馆

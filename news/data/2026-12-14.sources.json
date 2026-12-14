@@ -1,0 +1,23 @@
+[
+{"name":"Notes From Poland","status":"ok","note":""},
+{"name":"Warsaw Foodie","status":"warn","note":"窗口内无新条目"},
+{"name":"Usta Magazyn","status":"fail","note":"503"},
+{"name":"Warsaw Insider","status":"ok","note":""},
+{"name":"Polskie Radio","status":"ok","note":""},
+{"name":"waw4free","status":"ok","note":"仅首页精选"},
+{"name":"dlastudenta 周末清单","status":"warn","note":"本周清单未发布"},
+{"name":"PIK Warszawa","status":"warn","note":"窗口内无符合条件的活动"},
+{"name":"Muzeum Narodowe","status":"warn","note":"窗口内无新条目"},
+{"name":"Zachęta","status":"ok","note":""},
+{"name":"CSW Zamek Ujazdowski","status":"warn","note":"窗口内无新展览"},
+{"name":"Filharmonia Narodowa","status":"fail","note":"500"},
+{"name":"Teatr Wielki","status":"ok","note":""},
+{"name":"Kinoteka","status":"ok","note":"仅读到当日排片"},
+{"name":"NASK","status":"warn","note":"窗口内无新条目"},
+{"name":"IDEAS NCBR","status":"warn","note":"暂无活动"},
+{"name":"The Local","status":"ok","note":""},
+{"name":"Euronews Europe","status":"ok","note":""},
+{"name":"欧盟委员会新闻稿","status":"warn","note":"窗口内无符合筛选的条目"},
+{"name":"UDSC 移民局","status":"warn","note":"窗口内无新条目"},
+{"name":"中国驻波兰使馆","status":"warn","note":"窗口内无新条目"}
+]

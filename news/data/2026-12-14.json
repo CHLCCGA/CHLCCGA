@@ -1,0 +1,238 @@
+[
+  {
+    "id": "41c200f394",
+    "category": "poland_brief",
+    "title_zh": "波兰总统签署夜间禁售酒精及酒类广告禁令",
+    "title_original": "Poland bans nighttime alcohol sales in shops and all forms of alcohol advertising",
+    "summary_zh": "总统 Nawrocki 签署法律，限制商店夜间售酒并全面禁止酒类广告，多数条款2027年6月生效。",
+    "source_name": "Notes From Poland",
+    "source_url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/",
+    "published_date": "2026-12-11",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "alcohol",
+      "law"
+    ]
+  },
+  {
+    "id": "313e25ca04",
+    "category": "poland_brief",
+    "title_zh": "波兰航空 LOT 遭数据泄露",
+    "title_original": "Polish airline LOT hit by data breach",
+    "summary_zh": "黑客攻击了运营 LOT 投诉系统的外部公司，窃取了该航空公司的数据。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7786/Artykul/3763030,polish-airline-lot-hit-by-data-breach",
+    "published_date": "2026-12-12",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "lot",
+      "data-breach"
+    ]
+  },
+  {
+    "id": "a133f73a2a",
+    "category": "poland_brief",
+    "title_zh": "波兰铁路新时刻表：更快、班次更多",
+    "title_original": "Poland's railways to get faster and busier with new timetable",
+    "summary_zh": "波兰铁路新时刻表将让列车更快、更繁忙。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7784/Artykul/3762619,polands-railways-to-get-faster-and-busier-with-new-timetable",
+    "published_date": "2026-12-11",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "rail",
+      "timetable"
+    ]
+  },
+  {
+    "id": "62fdb4f9bc",
+    "category": "europe_brief",
+    "title_zh": "比利时政府垮台，首相德韦弗辞职获准",
+    "title_original": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+    "summary_zh": "德韦弗因未能与联合执政伙伴就预算达成一致而辞职，国王已接受。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+    "published_date": "2026-12-12",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "belgium",
+      "government"
+    ]
+  },
+  {
+    "id": "685bdce3ad",
+    "category": "europe_brief",
+    "title_zh": "欧盟预算谈判推迟至1月",
+    "title_original": "EU postpones budget talks to January due to Spain election",
+    "summary_zh": "西班牙表示在产生新首相前无法支持任何协议，科斯塔将下周的长期预算谈判推迟到1月。",
+    "source_name": "The Local",
+    "source_url": "https://www.thelocal.com/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election",
+    "published_date": "2026-12-11",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "eu",
+      "budget"
+    ]
+  },
+  {
+    "id": "dd3c3f8713",
+    "category": "europe_brief",
+    "title_zh": "欧盟支持乌克兰圣诞新年停火倡议",
+    "title_original": "EU backs Christmas and New Year ceasefire initiative in Ukraine war",
+    "summary_zh": "科斯塔支持节日停火，并邀请泽连斯基赴布鲁塞尔与冯德莱恩会谈。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war",
+    "published_date": "2026-12-12",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "ukraine",
+      "ceasefire"
+    ]
+  },
+  {
+    "id": "e0d1158dc6",
+    "category": "europe_brief",
+    "title_zh": "瑞安航空数据泄露，约50万乘客受影响",
+    "title_original": "Ryanair hit by data leak affecting 500,000 passengers",
+    "summary_zh": "瑞安航空称第三方支付服务商出现漏洞，约50万客户受影响。",
+    "source_name": "The Local",
+    "source_url": "https://www.thelocal.com/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers",
+    "published_date": "2026-12-12",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "ryanair",
+      "data-breach"
+    ]
+  },
+  {
+    "id": "185bd1260f",
+    "category": "europe_brief",
+    "title_zh": "欧盟对俄罗斯银行等新增制裁",
+    "title_original": "EU sanctions Russian banks, soldiers and athletes as Bulgaria lifts veto",
+    "summary_zh": "保加利亚撤回对运动员限制的异议后，欧盟通过新一轮对俄制裁。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
+    "published_date": "2026-12-11",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "sanctions",
+      "russia"
+    ]
+  },
+  {
+    "id": "aaff34b80b",
+    "category": "warsaw_now",
+    "title_zh": "华沙免费滑冰去哪儿",
+    "title_original": "Where to go ice skating for free in Warsaw",
+    "summary_zh": "Park Bródnowski 今季恢复免费入场；Rembertów 免费入场并可免费借冰鞋（押金10 zł）；文化科学宫旁可免费借冰鞋（押金50 zł）。",
+    "source_name": "Warsaw Insider",
+    "source_url": "https://warsawinsider.pl/where-to-go-ice-skating-for-free-in-warsaw/",
+    "published_date": "2026-12-11",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "skating",
+      "winter"
+    ]
+  },
+  {
+    "id": "b480c8fe30",
+    "category": "upcoming_events",
+    "title_zh": "国家大剧院芭蕾《葛蓓莉娅》12月15日场",
+    "title_original": "Coppélia",
+    "summary_zh": "Teatr Wielki 12月15日19:00在 Sala Moniuszki 上演芭蕾《Coppélia》，音乐 Léo Delibes，编舞 Manuel Legris。",
+    "source_name": "Teatr Wielki",
+    "source_url": "https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-15_19-00/",
+    "published_date": "2026-12-14",
+    "event_date": "2026-12-15",
+    "venue": "Teatr Wielki, Sala Moniuszki",
+    "tags": [
+      "ballet"
+    ]
+  },
+  {
+    "id": "8a5b44150b",
+    "category": "upcoming_events",
+    "title_zh": "国家大剧院歌剧《福斯塔夫》12月18日场",
+    "title_original": "Falstaff",
+    "summary_zh": "Teatr Wielki 12月18日19:00在 Sala Moniuszki 上演威尔第歌剧《Falstaff》。",
+    "source_name": "Teatr Wielki",
+    "source_url": "https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-18_19-00/",
+    "published_date": "2026-12-14",
+    "event_date": "2026-12-18",
+    "venue": "Teatr Wielki, Sala Moniuszki",
+    "tags": [
+      "opera"
+    ]
+  },
+  {
+    "id": "a8909c85fb",
+    "category": "upcoming_events",
+    "title_zh": "Zachęta 讲座《嗅觉未来主义》",
+    "title_original": "Osmofuturyzm. O zapachu i bezużytecznym spojrzeniu",
+    "summary_zh": "Zachęta 12月15日18:00举办活动“Osmofuturyzm. O zapachu i bezużytecznym spojrzeniu”。",
+    "source_name": "Zachęta",
+    "source_url": "https://zacheta.art.pl/pl/kalendarz/osmofuturyzm-o-zapachu-i-bezuzytecznym-spojrzeniu",
+    "published_date": "2026-12-14",
+    "event_date": "2026-12-15",
+    "venue": "Zachęta",
+    "tags": [
+      "art"
+    ]
+  },
+  {
+    "id": "add5db0e74",
+    "category": "upcoming_events",
+    "title_zh": "圣诞亲子读书会与工作坊",
+    "title_original": "Czytanie Rządzi! Świąteczne spotkanie i warsztaty dla dzieci z autorką Małgorzatą Starostą",
+    "summary_zh": "12月19日（周六）11:00在 Śródmieście，面向儿童的圣诞见面会与工作坊，作者为 Małgorzata Starosta。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-162964-czytanie-rzadzi-swiateczne-spotkanie-i-warsztaty-dla-dzieci-z-autorka-malgorzata-starosta",
+    "published_date": "2026-12-14",
+    "event_date": "2026-12-19",
+    "venue": "Śródmieście",
+    "tags": [
+      "kids",
+      "workshop"
+    ]
+  },
+  {
+    "id": "9e8608d384",
+    "category": "upcoming_events",
+    "title_zh": "Stand Up Open Mic 第31期（Ursynów）",
+    "title_original": "Stand Up Open Mic | Uwaga! Żarty! vol. 31 | New Vegas Ursynów",
+    "summary_zh": "12月15日（周二）18:30在 Ursynów 的 New Vegas，票价最高20 zł。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-160297-stand-up-open-mic-uwaga-zarty-vol-31-new-vegas-ursynow",
+    "published_date": "2026-12-14",
+    "event_date": "2026-12-15",
+    "venue": "New Vegas, Ursynów",
+    "tags": [
+      "standup"
+    ]
+  },
+  {
+    "id": "c3dc3fdd54",
+    "category": "upcoming_events",
+    "title_zh": "Kinoteka 瓦伊达影展：WSZYSTKO NA SPRZEDAŻ",
+    "title_original": "WSZYSTKO NA SPRZEDAŻ | WAJDA: re-wizje",
+    "summary_zh": "Kinoteka 12月14日放映，属纪念 Andrzej Wajda 百年诞辰的 Wajda 回顾展。",
+    "source_name": "Kinoteka",
+    "source_url": "https://kinoteka.pl/film/wszystko-na-sprzedaz-wajda-re-wizje-przeglad-filmow-andrzeja-wajdy-w-100-rocznice-urodzin/",
+    "published_date": "2026-12-14",
+    "event_date": "2026-12-14",
+    "venue": "Kinoteka",
+    "tags": [
+      "film",
+      "retrospective"
+    ]
+  }
+]
