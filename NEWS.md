@@ -1,34 +1,34 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-12-14 (Europe/Warsaw) · 覆盖 2026-12-11 — 2026-12-14
-> 数据源：21 个站点 · 本期 15 条 · [JSON](news/data/2026-12-14.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-16 (Europe/Warsaw) · 覆盖 2026-12-13 — 2026-12-16
+> 数据源：21 个站点 · 本期 15 条 · [JSON](news/data/2026-12-16.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
 ## ◆ Warsaw Now
 
-**华沙免费滑冰去哪儿**
-Park Bródnowski 今季恢复免费入场；Rembertów 免费入场并可免费借冰鞋（押金10 zł）；文化科学宫旁可免费借冰鞋（押金50 zł）。
-*Warsaw Insider · 2026-12-11 · [原文 →](https://warsawinsider.pl/where-to-go-ice-skating-for-free-in-warsaw/)*
+**维斯皮安斯基失踪数十年的肖像画以310万兹罗提成交**
+Stanisław Wyspiański 的这幅肖像画以310万兹罗提售出，此前画作的物主与波兰文化部之间曾陷入长期法律纠纷。
+*Notes From Poland · 2026-12-15 · [原文 →](https://notesfrompoland.com/2026/12/15/portrait-by-famous-polish-artist-that-disappeared-for-decades-sells-for-3-1m-zloty/)*
 
 
 ---
 
 ## · Poland Brief
 
-- **波兰总统签署夜间禁售酒精及酒类广告禁令** — 总统 Nawrocki 签署法律，限制商店夜间售酒并全面禁止酒类广告，多数条款2027年6月生效。 (Notes From Poland, 12/11)
-- **波兰航空 LOT 遭数据泄露** — 黑客攻击了运营 LOT 投诉系统的外部公司，窃取了该航空公司的数据。 (Polskie Radio, 12/12)
-- **波兰铁路新时刻表：更快、班次更多** — 波兰铁路新时刻表将让列车更快、更繁忙。 (Polskie Radio, 12/11)
+- **波兰首次出席G20峰会** — 总统 Nawrocki 在峰会演讲中称，参加G20是对波兰经济成就的认可。 (Notes From Poland, 12/15)
+- **波兰将在年内收到最后一笔欧盟复苏基金** — 波兰将收到127亿欧元，是欧盟疫后复苏基金最后也是最大的一笔付款。 (Polskie Radio, 12/15)
+- **移民局：MOS门户12月16日计划停机** — 波兰移民局（UdSC）公告，居留申请门户 MOS 将于12月16日计划停机。 (UdSC, 12/14)
+- **NASK 获创纪录的 NCN 科研经费** — 移民局公告：居留申请门户 MOS 将于12月16日计划停机。 (NASK, 12/15)
 
 ---
 
 ## ◈ Europe Brief
 
-- **比利时政府垮台，首相德韦弗辞职获准** — 德韦弗因未能与联合执政伙伴就预算达成一致而辞职，国王已接受。 (Euronews, 12/12)
-- **欧盟预算谈判推迟至1月** — 西班牙表示在产生新首相前无法支持任何协议，科斯塔将下周的长期预算谈判推迟到1月。 (The Local, 12/11)
-- **欧盟支持乌克兰圣诞新年停火倡议** — 科斯塔支持节日停火，并邀请泽连斯基赴布鲁塞尔与冯德莱恩会谈。 (Euronews, 12/12)
-- **瑞安航空数据泄露，约50万乘客受影响** — 瑞安航空称第三方支付服务商出现漏洞，约50万客户受影响。 (The Local, 12/12)
-- **欧盟对俄罗斯银行等新增制裁** — 保加利亚撤回对运动员限制的异议后，欧盟通过新一轮对俄制裁。 (Euronews, 12/11)
+- **欧盟即时欧元支付规则2027年扩展到波兰等六国** — 2027年起，欧盟即时银行转账规则将适用于捷克、丹麦、匈牙利、波兰、罗马尼亚和瑞典。 (The Local, 12/14)
+- **欧盟委员会提出《优质就业法》** — 欧盟委员会提出《优质就业法》提案，旨在加强劳动者权利，同时给企业更清晰的规则。 (European Commission, 12/15)
+- **法国称 EES 护照检查全面推行“工作仍在继续”** — EES 已于4月启动，但法国部分边境站点尚未完全运行，法国表示相关工作仍在继续。 (The Local, 12/14)
+- **德国2027年移民与入籍拟议变化** — 预计2027年蓝卡薪资门槛提高、移民咨询服务缩减，并再度推动收紧入籍规则。 (The Local, 12/14)
 
 ---
 
@@ -40,39 +40,38 @@ Park Bródnowski 今季恢复免费入场；Rembertów 免费入场并可免费�
 
 ## ▸ New Spots
 
-*（本期无）*
+**K-Delights Korean Food：Złota 街的新韩餐厅（Złota 11）**
+这家韩餐厅11月开业，地址 Złota 11，供应拌饭（bibimbap）和烤肉（bulgogi）等菜品。
+*Warsaw Foodie · 2026-12-15 · [原文 →](https://warsawfoodie.pl/2026/12/k-delights-korean-food-nowa-restauracja-koreanska-w-centrum-warszawy/)*
+
+**Czar i Gar：哈利·波特主题的波兰菜餐厅（Warsaw Financial Center）**
+波兰菜餐厅，10月开业，位于 Warsaw Financial Center 一层，装潢和菜名带有哈利·波特主题。
+*Warsaw Foodie · 2026-12-14 · [原文 →](https://warsawfoodie.pl/2026/12/czar-i-gar-nowa-restauracja-z-kuchnia-polska-inspirowana-harrym-potterem/)*
+
 
 ---
 
 ## ⤷ Upcoming Events
 
-**Kinoteka 瓦伊达影展：WSZYSTKO NA SPRZEDAŻ** · 12月14日
-Kinoteka 12月14日放映，属纪念 Andrzej Wajda 百年诞辰的 Wajda 回顾展。 · Kinoteka
-*Kinoteka · [原文 →](https://kinoteka.pl/film/wszystko-na-sprzedaz-wajda-re-wizje-przeglad-filmow-andrzeja-wajdy-w-100-rocznice-urodzin/)*
+**Kinoteka《Mandarynka》特别场（映后讨论）** · 12月16日
+Kinoteka 12月16日放映特别场《Mandarynka》，带映后讨论。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/mandarynka-sounds-gay-im-in-pokaz-z-dyskusja/)*
 
-**国家大剧院芭蕾《葛蓓莉娅》12月15日场** · 12月15日
-Teatr Wielki 12月15日19:00在 Sala Moniuszki 上演芭蕾《Coppélia》，音乐 Léo Delibes，编舞 Manuel Legris。 · Teatr Wielki, Sala Moniuszki
-*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-15_19-00/)*
+**国家爱乐交响音乐会（Ian Bostridge 独唱）** · 12月18日
+国家爱乐12月18日19:30举行交响音乐会，演出者含国家爱乐乐团、Chór Dziecięcy Artos（指挥 Paul Goodwin）与独唱 Ian Bostridge；12月19日18:00加演一场。 · Filharmonia Narodowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-326097939)*
 
-**Zachęta 讲座《嗅觉未来主义》** · 12月15日
-Zachęta 12月15日18:00举办活动“Osmofuturyzm. O zapachu i bezużytecznym spojrzeniu”。 · Zachęta
-*Zachęta · [原文 →](https://zacheta.art.pl/pl/kalendarz/osmofuturyzm-o-zapachu-i-bezuzytecznym-spojrzeniu)*
+**“午夜华沙”：自由灵魂舞会** · 12月19日
+Varsophie 文化团体举办第四届 Bal Swobodnych Dusz，主题取自1970年代华沙艺术圈，含现场音乐、DJ、波罗乃兹舞和开放酒吧，着晚礼服，票价 279 兹罗提起。 · Pałac na Foksal, ul. Foksal 2
+*Warsaw Insider · [原文 →](https://warsawinsider.pl/midnight-in-warsaw-a-ball-for-free-spirits/)*
 
-**Stand Up Open Mic 第31期（Ursynów）** · 12月15日
-12月15日（周二）18:30在 Ursynów 的 New Vegas，票价最高20 zł。 · New Vegas, Ursynów
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-160297-stand-up-open-mic-uwaga-zarty-vol-31-new-vegas-ursynow)*
-
-**国家大剧院歌剧《福斯塔夫》12月18日场** · 12月18日
-Teatr Wielki 12月18日19:00在 Sala Moniuszki 上演威尔第歌剧《Falstaff》。 · Teatr Wielki, Sala Moniuszki
-*Teatr Wielki · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-18_19-00/)*
-
-**圣诞亲子读书会与工作坊** · 12月19日
-12月19日（周六）11:00在 Śródmieście，面向儿童的圣诞见面会与工作坊，作者为 Małgorzata Starosta。 · Śródmieście
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162964-czytanie-rzadzi-swiateczne-spotkanie-i-warsztaty-dla-dzieci-z-autorka-malgorzata-starosta)*
+**《满地雪》圣诞颂歌音乐会（Joanna Trzepiecińska）** · 12月26日
+12月26日19:30，Joanna Trzepiecińska 的圣诞颂歌音乐会，位于 Mokotów。 · Mokotów
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162913-na-calej-polaci-snieg-koncert-koled-z-joanna-trzepiecinska)*
 
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ⚠ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ✅ Zachęta · ⚠ CSW Zamek Ujazdowski · ❌ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ 欧盟委员会新闻稿 · ⚠ UDSC 移民局 · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ⚠ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ✅ European Commission · ✅ UdSC · ⚠ 中国驻波兰使馆
