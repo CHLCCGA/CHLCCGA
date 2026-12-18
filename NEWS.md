@@ -1,34 +1,32 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-12-16 (Europe/Warsaw) · 覆盖 2026-12-13 — 2026-12-16
-> 数据源：21 个站点 · 本期 15 条 · [JSON](news/data/2026-12-16.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-18 (Europe/Warsaw) · 覆盖 2026-12-15 — 2026-12-18
+> 数据源：21 个站点 · 本期 14 条 · [JSON](news/data/2026-12-18.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
 ## ◆ Warsaw Now
 
-**维斯皮安斯基失踪数十年的肖像画以310万兹罗提成交**
-Stanisław Wyspiański 的这幅肖像画以310万兹罗提售出，此前画作的物主与波兰文化部之间曾陷入长期法律纠纷。
-*Notes From Poland · 2026-12-15 · [原文 →](https://notesfrompoland.com/2026/12/15/portrait-by-famous-polish-artist-that-disappeared-for-decades-sells-for-3-1m-zloty/)*
-
+*（本期无）*
 
 ---
 
 ## · Poland Brief
 
-- **波兰首次出席G20峰会** — 总统 Nawrocki 在峰会演讲中称，参加G20是对波兰经济成就的认可。 (Notes From Poland, 12/15)
-- **波兰将在年内收到最后一笔欧盟复苏基金** — 波兰将收到127亿欧元，是欧盟疫后复苏基金最后也是最大的一笔付款。 (Polskie Radio, 12/15)
-- **移民局：MOS门户12月16日计划停机** — 波兰移民局（UdSC）公告，居留申请门户 MOS 将于12月16日计划停机。 (UdSC, 12/14)
-- **NASK 获创纪录的 NCN 科研经费** — NASK 研究人员赢得三项 NCN 资助，将研究 AI 获得新知识后会发生什么。 (NASK, 12/15)
+- **Orlen 遭网络攻击，波兰加油站刷卡支付受影响** — 能源巨头 Orlen 遭网络攻击，波兰部分加油站银行卡支付受扰，海外部分加油站被迫关闭。 (Polskie Radio, 12/17)
+- **波兰首座民防计划防护掩体启用** — 首座按政府新民防计划建成的掩体启用。内政部长称，要为危险“登门”的可能做好准备。 (Notes From Poland, 12/16)
+- **波兰11月通胀率 3.1%** — 统计局数据显示，波兰11月同比通胀率为 3.1%。 (Polskie Radio, 12/17)
+- **移民局：白俄罗斯公民办旅行证件便利措施延至2027年6月** — 在波兰居住的白俄罗斯公民申请波兰外国人旅行证件的便利措施，期限延长至2027年6月30日。 (Urząd do Spraw Cudzoziemców, 12/17)
+- **波兰财政部警告：现在加入欧元区或扰乱经济** — 财政部称，波兰到2028年人均增长可能强劲，但此时采用欧元可能损害经济。 (Euronews, 12/16)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟即时欧元支付规则2027年扩展到波兰等六国** — 2027年起，欧盟即时银行转账规则将适用于捷克、丹麦、匈牙利、波兰、罗马尼亚和瑞典。 (The Local, 12/14)
-- **欧盟委员会提出《优质就业法》** — 欧盟委员会提出《优质就业法》提案，旨在加强劳动者权利，同时给企业更清晰的规则。 (European Commission, 12/15)
-- **法国称 EES 护照检查全面推行“工作仍在继续”** — EES 已于4月启动，但法国部分边境站点尚未完全运行，法国表示相关工作仍在继续。 (The Local, 12/14)
-- **德国2027年移民与入籍拟议变化** — 预计2027年蓝卡薪资门槛提高、移民咨询服务缩减，并再度推动收紧入籍规则。 (The Local, 12/14)
+- **欧盟通过对俄第22轮制裁** — 欧盟成员国通过对俄第22轮制裁方案，欧委会表示欢迎；配套问答提到能源措施及列入俄罗斯港口和机场。 (European Commission, 12/17)
+- **欧盟与印度在布鲁塞尔签署贸易协议** — 欧盟与印度在布鲁塞尔签署贸易协议，莫迪出席。 (Euronews, 12/16)
+- **匈牙利、斯洛伐克撤销否决，乌克兰入盟谈判迈过关键一关** — 匈牙利和斯洛伐克解除对乌克兰入盟谈判的否决。同日布鲁塞尔对 TikTok 开出创纪录的 19.1 亿欧元罚单。 (Euronews, 12/17)
+- **罗马尼亚称查获俄方指使的军事、能源设施侦察阴谋** — 罗情报部门称，与俄罗斯有关的人员试图出钱雇人拍摄军事和工业设施。 (Euronews, 12/17)
 
 ---
 
@@ -40,38 +38,34 @@ Stanisław Wyspiański 的这幅肖像画以310万兹罗提售出，此前画作
 
 ## ▸ New Spots
 
-**K-Delights Korean Food：Złota 街的新韩餐厅（Złota 11）**
-这家韩餐厅11月开业，地址 Złota 11，供应拌饭（bibimbap）和烤肉（bulgogi）等菜品。
-*Warsaw Foodie · 2026-12-15 · [原文 →](https://warsawfoodie.pl/2026/12/k-delights-korean-food-nowa-restauracja-koreanska-w-centrum-warszawy/)*
-
-**Czar i Gar：哈利·波特主题的波兰菜餐厅（Warsaw Financial Center）**
-波兰菜餐厅，10月开业，位于 Warsaw Financial Center 一层，装潢和菜名带有哈利·波特主题。
-*Warsaw Foodie · 2026-12-14 · [原文 →](https://warsawfoodie.pl/2026/12/czar-i-gar-nowa-restauracja-z-kuchnia-polska-inspirowana-harrym-potterem/)*
-
+*（本期无）*
 
 ---
 
 ## ⤷ Upcoming Events
 
-**Kinoteka《Mandarynka》特别场（映后讨论）** · 12月16日
-Kinoteka 12月16日放映特别场《Mandarynka》，带映后讨论。 · Kinoteka
-*Kinoteka · [原文 →](https://kinoteka.pl/film/mandarynka-sounds-gay-im-in-pokaz-z-dyskusja/)*
+**本周末华沙做什么（12月18–20日）** · 12月18日
+周五 19:30 Maryla Rodowicz 在 Stodoła 演出；周六 19:00 大剧院上演芭蕾《Coppélia》；周日 12:00 杂技舞蹈秀《Pinokio》在 Arena Ursynów。18–20日 plac Defilad 有 Jarmark Warszawski，老城也有圣诞市集。
+*Dla Studenta Warszawa · [原文 →](https://warszawa.dlastudenta.pl/wiadomosci/artykul/co-robic-w-weekend-w-warszawie-18-20-grudnia-2026-koncerty-festiwale-jarmarki-i-imprezy,161820.html)*
 
-**国家爱乐交响音乐会（Ian Bostridge 独唱）** · 12月18日
-国家爱乐12月18日19:30举行交响音乐会，演出者含国家爱乐乐团、Chór Dziecięcy Artos（指挥 Paul Goodwin）与独唱 Ian Bostridge；12月19日18:00加演一场。 · Filharmonia Narodowa
-*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-symfoniczny-326097939)*
+**Kinoteka：纪录片《Zobaczysz wszystko》** · 12月18日
+纪录片，跟随 Theranos 创始人 Elizabeth Holmes 入狱前的 34 天。12月18日 11:30、14:30、20:00 放映。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/zobaczysz-wszystko/)*
 
-**“午夜华沙”：自由灵魂舞会** · 12月19日
-Varsophie 文化团体举办第四届 Bal Swobodnych Dusz，主题取自1970年代华沙艺术圈，含现场音乐、DJ、波罗乃兹舞和开放酒吧，着晚礼服，票价 279 兹罗提起。 · Pałac na Foksal, ul. Foksal 2
-*Warsaw Insider · [原文 →](https://warsawinsider.pl/midnight-in-warsaw-a-ball-for-free-spirits/)*
+**Kinoteka：《West Side Story》斯皮尔伯格80岁生日特别场** · 12月18日
+12月18日 18:00 特别场次，纪念斯皮尔伯格 80 岁生日。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/west-side-story/)*
 
-**《满地雪》圣诞颂歌音乐会（Joanna Trzepiecińska）** · 12月26日
-12月26日19:30，Joanna Trzepiecińska 的圣诞颂歌音乐会，位于 Mokotów。 · Mokotów
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162913-na-calej-polaci-snieg-koncert-koled-z-joanna-trzepiecinska)*
+**大剧院芭蕾《Coppélia》** · 12月19日
+三幕芭蕾，德利布音乐，Manuel Legris 编排。12月19日 19:00 在 Sala Moniuszki 上演。 · Teatr Wielki, Sala Moniuszki
+*Teatr Wielki – Opera Narodowa · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-19_19-00/)*
 
+**华沙“不孤单的平安夜”2026** · 12月24日
+12月24日 15:00 在 Wola 区举行聚会活动。 · Wola
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162549-warszawska-wigilia-bez-samotnosci-2026)*
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ⚠ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ✅ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ✅ European Commission · ✅ UdSC · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ✅ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ⚠ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews · ✅ European Commission · ✅ UdSC · ⚠ 中国驻波兰使馆

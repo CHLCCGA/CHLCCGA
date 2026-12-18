@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Notes From Poland",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "Warsaw Foodie",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "Usta Magazyn",
+  "status": "fail",
+  "note": "503"
+ },
+ {
+  "name": "Warsaw Insider",
+  "status": "ok",
+  "note": "窗口内无符合条件的新条目"
+ },
+ {
+  "name": "Polskie Radio",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "waw4free",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "dlastudenta 周末清单",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "PIK Warszawa",
+  "status": "warn",
+  "note": "候选活动日期均在窗口外（2027年2月、9月），未收录"
+ },
+ {
+  "name": "Muzeum Narodowe",
+  "status": "warn",
+  "note": "窗口内无合适条目"
+ },
+ {
+  "name": "Zachęta",
+  "status": "warn",
+  "note": "窗口内无新开展览"
+ },
+ {
+  "name": "CSW Zamek Ujazdowski",
+  "status": "warn",
+  "note": "窗口内无新开展览"
+ },
+ {
+  "name": "Filharmonia Narodowa",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "Teatr Wielki",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "Kinoteka",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "NASK",
+  "status": "warn",
+  "note": "窗口内无符合条件的新条目"
+ },
+ {
+  "name": "IDEAS NCBR",
+  "status": "warn",
+  "note": "当前无活动"
+ },
+ {
+  "name": "The Local",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "Euronews",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "European Commission",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "UdSC",
+  "status": "ok",
+  "note": ""
+ },
+ {
+  "name": "中国驻波兰使馆",
+  "status": "warn",
+  "note": "领事服务块窗口内无新条目"
+ }
+]
