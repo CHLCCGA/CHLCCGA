@@ -1,0 +1,252 @@
+[
+  {
+    "id": "01081983b9",
+    "category": "poland_brief",
+    "title_zh": "Orlen、Tauron遭网络攻击",
+    "title_original": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+    "summary_zh": "Orlen遭网络攻击致多座加油站受扰，Tauron称客户数据或被未授权访问。",
+    "source_name": "Notes From Poland",
+    "source_url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+    "published_date": "2026-12-18",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "cybersecurity",
+      "energy"
+    ]
+  },
+  {
+    "id": "e5e64ad9b6",
+    "category": "poland_brief",
+    "title_zh": "CUKR居留卡：2027年3月4日后仍可申请",
+    "title_original": "Karta pobytu CUKR – składanie wniosków również po 4 marca 2027 r.",
+    "summary_zh": "按现行法律，CUKR居留卡申请在2027年3月4日之后仍可继续提交。",
+    "source_name": "Urząd do Spraw Cudzoziemców",
+    "source_url": "https://www.gov.pl/web/udsc/karta-pobytu-cukr--skladanie-wnioskow-rowniez-po-4-marca-2027-r",
+    "published_date": "2026-12-18",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "residence-card",
+      "immigration"
+    ]
+  },
+  {
+    "id": "caf4241378",
+    "category": "poland_brief",
+    "title_zh": "波兰议会最终表决通过2027年预算",
+    "title_original": "Polish parliament approves 2027 budget in final vote",
+    "summary_zh": "波兰议会在最终表决中通过了2027年预算。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7786/Artykul/3765298,polish-parliament-approves-2027-budget-in-final-vote",
+    "published_date": "2026-12-18",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "budget"
+    ]
+  },
+  {
+    "id": "0e62b08944",
+    "category": "europe_brief",
+    "title_zh": "法国拟对戴高乐机场航班加征机场税",
+    "title_original": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link",
+    "summary_zh": "自2027年4月1日起，往返巴黎戴高乐机场的乘客须缴€1.07税，用于资助CDG Express铁路。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link",
+    "published_date": "2026-12-20",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "travel",
+      "tax"
+    ]
+  },
+  {
+    "id": "3ff7561988",
+    "category": "europe_brief",
+    "title_zh": "风暴Diane袭击西欧",
+    "title_original": "Storm Diane batters western Europe as Spain braces for 12-metre waves",
+    "summary_zh": "西班牙气象局预警强阵风和恶劣海况，预计浪高达12米。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves",
+    "published_date": "2026-12-19",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "weather",
+      "travel"
+    ]
+  },
+  {
+    "id": "efcf1d6367",
+    "category": "europe_brief",
+    "title_zh": "葡萄牙公布移民融入计划",
+    "title_original": "Portugal unveils National Integration Plan for migrants with medical tests and voluntary return",
+    "summary_zh": "计划试点在移民抵葡前进行体检，并含自愿返回安排。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r",
+    "published_date": "2026-12-18",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "migration"
+    ]
+  },
+  {
+    "id": "36f3646e05",
+    "category": "europe_brief",
+    "title_zh": "欧盟蓝卡：谁发得最多",
+    "title_original": "Who receives and who gives out the EU's 80,000 blue cards?",
+    "summary_zh": "去年欧盟共发放约8万张蓝卡，报道梳理哪个成员国发得最多、哪些国籍获批。",
+    "source_name": "The Local",
+    "source_url": "https://www.thelocal.com/20261219/who-receives-and-who-gives-out-the-eus-80000-blue-cards",
+    "published_date": "2026-12-19",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "blue-card",
+      "immigration"
+    ]
+  },
+  {
+    "id": "89667af08c",
+    "category": "upcoming_events",
+    "title_zh": "国家爱乐颂歌音乐会",
+    "title_original": "Koncert kolędowy",
+    "summary_zh": "12月21日19:00，国家爱乐合唱团在Bartosz Michałowski指挥下演出。",
+    "source_name": "Filharmonia Narodowa",
+    "source_url": "https://filharmonia.pl/repertuar/koncert-koledowy-599229261",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-21",
+    "venue": "Filharmonia Narodowa",
+    "tags": [
+      "concert",
+      "christmas"
+    ]
+  },
+  {
+    "id": "752b03a187",
+    "category": "upcoming_events",
+    "title_zh": "国家爱乐跨年音乐会《邀舞》",
+    "title_original": "Koncert sylwestrowy - Zaproszenie do tańca",
+    "summary_zh": "12月31日20:00，国家爱乐乐团演出，指挥Jiří Habart，独奏Janusz Wawrowski，主持Andrzej Sułek。",
+    "source_name": "Filharmonia Narodowa",
+    "source_url": "https://filharmonia.pl/repertuar/koncert-sylwestrowy-2026",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-31",
+    "venue": "Filharmonia Narodowa",
+    "tags": [
+      "concert",
+      "new-year"
+    ]
+  },
+  {
+    "id": "c90a1a3f72",
+    "category": "upcoming_events",
+    "title_zh": "大剧院上演《Coppélia》",
+    "title_original": "Coppélia",
+    "summary_zh": "12月22日19:00在Sala Moniuszki上演，页面标注Léo Delibes / Manuel Legris。",
+    "source_name": "Teatr Wielki – Opera Narodowa",
+    "source_url": "https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_19-00/",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-22",
+    "venue": "Sala Moniuszki",
+    "tags": [
+      "stage"
+    ]
+  },
+  {
+    "id": "045d925d9f",
+    "category": "upcoming_events",
+    "title_zh": "大剧院跨年音乐会 Last Night of the Proms",
+    "title_original": "LAST NIGHT OF THE PROMS IN WARSAW (Gala Sylwestrowa)",
+    "summary_zh": "12月31日20:00在Sala Moniuszki举行的跨年交响音乐会。",
+    "source_name": "Teatr Wielki – Opera Narodowa",
+    "source_url": "https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/termin/2026-12-31_20-00/",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-31",
+    "venue": "Sala Moniuszki",
+    "tags": [
+      "concert",
+      "new-year"
+    ]
+  },
+  {
+    "id": "39a712560f",
+    "category": "upcoming_events",
+    "title_zh": "Kinoteka特别场次《Debiut》",
+    "title_original": "Debiut",
+    "summary_zh": "12月21日18:00特别场次，类型标注为喜剧、音乐剧。",
+    "source_name": "Kinoteka",
+    "source_url": "https://kinoteka.pl/film/debiut/",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-21",
+    "venue": "Kinoteka",
+    "tags": [
+      "film"
+    ]
+  },
+  {
+    "id": "744570c466",
+    "category": "upcoming_events",
+    "title_zh": "Zachęta周日展览导览",
+    "title_original": "Niedzielne oprowadzania po aktualnych wystawach",
+    "summary_zh": "2027年1月3日12:15和14:15，带领参观Zachęta当前展览。",
+    "source_name": "Zachęta",
+    "source_url": "https://zacheta.art.pl/pl/kalendarz/niedzielne-oprowadzania-po-aktualnych-wystawach-161",
+    "published_date": "2026-12-21",
+    "event_date": "2027-01-03",
+    "venue": "Zachęta",
+    "tags": [
+      "tour"
+    ]
+  },
+  {
+    "id": "93f65621a8",
+    "category": "upcoming_events",
+    "title_zh": "Zachęta“哲学”讲座：Agamben",
+    "title_original": "Filozofia w Zachęcie! Giorgio Agamben i życie bez praw",
+    "summary_zh": "2027年1月5日17:30，主题为“Giorgio Agamben i życie bez praw”。",
+    "source_name": "Zachęta",
+    "source_url": "https://zacheta.art.pl/pl/kalendarz/filozofia-w-zachecie-13",
+    "published_date": "2026-12-21",
+    "event_date": "2027-01-05",
+    "venue": "Zachęta",
+    "tags": [
+      "talk"
+    ]
+  },
+  {
+    "id": "6b40ea024b",
+    "category": "upcoming_events",
+    "title_zh": "Łukasz Zagrobelny颂歌音乐会",
+    "title_original": "Łukasz Zagrobelny – koncert kolęd",
+    "summary_zh": "12月27日（周日）19:00在Mokotów区举行的颂歌音乐会。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-162917-lukasz-zagrobelny-koncert-koled",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-27",
+    "venue": "Mokotów",
+    "tags": [
+      "concert",
+      "christmas"
+    ]
+  },
+  {
+    "id": "2a32f480dd",
+    "category": "upcoming_events",
+    "title_zh": "Kinoteka纪录片《Pieśni lasu》",
+    "title_original": "Pieśni lasu",
+    "summary_zh": "12月21日16:00放映，页面标为纪录片。",
+    "source_name": "Kinoteka",
+    "source_url": "https://kinoteka.pl/film/piesni-lasu/",
+    "published_date": "2026-12-21",
+    "event_date": "2026-12-21",
+    "venue": "Kinoteka",
+    "tags": [
+      "film",
+      "documentary"
+    ]
+  }
+]

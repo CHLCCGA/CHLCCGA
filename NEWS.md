@@ -1,7 +1,7 @@
 # 华沙 + 波兰 · 新闻摘要
 
-> 自动生成于 2026-12-18 (Europe/Warsaw) · 覆盖 2026-12-15 — 2026-12-18
-> 数据源：21 个站点 · 本期 14 条 · [JSON](news/data/2026-12-18.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
+> 自动生成于 2026-12-21 (Europe/Warsaw) · 覆盖 2026-12-18 — 2026-12-21
+> 数据源：21 个站点 · 本期 16 条 · [JSON](news/data/2026-12-21.json) · [网页版](https://chlccga.github.io/CHLCCGA/)
 
 ---
 
@@ -13,20 +13,18 @@
 
 ## · Poland Brief
 
-- **Orlen 遭网络攻击，波兰加油站刷卡支付受影响** — 能源巨头 Orlen 遭网络攻击，波兰部分加油站银行卡支付受扰，海外部分加油站被迫关闭。 (Polskie Radio, 12/17)
-- **波兰首座民防计划防护掩体启用** — 首座按政府新民防计划建成的掩体启用。内政部长称，要为危险“登门”的可能做好准备。 (Notes From Poland, 12/16)
-- **波兰11月通胀率 3.1%** — 统计局数据显示，波兰11月同比通胀率为 3.1%。 (Polskie Radio, 12/17)
-- **移民局：白俄罗斯公民办旅行证件便利措施延至2027年6月** — 在波兰居住的白俄罗斯公民申请波兰外国人旅行证件的便利措施，期限延长至2027年6月30日。 (Urząd do Spraw Cudzoziemców, 12/17)
-- **波兰财政部警告：现在加入欧元区或扰乱经济** — 财政部称，波兰到2028年人均增长可能强劲，但此时采用欧元可能损害经济。 (Euronews, 12/16)
+- **Orlen、Tauron遭网络攻击** — Orlen遭网络攻击致多座加油站受扰，Tauron称客户数据或被未授权访问。 (Notes From Poland, 12/18)
+- **CUKR居留卡：2027年3月4日后仍可申请** — 按现行法律，CUKR居留卡申请在2027年3月4日之后仍可继续提交。 (Urząd do Spraw Cudzoziemców, 12/18)
+- **波兰议会最终表决通过2027年预算** — 波兰议会在最终表决中通过了2027年预算。 (Polskie Radio, 12/18)
 
 ---
 
 ## ◈ Europe Brief
 
-- **欧盟通过对俄第22轮制裁** — 欧盟成员国通过对俄第22轮制裁方案，欧委会表示欢迎；配套问答提到能源措施及列入俄罗斯港口和机场。 (European Commission, 12/17)
-- **欧盟与印度在布鲁塞尔签署贸易协议** — 欧盟与印度在布鲁塞尔签署贸易协议，莫迪出席。 (Euronews, 12/16)
-- **匈牙利、斯洛伐克撤销否决，乌克兰入盟谈判迈过关键一关** — 匈牙利和斯洛伐克解除对乌克兰入盟谈判的否决。同日布鲁塞尔对 TikTok 开出创纪录的 19.1 亿欧元罚单。 (Euronews, 12/17)
-- **罗马尼亚称查获俄方指使的军事、能源设施侦察阴谋** — 罗情报部门称，与俄罗斯有关的人员试图出钱雇人拍摄军事和工业设施。 (Euronews, 12/17)
+- **法国拟对戴高乐机场航班加征机场税** — 自2027年4月1日起，往返巴黎戴高乐机场的乘客须缴€1.07税，用于资助CDG Express铁路。 (Euronews, 12/20)
+- **风暴Diane袭击西欧** — 西班牙气象局预警强阵风和恶劣海况，预计浪高达12米。 (Euronews, 12/19)
+- **葡萄牙公布移民融入计划** — 计划试点在移民抵葡前进行体检，并含自愿返回安排。 (Euronews, 12/18)
+- **欧盟蓝卡：谁发得最多** — 去年欧盟共发放约8万张蓝卡，报道梳理哪个成员国发得最多、哪些国籍获批。 (The Local, 12/19)
 
 ---
 
@@ -44,28 +42,45 @@
 
 ## ⤷ Upcoming Events
 
-**本周末华沙做什么（12月18–20日）** · 12月18日
-周五 19:30 Maryla Rodowicz 在 Stodoła 演出；周六 19:00 大剧院上演芭蕾《Coppélia》；周日 12:00 杂技舞蹈秀《Pinokio》在 Arena Ursynów。18–20日 plac Defilad 有 Jarmark Warszawski，老城也有圣诞市集。
-*Dla Studenta Warszawa · [原文 →](https://warszawa.dlastudenta.pl/wiadomosci/artykul/co-robic-w-weekend-w-warszawie-18-20-grudnia-2026-koncerty-festiwale-jarmarki-i-imprezy,161820.html)*
+**国家爱乐颂歌音乐会** · 12月21日
+12月21日19:00，国家爱乐合唱团在Bartosz Michałowski指挥下演出。 · Filharmonia Narodowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-koledowy-599229261)*
 
-**Kinoteka：纪录片《Zobaczysz wszystko》** · 12月18日
-纪录片，跟随 Theranos 创始人 Elizabeth Holmes 入狱前的 34 天。12月18日 11:30、14:30、20:00 放映。 · Kinoteka
-*Kinoteka · [原文 →](https://kinoteka.pl/film/zobaczysz-wszystko/)*
+**Kinoteka特别场次《Debiut》** · 12月21日
+12月21日18:00特别场次，类型标注为喜剧、音乐剧。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/debiut/)*
 
-**Kinoteka：《West Side Story》斯皮尔伯格80岁生日特别场** · 12月18日
-12月18日 18:00 特别场次，纪念斯皮尔伯格 80 岁生日。 · Kinoteka
-*Kinoteka · [原文 →](https://kinoteka.pl/film/west-side-story/)*
+**Kinoteka纪录片《Pieśni lasu》** · 12月21日
+12月21日16:00放映，页面标为纪录片。 · Kinoteka
+*Kinoteka · [原文 →](https://kinoteka.pl/film/piesni-lasu/)*
 
-**大剧院芭蕾《Coppélia》** · 12月19日
-三幕芭蕾，德利布音乐，Manuel Legris 编排。12月19日 19:00 在 Sala Moniuszki 上演。 · Teatr Wielki, Sala Moniuszki
-*Teatr Wielki – Opera Narodowa · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-19_19-00/)*
+**大剧院上演《Coppélia》** · 12月22日
+12月22日19:00在Sala Moniuszki上演，页面标注Léo Delibes / Manuel Legris。 · Sala Moniuszki
+*Teatr Wielki – Opera Narodowa · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_19-00/)*
 
-**华沙“不孤单的平安夜”2026** · 12月24日
-12月24日 15:00 在 Wola 区举行聚会活动。 · Wola
-*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162549-warszawska-wigilia-bez-samotnosci-2026)*
+**Łukasz Zagrobelny颂歌音乐会** · 12月27日
+12月27日（周日）19:00在Mokotów区举行的颂歌音乐会。 · Mokotów
+*waw4free · [原文 →](https://waw4free.pl/wydarzenie-162917-lukasz-zagrobelny-koncert-koled)*
+
+**国家爱乐跨年音乐会《邀舞》** · 12月31日
+12月31日20:00，国家爱乐乐团演出，指挥Jiří Habart，独奏Janusz Wawrowski，主持Andrzej Sułek。 · Filharmonia Narodowa
+*Filharmonia Narodowa · [原文 →](https://filharmonia.pl/repertuar/koncert-sylwestrowy-2026)*
+
+**大剧院跨年音乐会 Last Night of the Proms** · 12月31日
+12月31日20:00在Sala Moniuszki举行的跨年交响音乐会。 · Sala Moniuszki
+*Teatr Wielki – Opera Narodowa · [原文 →](https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/termin/2026-12-31_20-00/)*
+
+**Zachęta周日展览导览** · 1月3日
+2027年1月3日12:15和14:15，带领参观Zachęta当前展览。 · Zachęta
+*Zachęta · [原文 →](https://zacheta.art.pl/pl/kalendarz/niedzielne-oprowadzania-po-aktualnych-wystawach-161)*
+
+**Zachęta“哲学”讲座：Agamben** · 1月5日
+2027年1月5日17:30，主题为“Giorgio Agamben i życie bez praw”。 · Zachęta
+*Zachęta · [原文 →](https://zacheta.art.pl/pl/kalendarz/filozofia-w-zachecie-13)*
+
 
 ---
 
 ### Sources this run
 
-✅ Notes From Poland · ✅ Warsaw Foodie · ❌ Usta Magazyn · ✅ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ✅ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ⚠ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews · ✅ European Commission · ✅ UdSC · ⚠ 中国驻波兰使馆
+✅ Notes From Poland · ❌ Warsaw Foodie · ❌ Usta Magazyn · ⚠ Warsaw Insider · ✅ Polskie Radio · ✅ waw4free · ⚠ dlastudenta 周末清单 · ⚠ PIK Warszawa · ⚠ Muzeum Narodowe · ✅ Zachęta · ⚠ CSW Zamek Ujazdowski · ✅ Filharmonia Narodowa · ✅ Teatr Wielki · ✅ Kinoteka · ⚠ NASK · ⚠ IDEAS NCBR · ✅ The Local · ✅ Euronews Europe · ⚠ 欧盟委员会新闻稿 · ✅ 波兰移民局 UdSC · ⚠ 中国驻波兰使馆
