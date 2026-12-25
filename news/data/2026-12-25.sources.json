@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Notes From Poland",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "Warsaw Foodie",
+    "status": "fail",
+    "note": "Cloudflare 验证页，无内容"
+  },
+  {
+    "name": "Usta Magazyn",
+    "status": "fail",
+    "note": "503"
+  },
+  {
+    "name": "Warsaw Insider",
+    "status": "warn",
+    "note": "feed 无摘要，无可用条目"
+  },
+  {
+    "name": "Polskie Radio",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "waw4free",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "dlastudenta 周末清单",
+    "status": "warn",
+    "note": "本周清单未发布（最新为12月18–20日）"
+  },
+  {
+    "name": "PIK Warszawa",
+    "status": "warn",
+    "note": "候选活动均在窗口外"
+  },
+  {
+    "name": "Muzeum Narodowe",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "Zachęta",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "CSW Zamek Ujazdowski",
+    "status": "warn",
+    "note": "窗口内无新开展展览"
+  },
+  {
+    "name": "Filharmonia Narodowa",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "Teatr Wielki",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "Kinoteka",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "NASK",
+    "status": "warn",
+    "note": "窗口内无新条目"
+  },
+  {
+    "name": "IDEAS NCBR",
+    "status": "warn",
+    "note": "无活动"
+  },
+  {
+    "name": "The Local",
+    "status": "warn",
+    "note": "窗口内无符合筛选的条目"
+  },
+  {
+    "name": "Euronews Europe",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "欧盟委员会新闻稿",
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "name": "UDSC 移民局",
+    "status": "fail",
+    "note": "503"
+  },
+  {
+    "name": "中国驻波兰使馆",
+    "status": "warn",
+    "note": "窗口内无新条目"
+  }
+]

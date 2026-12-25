@@ -1,0 +1,130 @@
+[
+  {
+    "id": "a9e38486d5",
+    "category": "poland_brief",
+    "title_zh": "波兰签约扩建东部边境无人机探测系统",
+    "title_original": "Poland signs deal to expand drone detection system along eastern borders",
+    "summary_zh": "波兰签署协议，扩建东部边境的无人机探测系统。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7784/Artykul/3766847,poland-signs-deal-to-expand-drone-detection-system-along-eastern-borders",
+    "published_date": "2026-12-23",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "security",
+      "drones"
+    ]
+  },
+  {
+    "id": "798936bd08",
+    "category": "europe_brief",
+    "title_zh": "乌克兰及盟友呼吁俄罗斯将圣诞停火延至1月",
+    "title_original": "Ukraine and allies call on Russia to extend Christmas truce into January",
+    "summary_zh": "乌克兰及伙伴呼吁俄方延长节日停火；已商定的三次48小时停火持续到东正教圣诞节。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+    "published_date": "2026-12-24",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "ukraine",
+      "ceasefire"
+    ]
+  },
+  {
+    "id": "b44c237b38",
+    "category": "europe_brief",
+    "title_zh": "欧委会向六国拨付逾380亿欧元复苏资金，含波兰",
+    "title_original": "Commission pays more than €38 billion under NextGenerationEU to six member states",
+    "summary_zh": "欧盟委员会向保加利亚、克罗地亚、希腊、匈牙利、荷兰和波兰拨付逾380亿欧元 NextGenerationEU 资金。",
+    "source_name": "European Commission",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "published_date": "2026-12-23",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "eu",
+      "recovery-funds"
+    ]
+  },
+  {
+    "id": "cff89b75d2",
+    "category": "europe_brief",
+    "title_zh": "法国调整2027年总统选举决选日期",
+    "title_original": "France reschedules 2027 presidential election following May Day concerns",
+    "summary_zh": "因五一游行顾虑，法国2027年总统选举决选日期调整，现定于4月。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
+    "published_date": "2026-12-23",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "france",
+      "election"
+    ]
+  },
+  {
+    "id": "6d3cbbc006",
+    "category": "europe_brief",
+    "title_zh": "芬兰称被击落物体来自俄罗斯",
+    "title_original": "Finland's military says the object it shot down over central region came from Russia",
+    "summary_zh": "芬兰军方称其在中部地区击落的物体来自俄罗斯，该国边境附近无人机活动增多。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
+    "published_date": "2026-12-23",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "finland",
+      "drones"
+    ]
+  },
+  {
+    "id": "b5f901377e",
+    "category": "upcoming_events",
+    "title_zh": "Joanna Trzepiecińska 圣诞颂歌音乐会",
+    "title_original": "„Na całej połaci śnieg” – koncert kolęd z Joanną Trzepiecińską",
+    "summary_zh": "12月26日（周六）19:30，Mokotów 区举办圣诞颂歌音乐会，演出者为 Joanna Trzepiecińska。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-162913-na-calej-polaci-snieg-koncert-koled-z-joanna-trzepiecinska",
+    "published_date": "2026-12-25",
+    "event_date": "2026-12-26",
+    "venue": "Mokotów",
+    "tags": [
+      "concert",
+      "carols"
+    ]
+  },
+  {
+    "id": "8751fdd884",
+    "category": "upcoming_events",
+    "title_zh": "圣诞后“动起来，华沙”：运动场馆免费入场",
+    "title_original": "Rusz się, Warszawo, po Świętach! - bezpłatne wejście na obiekty sportowe",
+    "summary_zh": "12月27日至31日可免费进入运动场馆，活动地点标注为 Śródmieście。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-163308-rusz-sie-warszawo-po-swietach-bezplatne-wejscie-na-obiekty-sportowe",
+    "published_date": "2026-12-25",
+    "event_date": "2026-12-27",
+    "venue": "Śródmieście",
+    "tags": [
+      "sport",
+      "free"
+    ]
+  },
+  {
+    "id": "8c659e0698",
+    "category": "upcoming_events",
+    "title_zh": "《Ostatni Hamlet》特别场",
+    "title_original": "Ostatni Hamlet",
+    "summary_zh": "Kinoteka 12月26日安排《Ostatni Hamlet》特别场（pokaz specjalny）。",
+    "source_name": "Kinoteka",
+    "source_url": "https://kinoteka.pl/film/ostatni-hamlet/",
+    "published_date": "2026-12-25",
+    "event_date": "2026-12-26",
+    "venue": "Kinoteka",
+    "tags": [
+      "cinema",
+      "special-screening"
+    ]
+  }
+]
