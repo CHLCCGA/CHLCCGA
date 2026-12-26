@@ -34,7 +34,7 @@
   <details class="status" id="status" hidden></details>
   <footer class="site">
     世界部分每周一 08:17、周三 20:17、周六 08:17（华沙冬令时，夏令时晚 1 小时）由 GitHub Actions 抓取、DeepSeek 翻译；
-    华沙部分每周一、三、五由 Claude routine 整理；电影、舞台、音乐、节庆四栏随世界部分一起抓取：前三栏来自各影院、剧院和演出场馆官网的节目页（未来两周），节庆来自 PIK Warszawa 的节庆/市集/展会分类、facetpo40.pl 的酒类节庆日历和华沙啤酒节官网；汇率每个工作日从 NBP（波兰国家银行）A 表取中间价。<br>
+    华沙部分每周一、三、五由 Claude routine 整理；电影、舞台、音乐、节庆四栏随世界部分一起抓取：前三栏来自各影院、剧院和演出场馆官网的节目页（未来两周），节庆来自 PIK Warszawa 的节庆/市集/展会分类、facetpo40.pl 的酒类节庆日历和华沙啤酒节官网；汇率每个工作日从 NBP（波兰国家银行）A 表取中间价；炒股知识每期两个，是事先写好的（税和费用核对于 2026-12-27），用于学习，不是投资或税务建议。<br>
     数据来自 upstract.com、alltop.com、tophub.today、pepper.pl、mydealz.de、bankier.pl、pik.warszawa.pl、facetpo40.pl、华沙各信息源及各场馆官网，版权归原站。
     JSON：<a id="json-brief" href="brief/data/">世界</a> · <a id="json-warsaw" href="news/data/">华沙</a> · <a href="fx/data/rates.json">汇率</a> · <a href="https://github.com/CHLCCGA/CHLCCGA">GitHub</a>
   </footer>
@@ -65,6 +65,10 @@ const FX = [
   { code: "EUR", name: "欧元", levels: [["4.35", "9 月的水平，10 月急升之前"], ["4.27", "2024–26 中位数"], ["4.22", "2025 年底到 2026 年初的低位区"]] },
   { code: "CNY", name: "人民币", levels: [["0.565", "9 月的水平，10 月急升之前"], ["0.543", "2024–26 中位数"], ["0.515", "2025 下半年到 2026 年初的低位区"]] },
 ];
+
+// Two investing terms per issue (learn/data/terms.json, in pairs, from basic to advanced). The issue of LEARN_FROM
+// shows the first pair, every later issue the next one; after the last pair the list starts over.
+const LEARN_FROM = "2026-12-26";
 
 let LANG = "zh";
 try { LANG = localStorage.getItem("brief-lang") === "orig" ? "orig" : "zh"; } catch (e) {}
@@ -571,9 +575,33 @@ function renderWatch(w) {
   return card;
 }
 
+// ---------- two investing terms ----------
+function renderLearn(terms, dates, date) {
+  const n = dates.filter(d => d >= LEARN_FROM && d <= date).length;
+  if (!n) return null;
+  const at = (n - 1) * 2 % terms.length;
+  const sec = section("g-learn", "炒股知识", `本期两个 · 第 ${at + 1}、${at + 2} 个，共 ${terms.length} 个`);
+  const grid = el("div", "grid c2");
+  terms.slice(at, at + 2).forEach(t => {
+    const card = el("article", "card learn");
+    const h = el("h3", null, t.name);
+    h.append(el("small", null, t.en));
+    card.append(h, el("p", null, t.what));
+    [["例子", t.ex], ["要注意", t.tip]].forEach(([label, text]) => {
+      const p = el("p");
+      p.append(el("b", null, `${label}：`), text);
+      card.append(p);
+    });
+    if (t.src) card.append(link(t.src[1], "learn-src", `来源：${t.src[0]} ↗`));
+    grid.append(card);
+  });
+  sec.append(grid);
+  return sec;
+}
+
 // ---------- page ----------
 function render() {
-  const { date, dates, brief, w, fx } = S;
+  const { date, dates, brief, w, fx, terms } = S;
   document.querySelectorAll("#lang button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
   document.title = `速览 · ${date}`;
 
@@ -623,8 +651,10 @@ function render() {
   }
   const groups = brief ? brief.groups.filter(g => blocks.some(b => b.group === g.id)) : [];
   const groupOf = g => renderGroup(g, blocks.filter(b => b.group === g.id), g.note);
-  // Warsaw: the digest, then the local what's-on groups, then exchange rates — all after the first world group.
+  // Investing terms, then Warsaw: the digest, then the local what's-on groups, then exchange rates — all after the first world group.
   const afterFirst = () => {
+    const learn = terms && renderLearn(terms, dates, date);
+    if (learn) content.append(learn);
     if (w) content.append(renderWarsaw(w));
     groups.filter(g => g.local).forEach(g => {
       const sec = groupOf(g);
@@ -684,10 +714,11 @@ const getJSON = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) 
 
 (async function main() {
   try {
-    const [bDates, wDates, fx] = await Promise.all([
+    const [bDates, wDates, fx, terms] = await Promise.all([
       getJSON("brief/data/index.json").catch(() => []),
       getJSON("news/data/index.json").catch(() => []),
       getJSON("fx/data/rates.json").catch(() => null),
+      getJSON("learn/data/terms.json").catch(() => null),
     ]);
     const dates = [...new Set([...bDates, ...wDates])].sort().reverse();
     const q = new URLSearchParams(location.search).get("d");
@@ -699,7 +730,7 @@ const getJSON = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) 
       wDate ? getJSON(`news/data/${wDate}.json`) : null,
       wDate ? getJSON(`news/data/${wDate}.sources.json`).catch(() => null) : null,
     ]);
-    S = { date, dates, brief, w: wDate ? { date: wDate, items: wItems, sources: wSources } : null, fx };
+    S = { date, dates, brief, w: wDate ? { date: wDate, items: wItems, sources: wSources } : null, fx, terms };
     render();
     if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
   } catch (e) {

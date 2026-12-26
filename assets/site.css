@@ -236,6 +236,14 @@ ol.bank > li:first-child, ol.bank > li:nth-child(8) { border-top: 0; }
 .fx-gap { flex: none; color: var(--text-2); font-size: 14px; font-variant-numeric: tabular-nums; line-height: 21px; }
 .fx-note { color: var(--text-3); font-size: 13px; margin: 10px 2px 0; }
 
+/* Two investing terms per issue */
+.learn { padding-bottom: 14px; }
+.learn h3 { font-size: 18px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 6px; }
+.learn h3 small { font-size: 13px; font-weight: 400; color: var(--text-3); letter-spacing: 0; margin-left: 8px; }
+.learn p { margin: 0 0 8px; }
+.learn p b { font-weight: 600; color: var(--accent); }
+.learn-src { font-size: 12px; color: var(--text-3); }
+
 /* ---------- footer ---------- */
 details.status { margin-top: 28px; font-size: 13px; color: var(--text-2); }
 details.status summary { cursor: pointer; }
