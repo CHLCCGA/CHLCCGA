@@ -1,0 +1,115 @@
+[
+  {
+    "id": "b0eb42d3b7",
+    "category": "poland_brief",
+    "title_zh": "检方：坠毁在波兰东南部的无人机或为俄制 Geran-5",
+    "title_original": "UAV that crashed in southeastern Poland was likely Russian Geran-5 jet-powered drone, prosecutors say",
+    "summary_zh": "检方称，前一日在 Hrubieszów 附近坠毁的无人机很可能是俄罗斯 Geran-5 喷气式无人机。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7784/Artykul/3767695,uav-that-crashed-in-southeastern-poland-was-likely-russian-geran5-jetpowered-drone-prosecutors-say",
+    "published_date": "2026-12-27",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "drone",
+      "security"
+    ]
+  },
+  {
+    "id": "3aa9aaf503",
+    "category": "poland_brief",
+    "title_zh": "波兰战机在波罗的海拦截俄侦察机",
+    "title_original": "Polish fighter jets intercept Russian spy plane over Baltic Sea: defence minister",
+    "summary_zh": "国防部长称，波兰战机在波罗的海上空拦截了一架俄罗斯侦察机。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7784/Artykul/3767514,polish-fighter-jets-intercept-russian spy-plane-over-baltic-sea-defence-minister",
+    "published_date": "2026-12-26",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "nato",
+      "security"
+    ]
+  },
+  {
+    "id": "e46b10b510",
+    "category": "poland_brief",
+    "title_zh": "11月波兰失业率持平于 5.8%",
+    "title_original": "Polish unemployment steady at 5.8% in November: stats office",
+    "summary_zh": "统计局数据显示，11月失业率与10月持平，为 5.8%。",
+    "source_name": "Polskie Radio",
+    "source_url": "https://www.polskieradio.pl/395/7786/Artykul/3767049,polish-unemployment-steady-at-58-in-november-stats-office",
+    "published_date": "2026-12-26",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "economy",
+      "labour"
+    ]
+  },
+  {
+    "id": "6020d83a4d",
+    "category": "europe_brief",
+    "title_zh": "ETIAS 将于 2027 年启动：赴欧旅行者须知",
+    "title_original": "Everything travellers in Europe need to know about the start of ETIAS in 2027",
+    "summary_zh": "The Local 梳理了欧洲旅行授权系统 ETIAS 2027 年启动的时间安排，并介绍其他国家的类似制度。",
+    "source_name": "The Local",
+    "source_url": "https://www.thelocal.com/20261226/everything-travellers-in-europe-need-to-know-about-the-start-of-etias-in-2027",
+    "published_date": "2026-12-26",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "etias",
+      "travel"
+    ]
+  },
+  {
+    "id": "575a209741",
+    "category": "europe_brief",
+    "title_zh": "芬兰称被击落物体很可能是俄导弹，欧盟与北约谴责",
+    "title_original": "EU and NATO condemn incursion by likely Russian missile into Finnish airspace",
+    "summary_zh": "芬兰称被击落的无人物体很可能是俄罗斯导弹；冯德莱恩称这是挑衅，欧盟和北约谴责其侵入领空。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile",
+    "published_date": "2026-12-25",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "finland",
+      "nato",
+      "security"
+    ]
+  },
+  {
+    "id": "9cbaeb41b5",
+    "category": "europe_brief",
+    "title_zh": "阿尔卑斯山区雪崩预警，多处道路封闭",
+    "title_original": "Avalanche warning triggers road closures, cuts off Alpine towns",
+    "summary_zh": "大雪和强风推高阿尔卑斯山区雪崩风险，道路封闭、部分小镇被切断；周末过后危险仍将持续。",
+    "source_name": "Euronews",
+    "source_url": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns",
+    "published_date": "2026-12-26",
+    "event_date": null,
+    "venue": null,
+    "tags": [
+      "alps",
+      "weather",
+      "travel"
+    ]
+  },
+  {
+    "id": "1a4c5e152b",
+    "category": "upcoming_events",
+    "title_zh": "Brathanki 圣诞颂歌音乐会《Hej kolęda, kolęda!》",
+    "title_original": "Brathanki z koncertem \"Hej kolęda, kolęda!\"",
+    "summary_zh": "12月28日 19:30 在 Bielany 区举行的音乐会。",
+    "source_name": "waw4free",
+    "source_url": "https://waw4free.pl/wydarzenie-163333-brathanki-z-koncertem-hej-koleda-koleda",
+    "published_date": "2026-12-28",
+    "event_date": "2026-12-28",
+    "venue": "Bielany",
+    "tags": [
+      "concert"
+    ]
+  }
+]
