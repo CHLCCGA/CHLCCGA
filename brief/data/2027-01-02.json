@@ -1,0 +1,3071 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T14:28:27.681811Z",
+ "groups": [
+  {
+   "id": "focus",
+   "label": "今日焦点",
+   "layout": "lead"
+  },
+  {
+   "id": "film",
+   "label": "电影",
+   "local": true,
+   "note": "华沙 · 未来两周"
+  },
+  {
+   "id": "stage",
+   "label": "舞台",
+   "local": true,
+   "note": "华沙 · 未来两周"
+  },
+  {
+   "id": "music",
+   "label": "音乐",
+   "local": true,
+   "note": "华沙 · 未来两周"
+  },
+  {
+   "id": "fest",
+   "label": "节庆与市集",
+   "local": true,
+   "note": "华沙 · 未来一个月；酒类节庆看五个月"
+  },
+  {
+   "id": "protest",
+   "label": "集会与抗议",
+   "local": true,
+   "note": "教育与科研界 · 只列还没举行的；没有就不显示"
+  },
+  {
+   "id": "news",
+   "label": "新闻"
+  },
+  {
+   "id": "ideas",
+   "label": "深度与评论"
+  },
+  {
+   "id": "alltop",
+   "label": "Alltop 分类"
+  },
+  {
+   "id": "social",
+   "label": "热议"
+  },
+  {
+   "id": "deals",
+   "label": "折扣热榜"
+  },
+  {
+   "id": "money",
+   "label": "开户奖励"
+  }
+ ],
+ "translation": {
+  "done": 279,
+  "reused": 130,
+  "missing": 0,
+  "error": null
+ },
+ "blocks": [
+  {
+   "id": "alltop_threads",
+   "name": "Alltop 今日话题",
+   "group": "focus",
+   "kind": "threads",
+   "home": "https://www.alltop.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Trump and Israel strike Iran, citing chemical weapons threat as Democrats criticize",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+     "tag": "Story of the Day",
+     "summary": "President Trump said he had a duty to act in the joint New Year's Day strikes, while Israeli Prime Minister Gadi Eisenkot said the chemical threat was not immediate.",
+     "id": "alltop_threads-0",
+     "title_zh": "特朗普与以色列打击伊朗，称存在化学武器威胁，民主党人批评",
+     "summary_zh": "特朗普总统称他在元旦联合打击行动中有责任采取行动，而以色列总理加迪·艾森科特表示化学威胁并非迫在眉睫。"
+    }
+   ]
+  },
+  {
+   "id": "onthisday",
+   "name": "历史上的今天",
+   "group": "focus",
+   "kind": "otd",
+   "home": "https://en.wikipedia.org/wiki/Main_Page",
+   "lang": "en",
+   "status": "fail",
+   "error": "parsed 0 items (page layout may have changed)",
+   "items": []
+  },
+  {
+   "id": "x_trends",
+   "name": "X 趋势",
+   "group": "focus",
+   "kind": "trends",
+   "home": "https://x.com/explore",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Iran",
+     "url": "https://x.com/search?q=Iran",
+     "id": "x_trends-0",
+     "title_zh": "伊朗"
+    },
+    {
+     "title": "#Blooming19ForJju",
+     "url": "https://x.com/search?q=%23Blooming19ForJju",
+     "id": "x_trends-1",
+     "title_zh": "#Blooming19ForJju"
+    },
+    {
+     "title": "GOLDEN YEAR FOR JUHOON",
+     "url": "https://x.com/search?q=GOLDEN%20YEAR%20FOR%20JUHOON",
+     "id": "x_trends-2",
+     "title_zh": "JUHOON的黄金之年"
+    },
+    {
+     "title": "#담장넘고_스무살주훈의_시작",
+     "url": "https://x.com/search?q=%23%EB%8B%B4%EC%9E%A5%EB%84%98%EA%B3%A0_%EC%8A%A4%EB%AC%B4%EC%82%B4%EC%A3%BC%ED%9B%88%EC%9D%98_%EC%8B%9C%EC%9E%91",
+     "id": "x_trends-3",
+     "title_zh": "#담장넘고_스무살주훈의_시작"
+    },
+    {
+     "title": "JJUBIRTHDAY",
+     "url": "https://x.com/search?q=JJUBIRTHDAY",
+     "id": "x_trends-4",
+     "title_zh": "JJUBIRTHDAY"
+    },
+    {
+     "title": "Dalot",
+     "url": "https://x.com/search?q=Dalot",
+     "id": "x_trends-5",
+     "title_zh": "达洛特"
+    },
+    {
+     "title": "Good Saturday",
+     "url": "https://x.com/search?q=Good%20Saturday",
+     "id": "x_trends-6",
+     "title_zh": "周六愉快"
+    },
+    {
+     "title": "Martinez",
+     "url": "https://x.com/search?q=Martinez",
+     "id": "x_trends-7",
+     "title_zh": "马丁内斯"
+    },
+    {
+     "title": "Brighton",
+     "url": "https://x.com/search?q=Brighton",
+     "id": "x_trends-8",
+     "title_zh": "布莱顿"
+    },
+    {
+     "title": "IRGC",
+     "url": "https://x.com/search?q=IRGC",
+     "id": "x_trends-9",
+     "title_zh": "IRGC"
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "name": "Google News",
+   "group": "news",
+   "kind": "list",
+   "home": "https://news.google.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+     "url": "https://upstract.com/x/6c90cef5af8774c3",
+     "gated": true,
+     "time": "2027-01-02T14:25:27.681811Z",
+     "id": "google_news-0",
+     "title_zh": "尽管努力阻止特朗普，海湾国家再次遭到攻击"
+    },
+    {
+     "title": "If the rumors are true, Apple's 2027 will be far more exciting than 2026",
+     "url": "https://upstract.com/x/7de1792af7c1cec2",
+     "gated": true,
+     "time": "2027-01-02T14:25:27.681811Z",
+     "id": "google_news-1",
+     "title_zh": "如果传言属实，苹果的2027年将远比2026年令人兴奋"
+    },
+    {
+     "title": "Kashmir avalanches death toll rises to 72, several still missing",
+     "url": "https://upstract.com/x/9d2ef74b276d58e1",
+     "gated": true,
+     "time": "2027-01-02T14:25:27.681811Z",
+     "id": "google_news-2",
+     "title_zh": "克什米尔雪崩死亡人数升至72人，仍有数人失踪"
+    },
+    {
+     "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+     "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/",
+     "time": "2027-01-02T14:15:27.681811Z",
+     "id": "google_news-3",
+     "title_zh": "SpaceX在埃隆·马斯克加入战争小组前几天获得五角大楼一份价值高达28.4亿美元的非招标合同"
+    },
+    {
+     "title": "Kendra Scott makes major life change after sudden end to Zac Brown marriage",
+     "url": "https://pagesix.com/2027/01/01/celebrity-news/kendra-scott-makes-major-change-after-end-to-zac-brown-marriage/",
+     "time": "2027-01-02T14:15:27.681811Z",
+     "id": "google_news-4",
+     "title_zh": "肯德拉·斯科特在与扎克·布朗的婚姻突然结束后做出重大人生改变"
+    },
+    {
+     "title": "US embassy in Baghdad struck as Iran retaliates across Middle East, Iraqi officials say",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEtXc2ZfRklVdDkyemNxeUZXUmIwMmR6VjQ4TDNhT3hhTjd5SjRRZ1hablpmbDBZY01ScFRCempDT1ZtaVVPVXBlVFdjbENDR0JCYzNUY1VqR3lvNlQyel9ST3JHdG1VeHJpNWQ4bnhUTlRUc29XNjlVdjdYbUJjWjJSMW14LVBnOVp5UElqOVkwM1hFX2VYWm0ycHJQOThEMWhkSjI2WUxVeE9RRGZ0c0VacGN3YXM?ceid=US%3Aen&gl=US&hl=en-US&oc=5",
+     "time": "2027-01-02T14:05:27.681811Z",
+     "id": "google_news-5",
+     "title_zh": "伊拉克官员称，美国驻巴格达大使馆遭袭，伊朗在中东各地展开报复"
+    },
+    {
+     "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+     "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/",
+     "time": "2027-01-02T14:05:27.681811Z",
+     "id": "google_news-6",
+     "title_zh": "联合国监督机构IAEA称伊朗证实袭击了福尔多核设施"
+    }
+   ]
+  },
+  {
+   "id": "cnbc",
+   "name": "CNBC",
+   "group": "news",
+   "kind": "list",
+   "home": "https://www.cnbc.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+     "url": "https://upstract.com/x/caf96f4036eeccd8",
+     "gated": true,
+     "time": "2027-01-02T13:28:27.681811Z",
+     "id": "cnbc-0",
+     "title_zh": "伯克希尔2026年跑赢标普500指数的幅度为四年来最大"
+    },
+    {
+     "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+     "url": "https://upstract.com/x/5844599d610477d4",
+     "gated": true,
+     "time": "2027-01-02T10:28:27.681811Z",
+     "id": "cnbc-1",
+     "title_zh": "分析师称，随着美国再次打击伊朗，油价可能再次突破100美元"
+    },
+    {
+     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "url": "https://upstract.com/x/42187262e64b0710",
+     "gated": true,
+     "time": "2027-01-02T09:28:27.681811Z",
+     "id": "cnbc-2",
+     "title_zh": "美国和以色列恢复打击伊朗后，中东各地航班受到干扰"
+    },
+    {
+     "title": "Domain experts: How industry experience can help you land your dream AI job",
+     "url": "https://upstract.com/x/ded2663f951049c6",
+     "gated": true,
+     "time": "2027-01-02T05:28:27.681811Z",
+     "id": "cnbc-3",
+     "title_zh": "领域专家：行业经验如何帮助你获得梦想中的AI工作"
+    },
+    {
+     "title": "Trump says the U.S. has launched airstrikes against Iran",
+     "url": "https://upstract.com/x/55c5f94f569a2eac",
+     "gated": true,
+     "time": "2027-01-02T00:28:27.681811Z",
+     "id": "cnbc-4",
+     "title_zh": "特朗普称美国已对伊朗发动空袭"
+    },
+    {
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "time": "2027-01-01T21:28:27.681811Z",
+     "id": "cnbc-5",
+     "title_zh": "英国从伊朗撤走使馆工作人员，特朗普正权衡重大军事打击"
+    },
+    {
+     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect…",
+     "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+     "id": "cnbc-6",
+     "title_zh": "OpenAI、Anthropic、谷歌、Meta及其他AI公司将受纽约《RAISE法案》监管，该法案即将生效……"
+    }
+   ]
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "group": "news",
+   "kind": "list",
+   "home": "https://www.aljazeera.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+     "url": "https://upstract.com/x/d2966aae79b9ed51",
+     "gated": true,
+     "time": "2027-01-02T14:03:27.681811Z",
+     "id": "aljazeera-0",
+     "title_zh": "美国驻沙特阿拉伯、卡塔尔和伊拉克使馆成为伊朗袭击目标"
+    },
+    {
+     "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+     "url": "https://upstract.com/x/91fe467dab1f941d",
+     "gated": true,
+     "time": "2027-01-02T14:01:27.681811Z",
+     "id": "aljazeera-1",
+     "title_zh": "旧敌与新战争：以色列重拾与伊朗长达数十年的较量"
+    },
+    {
+     "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes",
+     "time": "2027-01-02T13:28:27.681811Z",
+     "id": "aljazeera-2",
+     "title_zh": "伊朗为报复美以打击，导弹飞越被占领的约旦河西岸"
+    },
+    {
+     "title": "How Trump calculated it was time to launch strikes against Iran again",
+     "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again",
+     "time": "2027-01-02T13:28:27.681811Z",
+     "id": "aljazeera-3",
+     "title_zh": "特朗普如何判断是时候再次对伊朗发动打击"
+    },
+    {
+     "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+     "url": "https://upstract.com/x/b3d18a0ba3559034",
+     "gated": true,
+     "time": "2027-01-02T13:28:27.681811Z",
+     "id": "aljazeera-4",
+     "title_zh": "特朗普称“击败伊朗比达成协议更容易”——但这需要付出什么代价？"
+    },
+    {
+     "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+     "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran",
+     "time": "2027-01-02T12:28:27.681811Z",
+     "id": "aljazeera-5",
+     "title_zh": "图集：美以打击伊朗后的余波"
+    },
+    {
+     "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar",
+     "time": "2027-01-02T12:28:27.681811Z",
+     "id": "aljazeera-6",
+     "title_zh": "卡塔尔半岛电视台直播被国家紧急警报打断"
+    }
+   ]
+  },
+  {
+   "id": "semafor",
+   "name": "Semafor",
+   "group": "news",
+   "kind": "list",
+   "home": "https://www.semafor.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Trump strikes Iran before Democratic takeover",
+     "url": "https://upstract.com/x/1b196f43e50204de",
+     "gated": true,
+     "time": "2027-01-02T00:28:27.681811Z",
+     "id": "semafor-0",
+     "title_zh": "特朗普在民主党接管前打击伊朗"
+    },
+    {
+     "title": "AI labs hire outside safety auditors under White House accord",
+     "url": "https://upstract.com/x/8724fba70145e6c5",
+     "gated": true,
+     "id": "semafor-1",
+     "title_zh": "AI实验室根据白宫协议聘请外部安全审计机构"
+    },
+    {
+     "title": "Oil surges on renewed Iran risks",
+     "url": "https://www.semafor.com/article/12/31/2026/oil-surges-on-renewed-iran-risks2",
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "semafor-2",
+     "title_zh": "伊朗风险重燃推动油价飙升"
+    },
+    {
+     "title": "US intel issues encryption warning",
+     "url": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning",
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "semafor-3",
+     "title_zh": "美国情报机构发布加密警告"
+    },
+    {
+     "title": "German grid faces threats ‘every day’",
+     "url": "https://upstract.com/x/abb09c75ca43f7c6",
+     "gated": true,
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "semafor-4",
+     "title_zh": "德国电网“每天都”面临威胁"
+    },
+    {
+     "title": "SpaceX accused training AI model on Anthropic's Claude",
+     "url": "https://upstract.com/x/9a6c87e6490a8c08",
+     "gated": true,
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "semafor-5",
+     "title_zh": "SpaceX 被指用 Anthropic 的 Claude 训练 AI 模型"
+    },
+    {
+     "title": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
+     "url": "https://upstract.com/x/0372177bd2c258d2",
+     "gated": true,
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "semafor-6",
+     "title_zh": "五角大楼警告中国军事建设增加台海冲突风险"
+    }
+   ]
+  },
+  {
+   "id": "vox",
+   "name": "Vox",
+   "group": "news",
+   "kind": "list",
+   "home": "https://www.vox.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "The cheap, popular cars Congress won’t let you buy",
+     "url": "https://upstract.com/x/d6f34c73a975fdb8",
+     "gated": true,
+     "time": "2027-01-02T12:28:27.681811Z",
+     "id": "vox-0",
+     "title_zh": "国会不让你买的廉价热门汽车"
+    },
+    {
+     "title": "Bogs are squishy, smelly, and full of bugs. They’re more important than ever",
+     "url": "https://upstract.com/x/3bab1b12eae3a78c",
+     "gated": true,
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "vox-1",
+     "title_zh": "泥炭沼泽湿软、气味难闻、遍布虫子，却比以往任何时候都更重要"
+    },
+    {
+     "title": "Hate Pap smears? Your insurance now has to pay for an alternative",
+     "url": "https://www.vox.com/future-perfect/515462/cervical-cancer-screening-insurance-updates",
+     "id": "vox-2",
+     "title_zh": "讨厌巴氏涂片检查？你的保险现在必须为替代方案买单"
+    },
+    {
+     "title": "How to live a more analog life in 2027",
+     "url": "https://www.vox.com/advice/515464/screen-time-digital-detox-tips",
+     "id": "vox-3",
+     "title_zh": "如何在2027年过更接近模拟时代的生活"
+    },
+    {
+     "title": "Can AI solve the HIV problems humans haven’t been able to?",
+     "url": "https://upstract.com/x/cc1d1c5b76089d7a",
+     "gated": true,
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "vox-4",
+     "title_zh": "AI能解决人类一直未能解决的HIV问题吗？"
+    },
+    {
+     "title": "27 things we think will happen in 2027",
+     "url": "https://upstract.com/x/1a335666500c564f",
+     "gated": true,
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "vox-5",
+     "title_zh": "我们认为2027年会发生的27件事"
+    },
+    {
+     "title": "26 weird and incredible things we learned in 2026",
+     "url": "https://upstract.com/x/829e38eea3d51042",
+     "gated": true,
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "vox-6",
+     "title_zh": "我们在 2026 年了解到的 26 件奇特而不可思议的事"
+    }
+   ]
+  },
+  {
+   "id": "readhub",
+   "name": "Readhub 每日早报",
+   "group": "news",
+   "kind": "list",
+   "home": "https://readhub.cn/",
+   "lang": "zh",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "OpenAI Tibo 回应数据传输质疑：Bug 所致 未使用将删除",
+     "url": "https://readhub.cn/topic/8zKHK8FhdbJ",
+     "source": "OpenAI ‧ 虎嗅网",
+     "id": "readhub-0"
+    },
+    {
+     "title": "科沃斯扫地机器人元旦离线，官方称正在处理",
+     "url": "https://readhub.cn/topic/8zL0NVfC0jW",
+     "source": "科沃斯 ‧ ITBear科技资讯",
+     "id": "readhub-1"
+    },
+    {
+     "title": "香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请",
+     "url": "https://readhub.cn/topic/8zLALGcRMrO",
+     "source": "恒大集团 ‧ 每经网",
+     "id": "readhub-2"
+    },
+    {
+     "title": "微信鸿蒙版装机量跨过亿级关口 非华为官方应用首次达成",
+     "url": "https://readhub.cn/topic/8zKHKGh7xSJ",
+     "source": "华为 ‧ IT 之家",
+     "id": "readhub-3"
+    },
+    {
+     "title": "中国移动集采 AI 服务器 将搭载 1.1 万张平头哥加速卡",
+     "url": "https://readhub.cn/topic/8zKoCfE5hYQ",
+     "source": "平头哥半导体 ‧ 格隆汇",
+     "id": "readhub-4"
+    },
+    {
+     "title": "中汽协会发布声明 坚决反对美《2026 年网联汽车安全法案》成法",
+     "url": "https://readhub.cn/topic/8zKX2eRLWLR",
+     "source": "世界贸易组织 ‧ 界面",
+     "id": "readhub-5"
+    },
+    {
+     "title": "OpenAI 公开 55 篇 AI 生成研究手稿 涉宇宙监督猜想等难题",
+     "url": "https://readhub.cn/topic/8zKLcmZQtsZ",
+     "source": "OpenAI ‧ 格隆汇",
+     "id": "readhub-6"
+    },
+    {
+     "title": "12306 优化候补购票，新增「接受夜间兑现」功能",
+     "url": "https://readhub.cn/topic/8zKQdhO7Fsd",
+     "source": "中国铁路客户服务中心 ‧ 快科技",
+     "id": "readhub-7"
+    },
+    {
+     "title": "马斯克透露 Grok 5 迭代节奏 目标直指榜首位置",
+     "url": "https://readhub.cn/topic/8zKAu4VXtW8",
+     "source": "Google ‧ IT 之家",
+     "id": "readhub-8"
+    },
+    {
+     "title": "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
+     "url": "https://readhub.cn/topic/8zK7g6P8yLy",
+     "source": "特斯拉 ‧ 快科技",
+     "id": "readhub-9"
+    }
+   ]
+  },
+  {
+   "id": "atlantic",
+   "name": "The Atlantic",
+   "group": "ideas",
+   "kind": "list",
+   "home": "https://www.theatlantic.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "The Best Way to Solve Today’s Higher-Ed Crisis Comes From a 175-Year-Old Book",
+     "url": "https://upstract.com/x/6fbceacc41eaeb0f",
+     "gated": true,
+     "time": "2027-01-02T12:28:27.681811Z",
+     "id": "atlantic-0",
+     "title_zh": "解决当今高等教育危机的最佳方法来自一本175年前的书"
+    },
+    {
+     "title": "It’s Not You. It’s Your Politics",
+     "url": "https://upstract.com/x/7032244235639e1f",
+     "gated": true,
+     "time": "2027-01-02T12:28:27.681811Z",
+     "id": "atlantic-1",
+     "title_zh": "这不是你的问题，而是你的政治立场"
+    },
+    {
+     "title": "The Search for Four Republican Votes",
+     "url": "https://upstract.com/x/7cd5f5fdfad4a82e",
+     "gated": true,
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "atlantic-2",
+     "title_zh": "寻找四张共和党选票"
+    },
+    {
+     "title": "New Strikes on Iran, but No Signs of a New Strategy",
+     "url": "https://upstract.com/x/808a38337b2c6e6b",
+     "gated": true,
+     "time": "2027-01-02T03:28:27.681811Z",
+     "id": "atlantic-3",
+     "title_zh": "再次打击伊朗，却无新战略迹象"
+    },
+    {
+     "title": "Eight Big Predictions for Tech in 2027",
+     "url": "https://upstract.com/x/4b819f5ec67f2120",
+     "gated": true,
+     "id": "atlantic-4",
+     "title_zh": "2027年科技领域的八大预测"
+    },
+    {
+     "title": "Exclusive! Like You’ve Never Seen Before!",
+     "url": "https://upstract.com/x/b31637403f7e6197",
+     "gated": true,
+     "id": "atlantic-5",
+     "title_zh": "独家！前所未见的体验！"
+    },
+    {
+     "title": "Seven Books That Won’t Improve You",
+     "url": "https://upstract.com/x/b79bac1a2b3486e7",
+     "gated": true,
+     "id": "atlantic-6",
+     "title_zh": "七本不会让你变得更好的书"
+    }
+   ]
+  },
+  {
+   "id": "newyorker",
+   "name": "The New Yorker",
+   "group": "ideas",
+   "kind": "list",
+   "home": "https://www.newyorker.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Play Shuffalo: Saturday, January 2, 2027",
+     "url": "https://upstract.com/x/a968f5fe716dd482",
+     "gated": true,
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "newyorker-0",
+     "title_zh": "玩Shuffalo：2027年1月2日，星期六"
+    },
+    {
+     "title": "Getting Back What the Nazis Stole",
+     "url": "https://upstract.com/x/488d97da3789d884",
+     "gated": true,
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "newyorker-1",
+     "title_zh": "夺回纳粹偷走的东西"
+    },
+    {
+     "title": "The Lonely Bureaucrat",
+     "url": "https://www.newyorker.com/culture/photo-booth/the-lonely-bureaucrat",
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "newyorker-2",
+     "title_zh": "孤独的官僚"
+    },
+    {
+     "title": "Play Laugh Lines: Saturday, January 2, 2027",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/laugh-lines/2027/01/02",
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "newyorker-3",
+     "title_zh": "播放笑谈：2027年1月2日，星期六"
+    },
+    {
+     "title": "Play Catalogues: Saturday, January 2, 2027",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/catalogues/2027/01/02",
+     "time": "2027-01-02T11:28:27.681811Z",
+     "id": "newyorker-4",
+     "title_zh": "播放目录：2027年1月2日，星期六"
+    },
+    {
+     "title": "Play Catalogues: Friday, January 1, 2027",
+     "url": "https://upstract.com/x/48efa8acea016dd4",
+     "gated": true,
+     "id": "newyorker-5",
+     "title_zh": "播放目录：2027年1月1日，星期五"
+    },
+    {
+     "title": "Sweat It Out in the New Year",
+     "url": "https://upstract.com/x/428f965babfe6e40",
+     "gated": true,
+     "id": "newyorker-6",
+     "title_zh": "新年挥汗健身"
+    }
+   ]
+  },
+  {
+   "id": "unherd",
+   "name": "UnHerd",
+   "group": "ideas",
+   "kind": "list",
+   "home": "https://unherd.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "A modest proposal for a united Ireland",
+     "url": "https://upstract.com/x/de395607ff1c9dc8",
+     "gated": true,
+     "time": "2027-01-02T00:28:27.681811Z",
+     "id": "unherd-0",
+     "title_zh": "关于统一爱尔兰的温和提议"
+    },
+    {
+     "title": "Why the American Right is obsessed with Cuba",
+     "url": "https://unherd.com/2027/01/why-the-american-right-is-obsessed-with-cuba/?edition=us",
+     "time": "2027-01-02T00:28:27.681811Z",
+     "id": "unherd-1",
+     "title_zh": "为何美国右翼痴迷古巴"
+    },
+    {
+     "title": "Why wokeness will ride triumphant in 2027",
+     "url": "https://upstract.com/x/c2c20edd0b569937",
+     "gated": true,
+     "time": "2027-01-02T00:28:27.681811Z",
+     "id": "unherd-2",
+     "title_zh": "为何觉醒主义将在2027年凯旋"
+    },
+    {
+     "title": "Inside a ‘rape’ kangaroo court at Cornell",
+     "url": "https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us",
+     "id": "unherd-3",
+     "title_zh": "康奈尔大学‘强奸’袋鼠法庭内幕"
+    },
+    {
+     "title": "Harry Potter has re-enchanted Britain",
+     "url": "https://unherd.com/2027/01/harry-potter-has-re-enchanted-britain/?edition=us",
+     "id": "unherd-4",
+     "title_zh": "哈利·波特重新让英国着迷"
+    },
+    {
+     "title": "27 ways to survive the Hinge of History",
+     "url": "https://unherd.com/2027/01/27-ways-to-survive-the-hinge-of-history/?edition=us",
+     "id": "unherd-5",
+     "title_zh": "在历史转折点存活的27种方式"
+    },
+    {
+     "title": "Why Marxists are lazy",
+     "url": "https://upstract.com/x/ec4e5aed7770fe21",
+     "gated": true,
+     "id": "unherd-6",
+     "title_zh": "为何马克思主义者很懒惰"
+    }
+   ]
+  },
+  {
+   "id": "commentary",
+   "name": "Commentary",
+   "group": "ideas",
+   "kind": "list",
+   "home": "https://www.commentary.org/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "The Self-Discrediting of America-Haters",
+     "url": "https://upstract.com/x/5308af096757729c",
+     "gated": true,
+     "id": "commentary-0",
+     "title_zh": "仇美者的自我贬损"
+    },
+    {
+     "title": "Men of the Year",
+     "url": "https://upstract.com/x/8154c908117ae10f",
+     "gated": true,
+     "id": "commentary-1",
+     "title_zh": "年度人物"
+    },
+    {
+     "title": "What Comes After ‘Genocide’?",
+     "url": "https://www.commentary.org/seth-mandel/what-comes-after-genocide/",
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "commentary-2",
+     "title_zh": "‘种族灭绝’之后是什么？"
+    },
+    {
+     "title": "What Is a ‘Jewish Voter,’ and Why Do We Care?",
+     "url": "https://www.commentary.org/seth-mandel/what-is-a-jewish-voter-and-why-do-we-care/",
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "commentary-3",
+     "title_zh": "什么是‘犹太选民’，我们为什么关心？"
+    },
+    {
+     "title": "Donroe Doctrine",
+     "url": "https://www.commentary.org/noam-blum/donroe-doctrine/",
+     "time": "2026-12-31T14:28:27.681811Z",
+     "id": "commentary-4",
+     "title_zh": "唐罗主义"
+    },
+    {
+     "title": "Matan Kahana’s Bridge-Building",
+     "url": "https://upstract.com/x/7256fb7e5388ee62",
+     "gated": true,
+     "time": "2026-12-30T14:28:27.681811Z",
+     "id": "commentary-5",
+     "title_zh": "马坦·卡哈纳的架桥之举"
+    },
+    {
+     "title": "Droning On",
+     "url": "https://www.commentary.org/noam-blum/droning-on/",
+     "time": "2026-12-30T14:28:27.681811Z",
+     "id": "commentary-6",
+     "title_zh": "喋喋不休"
+    }
+   ]
+  },
+  {
+   "id": "alltop_tech",
+   "name": "科技",
+   "group": "alltop",
+   "kind": "list",
+   "home": "https://www.alltop.com/tech",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "China proposes its first comprehensive AI law to curb extreme risks and counter foreign curbs",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+     "source": "Why it matters:",
+     "id": "alltop_tech-0",
+     "title_zh": "中国提出首部全面人工智能法，以遏制极端风险并应对外国限制"
+    },
+    {
+     "title": "Hackers steal over 23,900 WhatsApp tokens to impersonate businesses",
+     "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+     "id": "alltop_tech-1",
+     "title_zh": "黑客窃取逾23,900个WhatsApp令牌以冒充企业"
+    },
+    {
+     "title": "ProjectDiscovery's AI agents push credential-stealing code into Nuclei templates",
+     "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+     "id": "alltop_tech-2",
+     "title_zh": "ProjectDiscovery的AI代理将窃取凭据的代码推入Nuclei模板"
+    },
+    {
+     "title": "European Commission plans EU copyright law review for the age of AI",
+     "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+     "id": "alltop_tech-3",
+     "title_zh": "欧盟委员会计划开展适应人工智能时代的欧盟版权法审查"
+    },
+    {
+     "title": "Google raises Pixel 11 prices by up to $350 to kick off 2027",
+     "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+     "id": "alltop_tech-4",
+     "title_zh": "谷歌将Pixel 11价格上调最高350美元，开启2027年"
+    },
+    {
+     "title": "Data center builders offer US households up to $10,000 as towns push back",
+     "url": "https://thenextweb.com/news/us-data-centre-builders-offer-residents-cash-towns-push-back",
+     "id": "alltop_tech-5",
+     "title_zh": "数据中心建设商向美国家庭提供最高1万美元，因城镇阻力加大"
+    },
+    {
+     "title": "Hackers target iOS 27 users with new d0wnp0ur exploit kit via hacked websites",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+     "source": "Why it matters:",
+     "id": "alltop_tech-6",
+     "title_zh": "黑客通过遭入侵网站利用新d0wnp0ur漏洞利用工具包瞄准iOS 27用户"
+    },
+    {
+     "title": "Plaud says data breach exposed user recordings, transcripts and AI summaries",
+     "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+     "id": "alltop_tech-7",
+     "title_zh": "Plaud称数据泄露暴露了用户录音、转录文本和AI摘要"
+    },
+    {
+     "title": "Foxit breach may affect login settings of 11,000 organisations",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "source": "Why it matters:",
+     "id": "alltop_tech-8",
+     "title_zh": "Foxit数据泄露可能影响1.1万家组织的登录设置"
+    },
+    {
+     "title": "Anthropic apologizes for sending Claude user data to outside vendor Sift",
+     "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+     "id": "alltop_tech-9",
+     "title_zh": "Anthropic为将Claude用户数据发送给外部供应商Sift致歉"
+    }
+   ]
+  },
+  {
+   "id": "alltop_business",
+   "name": "商业",
+   "group": "alltop",
+   "kind": "list",
+   "home": "https://www.alltop.com/business",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Oil prices surge on crypto platforms after US and Israeli strikes on Iran",
+     "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "id": "alltop_business-0",
+     "title_zh": "美国和以色列打击伊朗后，加密货币平台油价飙升"
+    },
+    {
+     "title": "BYD posts weakest sales growth in six years with 4.6 million vehicles sold in 2026",
+     "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+     "source": "Why it matters:",
+     "id": "alltop_business-1",
+     "title_zh": "比亚迪2026年售出460万辆汽车，创六年来最弱销售增长"
+    },
+    {
+     "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+     "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+     "id": "alltop_business-2",
+     "title_zh": "意大利公用事业公司A2A称客户数据在AI辅助网络攻击中被盗"
+    },
+    {
+     "title": "Trump raises US tariffs on Canadian cars and auto parts to 35%",
+     "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+     "source": "Why it matters:",
+     "id": "alltop_business-3",
+     "title_zh": "特朗普将加拿大汽车及零部件美国关税提高至35%"
+    },
+    {
+     "title": "North American movie ticket sales hit a seven-year high of $10.6 billion in 2026",
+     "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+     "id": "alltop_business-4",
+     "title_zh": "北美2026年电影票房达106亿美元，创七年新高"
+    },
+    {
+     "title": "Berkshire Hathaway beats the S&P 500 in 2026 by its widest margin in four years",
+     "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+     "id": "alltop_business-5",
+     "title_zh": "伯克希尔·哈撒韦2026年跑赢标普500指数的幅度为四年来最大"
+    },
+    {
+     "title": "Turkish investment funds collapse creates a headache for Erdogan after $18B loss",
+     "url": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+     "id": "alltop_business-6",
+     "title_zh": "土耳其投资基金崩盘致180亿美元损失，令埃尔多安头疼"
+    },
+    {
+     "title": "Ford CEO Farley warns American automakers face a perfect storm",
+     "url": "https://fortune.com/article/come-to-jesus-moment-ford-jim-farley-ceo-chinese-evs-fseries-trucks-american-automakers/",
+     "id": "alltop_business-7",
+     "title_zh": "福特首席执行官法利警告美国车企面临完美风暴"
+    },
+    {
+     "title": "Pay-as-you-go solar expands across sub-Saharan Africa",
+     "url": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+     "id": "alltop_business-8",
+     "title_zh": "即付即用太阳能扩展至撒哈拉以南非洲"
+    },
+    {
+     "title": "Former officials warn Bank of England faces biggest credibility test in G7",
+     "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+     "id": "alltop_business-9",
+     "title_zh": "前官员警告英格兰银行面临七国集团中最大的可信度考验"
+    }
+   ]
+  },
+  {
+   "id": "alltop_world",
+   "name": "世界",
+   "group": "alltop",
+   "kind": "list",
+   "home": "https://www.alltop.com/world",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Iran launches retaliatory strikes against Israel after US and Israeli attacks",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+     "id": "alltop_world-0",
+     "title_zh": "美国和以色列袭击后，伊朗对以色列发动报复性打击"
+    },
+    {
+     "title": "Nearly 100 people killed in US and Israeli strikes across Iran",
+     "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+     "id": "alltop_world-1",
+     "title_zh": "美国和以色列对伊朗各地打击造成近100人死亡"
+    },
+    {
+     "title": "US and Israeli strikes kill 97 and wound 389 in Iran, health ministry says",
+     "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+     "id": "alltop_world-2",
+     "title_zh": "伊朗卫生部称美国和以色列打击造成伊朗97人死亡、389人受伤"
+    },
+    {
+     "title": "Iran bans oil tankers in Persian Gulf and threatens to target ports",
+     "url": "https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/",
+     "id": "alltop_world-3",
+     "title_zh": "伊朗禁止油轮进入波斯湾并威胁瞄准港口"
+    },
+    {
+     "title": "Colombia strikes narco-trafficking group, leaving at least 31 dead",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+     "id": "alltop_world-4",
+     "title_zh": "哥伦比亚打击贩毒集团，造成至少31人死亡"
+    },
+    {
+     "title": "Missiles fly over occupied West Bank as Iran retaliates for US-Israeli strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+     "id": "alltop_world-5",
+     "title_zh": "伊朗就美以打击实施报复，导弹飞越被占领的约旦河西岸"
+    },
+    {
+     "title": "New Prime Minister Eisenkot warns Israelis to prepare for challenging days of war with Iran",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+     "id": "alltop_world-6",
+     "title_zh": "新任总理艾森科特警告以色列人准备迎接与伊朗战争的艰难日子"
+    },
+    {
+     "title": "Iran is likely to escalate rather than back down after new attack, experts say",
+     "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
+     "id": "alltop_world-7",
+     "title_zh": "专家称伊朗在遭新袭击后可能升级而非退让"
+    },
+    {
+     "title": "US warns of Cuba's drone program after striking military facility in Havana",
+     "url": "https://nypost.com/2027/01/01/us-news/cuba-ramped-up-drone-program-after-us-captured-maduro-rely-on-china-for-parts-intel-report/",
+     "id": "alltop_world-8",
+     "title_zh": "美国打击哈瓦那军事设施后警告古巴无人机项目"
+    },
+    {
+     "title": "Russia and Ukraine trade violation claims as 48-hour New Year truce ends",
+     "url": "https://www.washingtonexaminer.com/news/world/4848784/ukraine-russia-exchange-prisoners-airstrikes-ceasefire/",
+     "id": "alltop_world-9",
+     "title_zh": "48小时新年停火结束后，俄乌互相指责违反停火"
+    }
+   ]
+  },
+  {
+   "id": "alltop_science",
+   "name": "科学",
+   "group": "alltop",
+   "kind": "list",
+   "home": "https://www.alltop.com/science",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Quadrantid meteor shower is set to peak on Sunday night",
+     "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+     "id": "alltop_science-0",
+     "title_zh": "象限仪座流星雨将于周日夜间达到峰值"
+    },
+    {
+     "title": "Probiotic enhances blood pressure drug in preclinical study, researchers find",
+     "url": "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html",
+     "id": "alltop_science-1",
+     "title_zh": "研究人员发现益生菌在临床前研究中增强降压药效果"
+    },
+    {
+     "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+     "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/",
+     "id": "alltop_science-2",
+     "title_zh": "可生物降解防晒霜达到SPF 76并可在皮肤上停留数日"
+    },
+    {
+     "title": "Bacterial debris can reset cells' internal clocks, study finds",
+     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "id": "alltop_science-3",
+     "title_zh": "研究发现细菌碎片可重置细胞内部时钟"
+    },
+    {
+     "title": "Misophonia has genetic ties to anxiety and depression, study finds",
+     "url": "https://www.sciencealert.com/misophonia-has-genetic-ties-to-anxiety-and-depression-study-finds",
+     "id": "alltop_science-4",
+     "title_zh": "研究发现恐音症与焦虑和抑郁存在遗传关联"
+    },
+    {
+     "title": "CERN scientists find evidence of 50-year-old empty space prediction",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+     "id": "alltop_science-5",
+     "title_zh": "CERN科学家发现50年前空无空间预测的证据"
+    },
+    {
+     "title": "Antarctic sea ice collapse in 2022 sparked a massive algal bloom and sulfur surge",
+     "url": "https://www.sciencealert.com/antarctic-sea-ice-collapse-in-2022-triggered-a-massive-algal-bloom-and-a-surge-in-atmospheric-sulfur",
+     "id": "alltop_science-6",
+     "title_zh": "2022年南极海冰崩塌引发大规模藻华和硫激增"
+    },
+    {
+     "title": "Spaceflight outlets highlight Artemis III, Starship and Blue Moon missions for 2027",
+     "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+     "id": "alltop_science-7",
+     "title_zh": "航天媒体聚焦2027年阿尔忒弥斯3号、星舰和蓝色月球任务"
+    },
+    {
+     "title": "Northwestern researchers find vaccine timing key to immune response",
+     "url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+     "id": "alltop_science-8",
+     "title_zh": "西北大学研究人员发现疫苗接种时机是免疫响应的关键"
+    },
+    {
+     "title": "Scientists link two types of brain cells to depression for first time",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "id": "alltop_science-9",
+     "title_zh": "科学家首次将两类脑细胞与抑郁症联系起来"
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "group": "social",
+   "kind": "list",
+   "home": "https://www.reddit.com/",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "A cheetah's tail works like a biological stabilizer, allowing it to make rapid directional changes while pursuing prey at high…",
+     "url": "https://www.reddit.com/r/Damnthatsinteresting/comments/1yzlssl/a_cheetahs_tail_works_like_a_biological/",
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/Damnthatsinteresting",
+     "id": "reddit-0",
+     "title_zh": "猎豹的尾巴如同生物稳定器，使其在高速追捕猎物时能迅速改变方向……"
+    },
+    {
+     "title": "Hope everyone is ok! Any Wellington central flooding to look out for?",
+     "url": "https://upstract.com/x/382db9c90677fec9",
+     "gated": true,
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/Wellington",
+     "id": "reddit-1",
+     "title_zh": "希望大家都没事！惠灵顿市中心有需要留意的洪水吗？"
+    },
+    {
+     "title": "Drawing a baseball player every day until the lockout is over. Day 32 - Joba Chamberlain",
+     "url": "https://i.redd.it/w141wnfmnabi1.jpeg",
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/baseball",
+     "id": "reddit-2",
+     "title_zh": "每天画一名棒球运动员，直到停摆结束。第32天——乔巴·张伯伦"
+    },
+    {
+     "title": "Modder unlocks 157% more CUDA cores and Tensor Cores on GeForce GTX 1650 | VideoCardz.com",
+     "url": "https://upstract.com/x/4e8e9cd3d7ee5425",
+     "gated": true,
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/pcmasterrace",
+     "id": "reddit-3",
+     "title_zh": "改装者解锁GeForce GTX 1650上多157%的CUDA核心和Tensor核心 | VideoCardz.com"
+    },
+    {
+     "title": "Ich_iel",
+     "url": "https://www.reddit.com/r/ich_iel/comments/1yzkyod/ich_iel/",
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/ich_iel",
+     "id": "reddit-4",
+     "title_zh": "Ich_iel"
+    },
+    {
+     "title": "I saw an almost perfect rectangle in the clouds today in Kauai",
+     "url": "https://i.redd.it/3cgz9znps7bi1.jpeg",
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/mildlyinteresting",
+     "id": "reddit-5",
+     "title_zh": "我今天在考艾岛的云中看到了一个近乎完美的矩形"
+    },
+    {
+     "title": "Looking for feedback on my first font",
+     "url": "https://upstract.com/x/55d90988047becb3",
+     "gated": true,
+     "time": "2027-01-02T14:25:27.681811Z",
+     "source": "r/webdev",
+     "id": "reddit-6",
+     "title_zh": "寻求对我第一款字体的反馈"
+    },
+    {
+     "title": "TIL that in the 1700s, a man named Timothy Dexter tried to troll rival businessmen by following their terrible advice—like…",
+     "url": "https://www.reddit.com/r/todayilearned/comments/1yzn5ss/til_that_in_the_1700s_a_man_named_timothy_dexter/",
+     "time": "2027-01-02T14:25:27.681811Z",
+     "id": "reddit-7",
+     "title_zh": "今天我了解到，18世纪一个名叫蒂莫西·德克斯特的人试图通过遵循竞争对手的糟糕建议来戏弄他们——比如……"
+    }
+   ]
+  },
+  {
+   "id": "google_trends",
+   "name": "Google Trends",
+   "group": "social",
+   "kind": "list",
+   "home": "https://trends.google.com/trending?geo=US",
+   "lang": "en",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Team news: Confirmed Liverpool line-up v Coventry City",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-coventry-city",
+     "source": "Liverpool FC",
+     "traffic": "1k+",
+     "id": "google_trends-0",
+     "title_zh": "球队新闻：利物浦对阵考文垂城的确认首发阵容"
+    },
+    {
+     "title": "3 Great Paramount+ Series to Binge-Watch This Weekend (Jan 2-3) (#2 Is a Brand-New Heist Thriller)",
+     "url": "https://movieweb.com/paramount-series-binge-january-2-2027/",
+     "source": "MovieWeb",
+     "traffic": "1k+",
+     "id": "google_trends-1",
+     "title_zh": "本周末（1月2-3日）值得刷完的3部优质Paramount+剧集（第2部是全新劫案惊悚剧）"
+    },
+    {
+     "title": "Preview: Fiorentina vs Lazio - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-lazio-prediction-team-news-lineups_612159.html",
+     "source": "Sports Mole",
+     "traffic": "500+",
+     "id": "google_trends-2",
+     "title_zh": "前瞻：佛罗伦萨对阵拉齐奥——预测、球队新闻、阵容"
+    },
+    {
+     "title": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+     "url": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
+     "source": "Fox News",
+     "traffic": "500+",
+     "id": "google_trends-3",
+     "title_zh": "来自被颠覆的共和党据点的离任议员揭示一个红州做对了什么：‘从未公开说过’"
+    },
+    {
+     "title": "Divisive Bravo show ‘Small Town Trouble: Texas’ mysteriously yanked from streaming platforms days after season finale",
+     "url": "https://pagesix.com/2027/01/01/entertainment/divisive-bravo-show-small-town-trouble-texas-pulled-from-streaming-platforms/",
+     "source": "Page Six",
+     "traffic": "500+",
+     "id": "google_trends-4",
+     "title_zh": "颇具争议的Bravo节目《小镇麻烦：得克萨斯》在季终几天后神秘地从流媒体平台下架"
+    },
+    {
+     "title": "2027 Rose Parade: When and where to watch live for free",
+     "url": "https://ktla.com/news/rose-parade/2027-rose-parade-watch-live-free/",
+     "source": "KTLA",
+     "traffic": "200+",
+     "id": "google_trends-5",
+     "title_zh": "2027年玫瑰游行：何时何地免费观看直播"
+    }
+   ]
+  },
+  {
+   "id": "pepper",
+   "name": "Pepper.pl",
+   "group": "deals",
+   "kind": "deals",
+   "home": "https://www.pepper.pl/najgoretsze",
+   "lang": "pl",
+   "status": "fail",
+   "error": "parsed 0 items (page layout may have changed)",
+   "items": []
+  },
+  {
+   "id": "mydealz",
+   "name": "mydealz",
+   "group": "deals",
+   "kind": "deals",
+   "home": "https://www.mydealz.de/heisseste",
+   "lang": "de",
+   "status": "fail",
+   "error": "parsed 0 items (page layout may have changed)",
+   "items": []
+  },
+  {
+   "id": "bankier",
+   "name": "Bankier 开户奖励榜",
+   "group": "money",
+   "kind": "bank",
+   "home": "https://www.bankier.pl/smart/konta-z-premia-ranking",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "rank": 1,
+     "title": "Bank Millennium - Millennium 360°",
+     "bank": "Bank Millennium",
+     "product": "Millennium 360°",
+     "promoted": false,
+     "bonus_max": 1000,
+     "label": "Zwycięzca rankingu „Złoty Bankier 2026” - najlepsze konto osobiste",
+     "account_fee": "0 zł",
+     "bonus_text": "- 200 zł za otwarcie konta Millennium 360° z kartą debetową, wyrażenie zgód marketingowych oraz w ciągu 14 dni od otwarcia: rejestrację numeru do przelewów BLIK w aplikacji, zapewnienie wpływów min. 1500 zł (dla osób w wieku 18–25 lat) lub 3000 zł (26+) i wykonanie min. 5 płatności portfelem mobilnym (np. Apple Pay, Google Pay) w sklepach stacjonarnych - 300 zł za wpływy min. 1500 zł (18–25 lat) lub 3000 zł (26+) oraz transakcje na łączną kwotę min. 1000 zł (kartą debetową stacjonarnie/online lub portfelem mobilnym wyłącznie stacjonarnie) w każdym z 6 kolejnych miesięcy po miesiącu otwarcia ko",
+     "url": "https://www.bankier.pl/e/lead/2195/label=PPF/?source=wpkb",
+     "id": "bankier-0",
+     "title_zh": "Bank Millennium - Millennium 360°",
+     "bonus_zh": "开Millennium 360°并同意营销，14天内BLIK入账1500/3000兹、5笔手机支付得200兹；6个月每月入账达标且交易1000兹得300兹。"
+    },
+    {
+     "rank": 2,
+     "title": "ING Bank Śląski - Konto w Planie ING Go",
+     "bank": "ING Bank Śląski",
+     "product": "Konto w Planie ING Go",
+     "promoted": true,
+     "bonus_max": 800,
+     "label": "Oferta promowana - Do 6% na Otwartym Koncie Oszczędnościowym",
+     "account_fee": "0 zł",
+     "bonus_text": "- do 800 zł premii za założenie konta osobistego z kontem oszczędnościowym i kartą do konta w aplikacji Moje ING i spełnienie wszystkich warunków promocji \"Konta pełne korzyści\"",
+     "url": "https://www.bankier.pl/e/lead/1675/label=PPF/?source=wpkb",
+     "id": "bankier-1",
+     "title_zh": "ING Bank Śląski - ING Go 计划账户",
+     "bonus_zh": "开立个人账户、储蓄账户和银行卡，使用Moje ING应用并满足全部条件，最高获800兹罗提。"
+    },
+    {
+     "rank": 3,
+     "title": "Alior Bank - Alior Konto",
+     "bank": "Alior Bank",
+     "product": "Alior Konto",
+     "promoted": false,
+     "bonus_max": 800,
+     "account_fee": "0 zł",
+     "bonus_text": "Aby otrzymać 800 zł premii w promocji Alior Banku, należy wpisać kod START800 podczas wypełniania wniosku i spełnić warunki. Premia: 1. Nagroda na start - 100 zł - jeżeli otworzysz konto z kartą w aplikacji Alior Mobile składając wniosek o konto i kartę bezpośrednio w aplikacji lub rozpoczynając wniosek online i wybierając podpisanie umowy w aplikacji Alior Mobile. W ciągu 7 dni od zawarcia umowy dodasz kartę do portfela cyfrowego, wykonasz nią co najmniej jedną płatność mobilną. 2. Nagroda drugiego stopnia: - do 600 zł – po 100 zł za każdy z kolejnych 6 miesięcy – otrzymasz jeśli spełnisz łąc",
+     "url": "https://www.bankier.pl/e/lead/3154/label=PPF/?source=wpkb",
+     "id": "bankier-2",
+     "title_zh": "Alior Bank - Alior 账户",
+     "bonus_zh": "Alior Bank：用码START800开户并办卡，7天内绑卡并移动支付得100兹罗提；连续6个月达标每月100兹罗提，最高共800兹罗提。"
+    },
+    {
+     "rank": 4,
+     "title": "BNP Paribas Bank Polska - Konto Otwarte na Ciebie",
+     "bank": "BNP Paribas Bank Polska",
+     "product": "Konto Otwarte na Ciebie",
+     "promoted": true,
+     "bonus_max": 1100,
+     "label": "Oferta promowana do 1100 zł premii i do 8% na lokacie z rosnącym oprocentowaniem",
+     "account_fee": "0 zł",
+     "bonus_text": "Zyskaj do 900 zł: - 75 zł za każdy miesiąc, w którym zapewnisz wpływ na konto min. 1500 zł, wykonasz min. 10 transakcji bezgotówkowych Kartą Otwartą na Świat (nie wliczają się płatności BLIK) oraz min. 1 raz zalogujesz się do aplikacji mobilnej GOmobile; - warunki należy spełniać przez maksymalnie 12 kolejnych miesięcy (kartę debetową należy zamówić w dniu otwarcia konta); - na koniec każdego badanego miesiąca musisz mieć wyrażone zgody na marketing elektroniczny i telefoniczny oraz brak sprzeciwu na przetwarzanie danych osobowych i profilowanie. Zyskaj 200 zł za: - otwarcie Konta Lokacyjnego ",
+     "url": "https://www.bankier.pl/e/lead/1665/label=PPF/?source=wpkb",
+     "id": "bankier-3",
+     "title_zh": "BNP Paribas Bank Polska - Otwarte na Ciebie 账户",
+     "bonus_zh": "最高900兹罗提：每月入账≥1500兹罗提、10笔非现金卡交易并登录App，持续最多12个月；另开存款账户得200兹罗提。"
+    },
+    {
+     "rank": 5,
+     "title": "Crédit Agricole - Konto dla Ciebie MAX",
+     "bank": "Crédit Agricole",
+     "product": "Konto dla Ciebie MAX",
+     "promoted": true,
+     "bonus_max": 500,
+     "label": "Oferta promowana - do 500 zł premii + 7% na Rachunku Oszczędzam Plus",
+     "account_fee": "0 zł",
+     "bonus_text": "Zyskaj nawet 500 zł zwrotów za zakupy - zwrócimy Ci 3% wartości za codzienne zakupy kartą lub BLIKIEM. Zyskasz do 50 zł miesięcznie przez 10 miesięcy, pod warunkiem wykonania min. 10 transakcji w miesiącu. Obowiązuje Regulamin.",
+     "url": "https://www.bankier.pl/e/lead/1362/label=PPF/?source=wpkb",
+     "id": "bankier-4",
+     "title_zh": "Crédit Agricole - Konto dla Ciebie MAX",
+     "bonus_zh": "最高返现500兹罗提：用卡或BLIK日常消费返3%，每月最高50兹罗提共10个月，需每月至少10笔交易。"
+    },
+    {
+     "rank": 6,
+     "title": "Bank Pekao - Konto Przekorzystne",
+     "bank": "Bank Pekao",
+     "product": "Konto Przekorzystne",
+     "promoted": false,
+     "bonus_max": 2700,
+     "account_fee": "0 zł",
+     "bonus_text": "- 100 zł - za otwarcie i aktywność na koncie: otwarcie konta z kartą do tego konta, aplikacją PeoPay i Pekao24, zalogowanie się do jednego z nich, złożenie oświadczenia i zgód marketingowe oraz wykonanie min. 10 transakcji bezgotówkowych kartą do tego konta do końca miesiąca następującego po miesiącu otwarcia - 200 zł za zrobienie min. 10 transakcji bezgotówkowych kartą do Konta Przekorzystnego w 2. i 3. miesiącu kalendarzowym po miesiącu otwarcia konta - do 2400 zł zwrotu za przystąpienie do Promocji Podróżnej. Płać swoją złotą kartą do konta lub BLIKIEM i zyskaj nawet 2400 zł na wydatki podr",
+     "url": "https://www.bankier.pl/e/lead/3297/label=PPF/?source=wpkb",
+     "id": "bankier-5",
+     "title_zh": "Bank Pekao - Przekorzystne 账户",
+     "bonus_zh": "开户登录App并同意营销次月底前刷10笔得100；第2-3月各刷10笔得200；旅行促销用金卡/BLIK返最高2400"
+    },
+    {
+     "rank": 7,
+     "title": "Erste Bank Polska - Konto Smart",
+     "bank": "Erste Bank Polska",
+     "product": "Konto Smart",
+     "promoted": false,
+     "bonus_max": 1350,
+     "label": "700 zł premii i 4,5% na Lokacie na powitanie",
+     "account_fee": "0 - 6 zł",
+     "bonus_text": "Na bonus do 1350 zł składa się: - do 700 zł (4 x 150 zł + 100 zł) – za aktywność przez 4 miesiące po otwarciu konta: wpływ min. 2000 zł, płatności kartą/BLIKIEM na min. 300 zł, wpłata min. 100 zł na Moje Cele i logowanie w aplikacji (+100 zł za komplet warunków w każdym z 4 miesięcy) - do 300 zł rocznie – 1% zwrotu (do 25 zł/mies.) za opłacanie faktur za media z konta i ich zgłaszanie w Erste online - do 350 zł z kontem dla dziecka (7–17 lat) – 50 zł na e-karcie do Żabki oraz 20% zwrotu za płatności kartą/BLIKIEM (do 50 zł/mies. przez 6 miesięcy) - promocja „do 700 zł na dobry początek” trwa d",
+     "url": "https://www.bankier.pl/e/lead/2765/label=PPF/?source=wpkb",
+     "id": "bankier-6",
+     "title_zh": "Erste Bank Polska - Smart 账户",
+     "bonus_zh": "最高1350兹罗提开户4月每月入账2000、消费300、存100并登录得700；账单返现年最高300；儿童账户最高350"
+    },
+    {
+     "rank": 8,
+     "title": "mBank - eKonto do usług",
+     "bank": "mBank",
+     "product": "eKonto do usług",
+     "promoted": false,
+     "bonus_max": 1300,
+     "account_fee": "0 zł",
+     "bonus_text": "- do 300 zł w bonach do Biedronki (6 bonów po 50 zł przez 6 miesięcy) – za zapis do promocji na stronie, złożenie tego samego dnia wniosku o eKonto do usług z kartą Mastercard (ze zgodami na mOkazje, umowa do 4.02.2027 r.) oraz zapewnienie w każdym z 6 pełnych miesięcy jednorazowego wpływu min. 2000 zł i płatności kartą na min. 350 zł (nie liczą się transakcje BLIK) - 200 zł na start – za jednorazowy wpływ min. 2000 zł i otwarcie rachunku Moje cele w ciągu 7 dni od otwarcia konta oraz płatności kartą na min. 350 zł do końca 1. pełnego miesiąca - do 300 zł za aktywność (po 100 zł w 2., 3. i 4. ",
+     "url": "https://www.bankier.pl/e/lead/3330/label=PPF/?source=wpkb",
+     "id": "bankier-7",
+     "title_zh": "mBank - eKonto 服务账户",
+     "bonus_zh": "最高300券(6×50/6月)：报名+同日eKonto/Mastercard，6月每月入账≥2000、刷卡≥350；200启动奖需7日开Moje cele+入账≥2000、首月刷卡≥350；活动奖最高300。"
+    },
+    {
+     "rank": 9,
+     "title": "UniCredit - Konto osobiste (Pakiet Easy)",
+     "bank": "UniCredit",
+     "product": "Konto osobiste (Pakiet Easy)",
+     "promoted": true,
+     "bonus_max": null,
+     "label": "Oferta promowana - 2,5% na koncie oszczędnościowym i 3,5% na lokacie!",
+     "account_fee": "0 zł",
+     "url": "https://www.bankier.pl/e/lead/3231/label=PPF/?source=wpkb",
+     "id": "bankier-8",
+     "title_zh": "UniCredit - 个人账户（Easy 套餐）"
+    },
+    {
+     "rank": 10,
+     "title": "PKO Bank Polski - Konto za Zero",
+     "bank": "PKO Bank Polski",
+     "product": "Konto za Zero",
+     "promoted": false,
+     "bonus_max": 900,
+     "account_fee": "0 zł",
+     "bonus_text": "- do 600 zł – otwórz online PKO Konto za Zero z kartą Visa, wpisz kod PROSTO i spełnij pozostałe warunki promocji „Prosty zwrot” - do 300 zł – otwórz online PKO Konto Dziecka (0-12 lat) lub PKO Konto dla Młodych (13-17), wpisz kod PROSTO i spełnijcie pozostałe warunki promocji „Prosty zwrot”",
+     "url": "https://www.bankier.pl/e/lead/2832/label=PPF/?source=wpkb",
+     "id": "bankier-9",
+     "title_zh": "PKO Bank Polski - 零费用账户",
+     "bonus_zh": "在线开PKO Konto za Zero+Visa，填码PROSTO并满足活动，最高600兹；在线开儿童/青少年账户填码PROSTO，最高300兹。"
+    },
+    {
+     "rank": 11,
+     "title": "VeloBank - VeloKonto",
+     "bank": "VeloBank",
+     "product": "VeloKonto",
+     "promoted": false,
+     "bonus_max": 600,
+     "account_fee": "0 zł",
+     "bonus_text": "- Do 600 zł za aktywność, przez 12 miesięcy (maksymalnie 50 zł w każdym miesiącu). - Cashback naliczany jest od drugiego poziomu programu za aktywne korzystanie z Moich rachunków oraz za zakup biletów, parkingów, E-Winiet i autostrad. Możesz go wypłacić na swoje konto osobiste lub oszczędnościowe w VeloBanku. Kwoty niewykorzystanego cashbacku wygasają po upływie 12 miesięcy od zakończenia miesiąca, w którym dokonano jego naliczenia.",
+     "url": "https://www.bankier.pl/e/lead/1561/label=PPF/?source=wpkb",
+     "id": "bankier-10",
+     "title_zh": "VeloBank - VeloKonto",
+     "bonus_zh": "VeloBank活跃使用账户及购票/停车/收费公路，每月最高返50兹，持续12月共最高600兹；返现可提现，12月后过期。"
+    },
+    {
+     "rank": 12,
+     "title": "Nest Bank - Nest Konto",
+     "bank": "Nest Bank",
+     "product": "Nest Konto",
+     "promoted": false,
+     "bonus_max": 1060,
+     "account_fee": "0 zł",
+     "bonus_text": "Premia za wynagrodzenie – do 700 zł: - 200 zł za pierwszy wpływ wynagrodzenia. 50 zł za każdy kolejny wpływ wynagrodzenia (maksymalnie do 10 miesięcy) Zwrot za zakupy (moneyback) – do 360 zł: - do 360 zł - zwrot za zakupy: 2% zwrotu za płatności kartą lub BLIKIEM, jeśli w tym samym miesiącu zapewnisz wpływ wynagrodzenia. Maksymalnie 30 zł miesięcznie przez 12 miesięcy.",
+     "url": "https://www.bankier.pl/e/lead/3022/label=PPF/?source=wpkb",
+     "id": "bankier-11",
+     "title_zh": "Nest Bank - Nest 账户",
+     "bonus_zh": "工资奖最高700：首笔200，后续每笔50≤10月；卡/BLIK返现最高360：有工资入账返2%，月上限30共12月。"
+    },
+    {
+     "rank": 13,
+     "title": "Volkswagen Bank - Konto osobiste e-direct",
+     "bank": "Volkswagen Bank",
+     "product": "Konto osobiste e-direct",
+     "promoted": false,
+     "bonus_max": null,
+     "account_fee": "0 zł",
+     "url": "https://www.bankier.pl/e/lead/37/label=PPF/?source=wpkb",
+     "id": "bankier-12",
+     "title_zh": "Volkswagen Bank - e-direct 个人账户"
+    }
+   ],
+   "changes": {
+    "prev": "2026-12-31",
+    "added": [
+     {
+      "title": "Crédit Agricole - Konto dla Ciebie MAX",
+      "rank": 5
+     }
+    ],
+    "removed": [
+     {
+      "title": "Revolut - Konto osobiste (Plan Standard)",
+      "rank": 3
+     }
+    ],
+    "moved": [
+     {
+      "title": "ING Bank Śląski - Konto w Planie ING Go",
+      "from": 8,
+      "to": 2
+     },
+     {
+      "title": "Alior Bank - Alior Konto",
+      "from": 2,
+      "to": 3
+     },
+     {
+      "title": "Bank Pekao - Konto Przekorzystne",
+      "from": 7,
+      "to": 6
+     },
+     {
+      "title": "Erste Bank Polska - Konto Smart",
+      "from": 5,
+      "to": 7
+     },
+     {
+      "title": "mBank - eKonto do usług",
+      "from": 6,
+      "to": 8
+     },
+     {
+      "title": "UniCredit - Konto osobiste (Pakiet Easy)",
+      "from": 12,
+      "to": 9
+     },
+     {
+      "title": "PKO Bank Polski - Konto za Zero",
+      "from": 9,
+      "to": 10
+     },
+     {
+      "title": "VeloBank - VeloKonto",
+      "from": 10,
+      "to": 11
+     },
+     {
+      "title": "Nest Bank - Nest Konto",
+      "from": 11,
+      "to": 12
+     }
+    ],
+    "bonus": []
+   }
+  },
+  {
+   "id": "piecsmakow",
+   "name": "Pięć Smaków 亚洲电影节",
+   "group": "film",
+   "kind": "events",
+   "home": "https://www.piecsmakow.pl/program/kalendarz",
+   "lang": "pl",
+   "status": "idle",
+   "error": null,
+   "items": []
+  },
+  {
+   "id": "muranow_en",
+   "name": "Kino Muranów · 英文字幕场",
+   "group": "film",
+   "kind": "events",
+   "home": "https://kinomuranow.pl/cykle-filmowe/english-friendly-screenings-english-subtitles-seans-z-polskimi-i-angielskimi-napisami",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Natura miłości",
+     "url": "https://kinomuranow.pl/film/natura-milosci-0",
+     "shows": [
+      {
+       "at": "2027-01-03T15:15"
+      }
+     ],
+     "id": "muranow_en-0",
+     "title_zh": "爱的自然"
+    },
+    {
+     "title": "Na los szczęścia, Baltazarze",
+     "url": "https://kinomuranow.pl/film/na-los-szczescia-baltazarze",
+     "shows": [
+      {
+       "at": "2027-01-09T16:00"
+      }
+     ],
+     "id": "muranow_en-1",
+     "title_zh": "幸运吧，巴尔塔萨"
+    },
+    {
+     "title": "Aleksander Newski",
+     "url": "https://kinomuranow.pl/film/aleksander-newski",
+     "shows": [
+      {
+       "at": "2027-01-16T16:00"
+      }
+     ],
+     "id": "muranow_en-2",
+     "title_zh": "亚历山大·涅夫斯基"
+    }
+   ]
+  },
+  {
+   "id": "muranow_fest",
+   "name": "Kino Muranów · 影展与专题",
+   "group": "film",
+   "kind": "events",
+   "home": "https://kinomuranow.pl/festiwale-i-przeglady",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Timeless Winter",
+     "url": "https://kinomuranow.pl/festiwale-i-przeglady/timeless-winter-9-stycznia-31-marca",
+     "tag": "Festiwal",
+     "start": "2027-01-09",
+     "end": "2027-03-31",
+     "id": "muranow_fest-0",
+     "title_zh": "永恒之冬",
+     "tag_zh": "电影节"
+    },
+    {
+     "title": "Tydzień Filmu Niemieckiego",
+     "url": "https://kinomuranow.pl/festiwale-i-przeglady/tydzien-filmu-niemieckiego-15-21-stycznia",
+     "tag": "Festiwal",
+     "start": "2027-01-15",
+     "end": "2027-01-21",
+     "id": "muranow_fest-1",
+     "tag_zh": "电影节",
+     "title_zh": "德国电影周"
+    }
+   ]
+  },
+  {
+   "id": "iluzjon",
+   "name": "Iluzjon 国家电影资料馆",
+   "group": "film",
+   "kind": "events",
+   "home": "https://www.iluzjon.fn.org.pl/repertuar.html",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Natura miłości",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/7988/natura-milosci.html?rep=961",
+     "place": "Stolica",
+     "shows": [
+      {
+       "at": "2027-01-02T14:30"
+      },
+      {
+       "at": "2027-01-03T19:45"
+      },
+      {
+       "at": "2027-01-04T19:45"
+      },
+      {
+       "at": "2027-01-05T17:30"
+      },
+      {
+       "at": "2027-01-07T17:30"
+      },
+      {
+       "at": "2027-01-08T16:00"
+      }
+     ],
+     "id": "iluzjon-0",
+     "title_zh": "爱的自然"
+    },
+    {
+     "title": "Córki góry",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/7767/corki-gory.html?rep=962",
+     "place": "Mała Czarna",
+     "shows": [
+      {
+       "at": "2027-01-02T15:30"
+      },
+      {
+       "at": "2027-01-03T15:30"
+      },
+      {
+       "at": "2027-01-04T15:30"
+      },
+      {
+       "at": "2027-01-05T16:00"
+      }
+     ],
+     "id": "iluzjon-1",
+     "title_zh": "山之女"
+    },
+    {
+     "title": "Przez ścianę",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/8012/przez-sciane.html?rep=963",
+     "place": "Stolica",
+     "shows": [
+      {
+       "at": "2027-01-02T17:30"
+      },
+      {
+       "at": "2027-01-03T17:30"
+      },
+      {
+       "at": "2027-01-04T18:00"
+      },
+      {
+       "at": "2027-01-05T20:00"
+      },
+      {
+       "at": "2027-01-07T20:15"
+      },
+      {
+       "at": "2027-01-09T14:00"
+      },
+      {
+       "at": "2027-01-10T11:30"
+      },
+      {
+       "at": "2027-01-11T16:00"
+      },
+      {
+       "at": "2027-01-12T15:45"
+      },
+      {
+       "at": "2027-01-13T20:00"
+      }
+     ],
+     "id": "iluzjon-2",
+     "title_zh": "穿墙而过"
+    },
+    {
+     "title": "Club Kid",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/8079/club-kid.html?rep=982",
+     "place": "Mała Czarna",
+     "shows": [
+      {
+       "at": "2027-01-02T17:45"
+      },
+      {
+       "at": "2027-01-03T15:00"
+      },
+      {
+       "at": "2027-01-05T20:15"
+      },
+      {
+       "at": "2027-01-08T13:30"
+      },
+      {
+       "at": "2027-01-10T13:45"
+      },
+      {
+       "at": "2027-01-13T17:00"
+      }
+     ],
+     "id": "iluzjon-3",
+     "title_zh": "Club Kid"
+    },
+    {
+     "title": "Czarna kula",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/8019/czarna-kula.html?rep=960",
+     "place": "Stolica",
+     "shows": [
+      {
+       "at": "2027-01-02T20:00"
+      }
+     ],
+     "id": "iluzjon-4",
+     "title_zh": "黑球"
+    },
+    {
+     "title": "Opi",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/7951/opi.html?rep=983",
+     "place": "Mała Czarna",
+     "shows": [
+      {
+       "at": "2027-01-02T20:15"
+      },
+      {
+       "at": "2027-01-03T17:45"
+      },
+      {
+       "at": "2027-01-04T20:30"
+      },
+      {
+       "at": "2027-01-05T18:00"
+      },
+      {
+       "at": "2027-01-07T20:30"
+      }
+     ],
+     "id": "iluzjon-5",
+     "title_zh": "Opi"
+    },
+    {
+     "title": "No i co, doktorku?",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/2640/no-i-co-doktorku.html?rep=951",
+     "place": "Stolica",
+     "tag": "Klasyka gatunku | Screwball comedy",
+     "shows": [
+      {
+       "at": "2027-01-03T20:00"
+      }
+     ],
+     "id": "iluzjon-6",
+     "title_zh": "那又怎样，医生？",
+     "tag_zh": "类型经典 | 闹剧喜剧"
+    },
+    {
+     "title": "Debiut",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/8008/debiut.html?rep=970",
+     "place": "Mała Czarna",
+     "shows": [
+      {
+       "at": "2027-01-04T17:45"
+      },
+      {
+       "at": "2027-01-07T18:00"
+      },
+      {
+       "at": "2027-01-09T12:00"
+      },
+      {
+       "at": "2027-01-11T14:00"
+      },
+      {
+       "at": "2027-01-12T13:30"
+      },
+      {
+       "at": "2027-01-13T17:30"
+      }
+     ],
+     "id": "iluzjon-7",
+     "title_zh": "处女作"
+    },
+    {
+     "title": "Kaszpirowski",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/8076/kaszpirowski.html?rep=988",
+     "place": "Stolica",
+     "tag": "29. Orły | Polskie Nagrody Filmowe",
+     "shows": [
+      {
+       "at": "2027-01-08T18:30"
+      }
+     ],
+     "id": "iluzjon-8",
+     "title_zh": "卡什皮罗夫斯基",
+     "tag_zh": "第29届雄鹰奖 | 波兰电影奖"
+    },
+    {
+     "title": "Werwulf",
+     "url": "https://www.iluzjon.fn.org.pl/filmy/info/8020/werwulf.html?rep=989",
+     "place": "Mała Czarna",
+     "shows": [
+      {
+       "at": "2027-01-08T18:30"
+      },
+      {
+       "at": "2027-01-09T18:30"
+      },
+      {
+       "at": "2027-01-10T20:45"
+      },
+      {
+       "at": "2027-01-11T18:15"
+      },
+      {
+       "at": "2027-01-12T20:15"
+      },
+      {
+       "at": "2027-01-13T19:45"
+      },
+      {
+       "at": "2027-01-14T16:00"
+      },
+      {
+       "at": "2027-01-15T18:00"
+      },
+      {
+       "at": "2027-01-16T18:00"
+      }
+     ],
+     "id": "iluzjon-9",
+     "title_zh": "狼人"
+    }
+   ]
+  },
+  {
+   "id": "teatrwielki",
+   "name": "大剧院 · 国家歌剧院",
+   "group": "stage",
+   "kind": "events",
+   "home": "https://teatrwielki.pl/kalendarium/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Tosca",
+     "url": "https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-02_19-00/",
+     "place": "Sala Moniuszki",
+     "tag": "Opera",
+     "summary": "Giacomo Puccini · Opera w trzech aktach",
+     "shows": [
+      {
+       "at": "2027-01-02T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-08T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-10T18:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-16T19:00",
+       "en": true
+      }
+     ],
+     "id": "teatrwielki-0",
+     "title_zh": "托斯卡",
+     "summary_zh": "Giacomo Puccini · 三幕歌剧",
+     "tag_zh": "歌剧"
+    },
+    {
+     "title": "KONCERT NOWOROCZNY",
+     "url": "https://teatrwielki.pl/kalendarium/2026-2027/koncert-noworoczny/termin/2027-01-03_18-00/",
+     "place": "Sala Moniuszki",
+     "tag": "Koncert",
+     "summary": "Koncert symfoniczny",
+     "shows": [
+      {
+       "at": "2027-01-03T18:00"
+      }
+     ],
+     "id": "teatrwielki-1",
+     "title_zh": "新年音乐会",
+     "summary_zh": "交响音乐会",
+     "tag_zh": "音乐会"
+    },
+    {
+     "title": "Rodzinne zabawy w Wielkim",
+     "url": "https://teatrwielki.pl/kalendarium/2026-2027/rodzinne-zabawy-w-wielkim/termin/2027-01-09_16-00/",
+     "place": "Sala Młynarskiego",
+     "tag": "Edukacja",
+     "summary": "warsztaty muzyczne dla rodzin z dziećmi w wieku 5–10 lat",
+     "shows": [
+      {
+       "at": "2027-01-09T16:00"
+      }
+     ],
+     "id": "teatrwielki-2",
+     "title_zh": "大剧院家庭欢乐时光",
+     "summary_zh": "为5–10岁儿童及其家庭举办音乐工作坊",
+     "tag_zh": "教育"
+    },
+    {
+     "title": "Wielki dla małych",
+     "url": "https://teatrwielki.pl/kalendarium/2026-2027/wielki-dla-malych/termin/2027-01-10_16-00/",
+     "place": "Sala Młynarskiego",
+     "tag": "Edukacja",
+     "summary": "Niedzielne spotkania koncertowe dla rodzin z dziećmi w wieku 5–10 lat",
+     "shows": [
+      {
+       "at": "2027-01-10T16:00"
+      }
+     ],
+     "id": "teatrwielki-3",
+     "title_zh": "小人大音乐",
+     "summary_zh": "为有5至10岁儿童的家庭举办的周日音乐会",
+     "tag_zh": "教育"
+    },
+    {
+     "title": "Uszyte na miarę historii",
+     "url": "https://teatrwielki.pl/kalendarium/2026-2027/uszyte-na-miare-historii/termin/2027-01-13_18-00/",
+     "place": "Foyer dolne",
+     "tag": "Wydarzenie specjalne",
+     "summary": "comiesięczne spotkania",
+     "shows": [
+      {
+       "at": "2027-01-13T18:00"
+      }
+     ],
+     "id": "teatrwielki-4",
+     "title_zh": "量身定制的历史",
+     "summary_zh": "每月会议",
+     "tag_zh": "特别活动"
+    },
+    {
+     "title": "Dotknąć teatru",
+     "url": "https://teatrwielki.pl/kalendarium/2026-2027/dotknac-teatru/termin/2027-01-16_12-00/",
+     "place": "III Balkon",
+     "tag": "Wydarzenie specjalne",
+     "summary": "Cykl spotkań o teatrze dla osób z niepełnosprawnością wzroku",
+     "shows": [
+      {
+       "at": "2027-01-16T12:00"
+      }
+     ],
+     "id": "teatrwielki-5",
+     "tag_zh": "特别活动",
+     "summary_zh": "面向视障人士的戏剧系列讲座",
+     "title_zh": "触摸戏剧"
+    }
+   ]
+  },
+  {
+   "id": "narodowy",
+   "name": "Teatr Narodowy 国家剧院",
+   "group": "stage",
+   "kind": "events",
+   "home": "https://www.narodowy.pl/repertuar,kalendarium.html",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Komediant",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,427,komediant.html",
+     "place": "Scena przy Wierzbowej im. Jerzego Grzegorzewskiego",
+     "shows": [
+      {
+       "at": "2027-01-02T19:00"
+      },
+      {
+       "at": "2027-01-03T17:00"
+      }
+     ],
+     "id": "narodowy-0",
+     "title_zh": "喜剧演员"
+    },
+    {
+     "title": "Zaćmienie w dwóch aktach",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,442,zacmienie_w_dwoch_aktach.html",
+     "place": "Scena Studio",
+     "shows": [
+      {
+       "at": "2027-01-02T19:30"
+      },
+      {
+       "at": "2027-01-03T17:30"
+      }
+     ],
+     "id": "narodowy-1",
+     "title_zh": "两幕日食"
+    },
+    {
+     "title": "Moralność pani Dulskiej",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,455,moralnosc_pani_dulskiej.html",
+     "place": "Scena przy Wierzbowej im. Jerzego Grzegorzewskiego",
+     "shows": [
+      {
+       "at": "2027-01-07T19:00"
+      },
+      {
+       "at": "2027-01-08T19:00"
+      },
+      {
+       "at": "2027-01-09T19:00"
+      },
+      {
+       "at": "2027-01-10T17:00"
+      }
+     ],
+     "id": "narodowy-2",
+     "title_zh": "杜尔斯卡夫人的道德"
+    },
+    {
+     "title": "Mężczyźni objaśniają mi świat",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,453,mezczyzni_objasniaja_mi_swiat.html",
+     "place": "Scena Studio",
+     "shows": [
+      {
+       "at": "2027-01-08T19:30"
+      },
+      {
+       "at": "2027-01-09T19:30"
+      },
+      {
+       "at": "2027-01-10T17:30"
+      },
+      {
+       "at": "2027-01-12T19:30"
+      }
+     ],
+     "id": "narodowy-3",
+     "title_zh": "男人们向我解释世界"
+    },
+    {
+     "title": "Prowadź swój pług przez kości umarłych",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,454,prowadz_swoj_plug_przez_kosci_umarlych.html",
+     "place": "Sala Bogusławskiego",
+     "shows": [
+      {
+       "at": "2027-01-10T17:00"
+      },
+      {
+       "at": "2027-01-12T19:00"
+      }
+     ],
+     "id": "narodowy-4",
+     "title_zh": "驾驶你的犁穿过死者的骨头"
+    },
+    {
+     "title": "Słodki ptak młodości",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,457,slodki_ptak_mlodosci.html",
+     "place": "Scena przy Wierzbowej im. Jerzego Grzegorzewskiego",
+     "shows": [
+      {
+       "at": "2027-01-14T19:00"
+      },
+      {
+       "at": "2027-01-15T19:00"
+      },
+      {
+       "at": "2027-01-16T19:00"
+      }
+     ],
+     "id": "narodowy-5",
+     "title_zh": "青春的甜蜜鸟"
+    },
+    {
+     "title": "Oresteja",
+     "url": "https://www.narodowy.pl/repertuar,spektakle,456,oresteja.html",
+     "place": "Sala Bogusławskiego",
+     "shows": [
+      {
+       "at": "2027-01-15T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-16T19:00",
+       "en": true
+      }
+     ],
+     "id": "narodowy-6",
+     "title_zh": "俄瑞斯忒亚"
+    }
+   ]
+  },
+  {
+   "id": "tr",
+   "name": "TR Warszawa",
+   "group": "stage",
+   "kind": "events",
+   "home": "https://trwarszawa.pl/kalendarz/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Strach przed la ta niem",
+     "url": "https://trwarszawa.pl/program/strach-przed-lataniem/",
+     "place": "Marszałkowska 8",
+     "tag": "Spektakl",
+     "shows": [
+      {
+       "at": "2027-01-02T19:00"
+      },
+      {
+       "at": "2027-01-03T17:00"
+      },
+      {
+       "at": "2027-01-05T19:00"
+      },
+      {
+       "at": "2027-01-06T19:00"
+      }
+     ],
+     "id": "tr-0",
+     "title_zh": "怕拉脱维亚语",
+     "tag_zh": "演出"
+    },
+    {
+     "title": "Bar dzo długa i po wolna ka ta strofa tram waju nr 26",
+     "url": "https://trwarszawa.pl/program/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26/",
+     "place": "Marszałkowska 8",
+     "tag": "Spektakl",
+     "shows": [
+      {
+       "at": "2027-01-08T19:00"
+      },
+      {
+       "at": "2027-01-09T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-10T17:00"
+      },
+      {
+       "at": "2027-01-12T19:00"
+      }
+     ],
+     "id": "tr-1",
+     "title_zh": "26路电车那节非常漫长缓慢的车厢诗节",
+     "tag_zh": "演出"
+    },
+    {
+     "title": "Mama, tata do te atru! W trak cie trwa nia spek ta klu „ Bar dzo długa i po wolna ka ta strofa tram waju nr 26”",
+     "url": "https://trwarszawa.pl/program/mama-tata-do-teatru-w-trakcie-trwania-spektaklu-strach-przed-lataniem-copy/",
+     "place": "Marszałkowska 8",
+     "tag": "Warsztat",
+     "shows": [
+      {
+       "at": "2027-01-10T16:45"
+      }
+     ],
+     "id": "tr-2",
+     "title_zh": "妈妈，爸爸，进剧场！演出期间",
+     "tag_zh": "工作坊"
+    },
+    {
+     "title": "Cza ro dziej ska góra",
+     "url": "https://trwarszawa.pl/program/czarodziejska-gora/",
+     "place": "Marszałkowska 8",
+     "tag": "Spektakl",
+     "shows": [
+      {
+       "at": "2027-01-15T18:00"
+      },
+      {
+       "at": "2027-01-16T18:00"
+      }
+     ],
+     "id": "tr-3",
+     "tag_zh": "演出",
+     "title_zh": "魔法山"
+    }
+   ]
+  },
+  {
+   "id": "nowy",
+   "name": "Nowy Teatr",
+   "group": "stage",
+   "kind": "events",
+   "home": "https://nowyteatr.org/pl/kalendarz",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Trzy epizody z życia rodziny",
+     "url": "https://nowyteatr.org/pl/kalendarz/trzy-epizody-z-zycia-rodziny-epizod-1",
+     "tag": "Teatr 16+",
+     "summary": "Markus Öhrn",
+     "shows": [
+      {
+       "at": "2027-01-07T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-08T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-09T19:00",
+       "en": true
+      },
+      {
+       "at": "2027-01-10T19:00",
+       "en": true
+      }
+     ],
+     "id": "nowy-0",
+     "title_zh": "家庭生活中的三个片段",
+     "summary_zh": "马库斯·厄恩",
+     "tag_zh": "16岁以上剧场"
+    },
+    {
+     "title": "Nowa książka: Kjut akceleracjonizm Amy Ireland, Maya B. Kronic",
+     "url": "https://nowyteatr.org/pl/kalendarz/nowa-ksiazka-kjut-akceleracjonizm-amy-ireland-maya-b-kronic",
+     "tag": "Literatura / Spotkania",
+     "shows": [
+      {
+       "at": "2027-01-11T19:00"
+      }
+     ],
+     "id": "nowy-1",
+     "title_zh": "新书：Kjut 加速主义 Amy Ireland、Maya B. Kronic",
+     "tag_zh": "文学 / 聚会"
+    },
+    {
+     "title": "Alternatywna Lista Lektur: Więcej czytania. Mniej skrollowania. Czytanie daje przewagę!",
+     "url": "https://nowyteatr.org/pl/kalendarz/alternatywna-lista-lektur-wiecej-czytania-mniej-skrollowania",
+     "shows": [
+      {
+       "at": "2027-01-12T19:00"
+      }
+     ],
+     "id": "nowy-2",
+     "title_zh": "另类阅读清单：多阅读，少刷屏。阅读带来优势！"
+    },
+    {
+     "title": "Reprezentacja",
+     "url": "https://nowyteatr.org/pl/kalendarz/reprezentacja",
+     "tag": "Teatr",
+     "summary": "Teraz Poliż x Olga Ciężkowska",
+     "shows": [
+      {
+       "at": "2027-01-13T19:00"
+      },
+      {
+       "at": "2027-01-14T19:00"
+      },
+      {
+       "at": "2027-01-15T19:00"
+      }
+     ],
+     "id": "nowy-3",
+     "title_zh": "代表",
+     "summary_zh": "Teraz Poliż x Olga Ciężkowska",
+     "tag_zh": "剧院"
+    },
+    {
+     "title": "Nowa książka dla dzieci: Szkicek. Chłopiec niedokończony Jacques Goldstyn",
+     "url": "https://nowyteatr.org/pl/kalendarz/nowa-ksiazka-dla-dzieci-szkicek-chlopiec-niedokonczony-jacqu",
+     "tag": "Literatura / Dla dzieci",
+     "shows": [
+      {
+       "at": "2027-01-16T12:00"
+      }
+     ],
+     "id": "nowy-4",
+     "tag_zh": "文学 / 儿童",
+     "title_zh": "新儿童书：未完成男孩斯凯奇克"
+    }
+   ]
+  },
+  {
+   "id": "polski",
+   "name": "Teatr Polski",
+   "group": "stage",
+   "kind": "events",
+   "home": "https://teatrpolski.waw.pl/repertuar",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Dom otwarty",
+     "url": "https://teatrpolski.waw.pl/spektakl/dom-otwarty",
+     "place": "Duża Scena",
+     "shows": [
+      {
+       "at": "2027-01-02T19:00"
+      },
+      {
+       "at": "2027-01-03T17:00"
+      }
+     ],
+     "id": "polski-0",
+     "title_zh": "开放之家"
+    },
+    {
+     "title": "Kochany, najukochańszy...",
+     "url": "https://teatrpolski.waw.pl/spektakl/kochany-najukochanszy",
+     "place": "Scena Kameralna",
+     "shows": [
+      {
+       "at": "2027-01-03T18:00"
+      },
+      {
+       "at": "2027-01-05T19:30"
+      },
+      {
+       "at": "2027-01-07T19:30"
+      }
+     ],
+     "id": "polski-1",
+     "title_zh": "亲爱的，最亲爱的……"
+    },
+    {
+     "title": "Horacjusz",
+     "url": "https://teatrpolski.waw.pl/spektakl/horacjusz",
+     "place": "Duża Scena",
+     "shows": [
+      {
+       "at": "2027-01-08T19:00"
+      },
+      {
+       "at": "2027-01-09T19:00"
+      },
+      {
+       "at": "2027-01-10T17:00"
+      },
+      {
+       "at": "2027-01-12T12:00"
+      }
+     ],
+     "id": "polski-2",
+     "title_zh": "霍拉修斯"
+    },
+    {
+     "title": "CZYTAMY W POLSKIM: Antoni Słonimski „W oparach absurdu”",
+     "url": "https://teatrpolski.waw.pl/wydarzenie/czytamy-w-polskim-antoni-slonimski-w-oparach-absurdu",
+     "place": "Scena Kameralna",
+     "tag": "Czytamy w Polskim",
+     "shows": [
+      {
+       "at": "2027-01-09T19:30"
+      }
+     ],
+     "id": "polski-3",
+     "tag_zh": "用波兰语阅读",
+     "title_zh": "波兰语朗读：安东尼·斯沃尼姆斯基《荒诞的烟雾中》"
+    },
+    {
+     "title": "SALON POEZJI: Poetycka mapa Europy - Hiszpania",
+     "url": "https://teatrpolski.waw.pl/wydarzenie/salon-poezji-poetycka-mapa-europy-hiszpania",
+     "place": "Scena Kameralna",
+     "tag": "Salon Poezji",
+     "summary": "„Ogień, śmierć i pieśń”",
+     "shows": [
+      {
+       "at": "2027-01-10T12:00"
+      }
+     ],
+     "id": "polski-4",
+     "summary_zh": "《火、死亡与歌》",
+     "tag_zh": "诗歌沙龙",
+     "title_zh": "诗歌沙龙：欧洲诗歌地图——西班牙"
+    },
+    {
+     "title": "Klub Rozmów Poetyckich",
+     "url": "https://teatrpolski.waw.pl/wydarzenie/klub-rozmow-poetyckich",
+     "place": "Bufet u Arnolda",
+     "tag": "Edukacja w Polskim",
+     "shows": [
+      {
+       "at": "2027-01-11T17:30"
+      }
+     ],
+     "id": "polski-5",
+     "tag_zh": "波兰语教育",
+     "title_zh": "诗歌对话俱乐部"
+    },
+    {
+     "title": "Lekcja teatru Warsztaty inspiracyjne online",
+     "url": "https://teatrpolski.waw.pl/wydarzenie/lekcja-teatru",
+     "place": "Online",
+     "tag": "Edukacja w Polskim",
+     "shows": [
+      {
+       "at": "2027-01-14T18:00"
+      }
+     ],
+     "id": "polski-6",
+     "tag_zh": "波兰语教育",
+     "title_zh": "戏剧课：启发式工作坊（线上）"
+    },
+    {
+     "title": "Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów",
+     "url": "https://teatrpolski.waw.pl/spektakl/rekopis-znaleziony-w-saragossie",
+     "place": "Duża Scena",
+     "shows": [
+      {
+       "at": "2027-01-15T11:00"
+      },
+      {
+       "at": "2027-01-16T19:00"
+      }
+     ],
+     "id": "polski-7",
+     "title_zh": "萨拉戈萨手稿：戈梅莱斯家族遗产"
+    }
+   ]
+  },
+  {
+   "id": "roma",
+   "name": "Teatr Roma 音乐剧",
+   "group": "stage",
+   "kind": "events",
+   "home": "https://www.teatrroma.pl/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Anna Sroka-Hryń Michał Juraszek Kuba Szyperski – O niebo lepiej - koncert",
+     "url": "https://bilety.teatrroma.pl/numerowane.html?id=7514&identyfikator=bde327c870fb30ac677d0f5356c33566",
+     "shows": [
+      {
+       "at": "2027-01-02T18:00"
+      },
+      {
+       "at": "2027-01-03T16:30"
+      }
+     ],
+     "id": "roma-0",
+     "title_zh": "Anna Sroka-Hryń Michał Juraszek Kuba Szyperski – 天壤之别音乐会"
+    },
+    {
+     "title": "WICKED",
+     "url": "https://bilety.teatrroma.pl/numerowane.html?id=7469&identyfikator=9b18eba4ac5f7c3eac25f82e04f54196",
+     "shows": [
+      {
+       "at": "2027-01-06T19:00"
+      },
+      {
+       "at": "2027-01-07T19:00"
+      },
+      {
+       "at": "2027-01-08T19:00"
+      },
+      {
+       "at": "2027-01-09T15:00"
+      },
+      {
+       "at": "2027-01-09T19:00"
+      },
+      {
+       "at": "2027-01-10T17:00"
+      },
+      {
+       "at": "2027-01-13T19:00"
+      },
+      {
+       "at": "2027-01-14T19:00"
+      },
+      {
+       "at": "2027-01-15T19:00"
+      },
+      {
+       "at": "2027-01-16T15:00"
+      },
+      {
+       "at": "2027-01-16T19:00"
+      }
+     ],
+     "id": "roma-1",
+     "title_zh": "魔法坏女巫"
+    },
+    {
+     "title": "Dzielny Głębinek",
+     "url": "https://bilety.teatrroma.pl/numerowane.html?id=7519&identyfikator=9ead6e483457a820bf2641a6f2d11718",
+     "shows": [
+      {
+       "at": "2027-01-08T10:00"
+      },
+      {
+       "at": "2027-01-09T11:00"
+      },
+      {
+       "at": "2027-01-09T13:30"
+      },
+      {
+       "at": "2027-01-10T11:00"
+      },
+      {
+       "at": "2027-01-10T13:30"
+      }
+     ],
+     "id": "roma-2",
+     "title_zh": "勇敢的格文比内克"
+    }
+   ]
+  },
+  {
+   "id": "filharmonia",
+   "name": "国家爱乐 Filharmonia Narodowa",
+   "group": "music",
+   "kind": "events",
+   "home": "https://filharmonia.pl/repertuar",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Koncert noworoczny - Zaproszenie do tańca",
+     "url": "https://filharmonia.pl/repertuar/koncert-noworoczny-2027",
+     "place": "Sala Koncertowa",
+     "tag": "symfoniczny, koncert nadzwyczajny",
+     "summary": "Orkiestrę Filharmonii Narodowej w pierwszym koncercie w 2027 roku poprowadzi Jiří Habart. Jako solista wystąpi Janusz Wawrowski, wieczór poprowadzi Andrzej",
+     "shows": [
+      {
+       "at": "2027-01-03T18:00"
+      }
+     ],
+     "id": "filharmonia-0",
+     "title_zh": "新年音乐会——邀舞",
+     "summary_zh": "Jiří Habart将指挥波兰国家爱乐乐团2027年首场音乐会。Janusz Wawrowski将作为独奏家演出，晚会由Andrzej主持",
+     "tag_zh": "交响乐，特别音乐会"
+    },
+    {
+     "title": "Koncert symfoniczny",
+     "url": "https://filharmonia.pl/repertuar/koncert-symfoniczny-824364486",
+     "place": "Sala Koncertowa",
+     "tag": "symfoniczny",
+     "summary": "Jacek Kaspszyk poprowadzi Orkiestrę Filharmonii Narodowej w IX Symfonii Mahlera, jako solistka we fragmentach z Wozzecka Berga wystąpi Mojca Erdmann.",
+     "shows": [
+      {
+       "at": "2027-01-08T19:30"
+      },
+      {
+       "at": "2027-01-09T18:00"
+      }
+     ],
+     "id": "filharmonia-1",
+     "title_zh": "交响音乐会",
+     "summary_zh": "雅采克·卡斯普希克将指挥国家爱乐乐团演奏马勒第九交响曲，莫伊察·埃德曼将在贝尔格《沃采克》选段中担任独唱",
+     "tag_zh": "交响"
+    },
+    {
+     "title": "Scena Muzyki Polskiej",
+     "url": "https://filharmonia.pl/repertuar/scena-muzyki-polskiej-loquela-sonorum",
+     "place": "Sala Kameralna",
+     "tag": "Scena Muzyki Polskiej, muzyka dawna",
+     "summary": "Loquela sonorum: Dagmara Barna i Stefan Plewniak.",
+     "shows": [
+      {
+       "at": "2027-01-12T19:00"
+      }
+     ],
+     "id": "filharmonia-2",
+     "title_zh": "波兰音乐舞台",
+     "summary_zh": "Loquela sonorum：Dagmara Barna与Stefan Plewniak。",
+     "tag_zh": "波兰音乐舞台，古乐"
+    },
+    {
+     "title": "Echo sacrum",
+     "url": "https://filharmonia.pl/repertuar/echo-sacrum",
+     "place": "Sala Koncertowa",
+     "tag": "Koncerty Czwartkowe, chóralny",
+     "summary": "Chór Filharmonii Narodowej pod dyrekcją Bartosza Michałowskiego i muzyka Franka Martina oraz Rihardsa Dubry.",
+     "shows": [
+      {
+       "at": "2027-01-14T19:00"
+      }
+     ],
+     "id": "filharmonia-3",
+     "title_zh": "神圣回声",
+     "summary_zh": "由Bartosz Michałowski指挥的华沙国家爱乐合唱团，以及Franka Martin和Rihards Dubra的音乐。",
+     "tag_zh": "周四音乐会，合唱"
+    },
+    {
+     "title": "Koncert symfoniczny",
+     "url": "https://filharmonia.pl/repertuar/koncert-symfoniczny-451735942",
+     "place": "Sala Koncertowa",
+     "tag": "symfoniczny",
+     "summary": "Orkiestra Filharmonii Narodowej i Krzysztof Urbański oraz pianista Dejan Lazić.",
+     "shows": [
+      {
+       "at": "2027-01-15T19:30"
+      },
+      {
+       "at": "2027-01-16T18:00"
+      }
+     ],
+     "id": "filharmonia-4",
+     "tag_zh": "交响",
+     "summary_zh": "国家爱乐乐团与克日什托夫·乌尔班斯基及钢琴家德扬·拉齐奇。",
+     "title_zh": "交响音乐会"
+    }
+   ]
+  },
+  {
+   "id": "progresja",
+   "name": "Progresja",
+   "group": "music",
+   "kind": "events",
+   "home": "https://progresja.com/wydarzenia/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Zacieralia XX",
+     "url": "https://progresja.com/wydarzenie/zacieralia-xx-2027/",
+     "place": "Progresja – Main Stage",
+     "shows": [
+      {
+       "at": "2027-01-08"
+      }
+     ],
+     "id": "progresja-0",
+     "title_zh": "Zacieralia XX"
+    },
+    {
+     "title": "Dan & Phil",
+     "url": "https://progresja.com/wydarzenie/dan-phil-2/",
+     "place": "Progresja – Main Stage",
+     "shows": [
+      {
+       "at": "2027-01-10"
+      },
+      {
+       "at": "2027-01-11"
+      }
+     ],
+     "id": "progresja-1",
+     "title_zh": "Dan & Phil"
+    },
+    {
+     "title": "Polish Metal Alliance",
+     "url": "https://progresja.com/wydarzenie/polish-metal-alliance-aquilla-2027/",
+     "place": "Progresja – Main Stage",
+     "shows": [
+      {
+       "at": "2027-01-16"
+      }
+     ],
+     "id": "progresja-2",
+     "title_zh": "Polish Metal Alliance"
+    }
+   ]
+  },
+  {
+   "id": "stodola",
+   "name": "Klub Stodoła",
+   "group": "music",
+   "kind": "events",
+   "home": "https://www.stodola.pl/koncerty",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "KRZYSZTOF CUGOWSKI Z ZESPOŁEM MISTRZÓW - \"WIEK TO TYLKO LICZBA\" | ZMIANA TERMINU",
+     "url": "https://www.stodola.pl/koncerty/krzysztof-cugowski-z-zespolem-mistrzow-wiek-to-tylko-liczba-zmiana-terminu-137035.html",
+     "place": "Klub Stodoła | Warszawa",
+     "shows": [
+      {
+       "at": "2027-01-10"
+      }
+     ],
+     "id": "stodola-0",
+     "title_zh": "KRZYSZTOF CUGOWSKI Z ZESPOŁEM MISTRZÓW - \"年龄只是数字\" | 改期"
+    },
+    {
+     "title": "HUMAN",
+     "url": "https://www.stodola.pl/koncerty/human-137159.html",
+     "place": "Klub Stodoła | Warszawa",
+     "shows": [
+      {
+       "at": "2027-01-15"
+      }
+     ],
+     "id": "stodola-1",
+     "title_zh": "HUMAN"
+    },
+    {
+     "title": "De Mono - 40 lecie zespołu",
+     "url": "https://www.stodola.pl/koncerty/de-mono-40-lecie-zespolu-137172.html",
+     "place": "Klub Stodoła | Warszawa",
+     "shows": [
+      {
+       "at": "2027-01-16"
+      }
+     ],
+     "id": "stodola-2",
+     "title_zh": "De Mono - 乐队40周年"
+    }
+   ]
+  },
+  {
+   "id": "palladium",
+   "name": "Palladium",
+   "group": "music",
+   "kind": "events",
+   "home": "https://palladium.pl/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Andrzej Poniedzielski",
+     "url": "https://palladium.pl/2024/02/sylwester-z-piotrem-baltroczykiem-2/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-03T17:00"
+      }
+     ],
+     "id": "palladium-0",
+     "title_zh": "Andrzej Poniedzielski"
+    },
+    {
+     "title": "Najpiękniejsze Polskie Filmy i Seriale – Koncert muzyki filmowej",
+     "url": "https://palladium.pl/2026/11/najpiekniejsze-polskie-filmy-i-seriale-koncert-muzyki-filmowej/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-05T20:00"
+      }
+     ],
+     "id": "palladium-1",
+     "title_zh": "最美波兰电影与电视剧——电影音乐音乐会"
+    },
+    {
+     "title": "Kolędy Pospieszalskich – bilety w kasie Palladium",
+     "url": "https://palladium.pl/2026/10/koledy-pospieszalskich-3/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-06T19:00"
+      }
+     ],
+     "id": "palladium-2",
+     "title_zh": "波谢萨尔斯基家的圣诞颂歌"
+    },
+    {
+     "title": "Джереґеля. Коляда – Spektakl w języku ukraińskim",
+     "url": "https://palladium.pl/2026/10/%d0%b4%d0%b6%d0%b5%d1%80%d0%b5%d2%91%d0%b5%d0%bb%d1%8f-%d0%ba%d0%be%d0%bb%d1%8f%d0%b4%d0%b0-spektakl-w-jezyku-ukrainskim/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-07T17:00"
+      }
+     ],
+     "id": "palladium-3",
+     "title_zh": "杰列盖利亚·圣诞颂歌"
+    },
+    {
+     "title": "Ślub doskonały: I że Cię nie opuszczę aż do śmiechu",
+     "url": "https://palladium.pl/2025/03/slub-doskonaly-i-ze-cie-nie-opuszcze-az-do-smiechu/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-08T17:15"
+      },
+      {
+       "at": "2027-01-08T20:00"
+      }
+     ],
+     "id": "palladium-4",
+     "title_zh": "完美婚礼：我绝不离开你，直到笑死"
+    },
+    {
+     "title": "Balet Dziadek do orzechów – familijny spektakl baletowy",
+     "url": "https://palladium.pl/2024/11/balet-dziadek-do-orzechow-familijny-spektakl-baletowy-6/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-09T12:00"
+      }
+     ],
+     "id": "palladium-5",
+     "title_zh": "胡桃夹子芭蕾舞剧——家庭芭蕾演出"
+    },
+    {
+     "title": "Hard Zone",
+     "url": "https://hybrydy.pl/2026/12/hard-zone-23/",
+     "place": "Hybrydy",
+     "shows": [
+      {
+       "at": "2027-01-09T22:00"
+      }
+     ],
+     "id": "palladium-6",
+     "title_zh": "Hard Zone"
+    },
+    {
+     "title": "Wigilijna opowieść",
+     "url": "https://palladium.pl/2024/04/wigilijna-opowiesc-2/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-11T09:00"
+      }
+     ],
+     "id": "palladium-7",
+     "title_zh": "圣诞颂歌"
+    },
+    {
+     "title": "TERRESTRIAL HOSPICE",
+     "url": "https://klubproxima.pl/2026/10/terrestrial-hospice/",
+     "place": "Proxima",
+     "shows": [
+      {
+       "at": "2027-01-16T19:00"
+      }
+     ],
+     "id": "palladium-8",
+     "title_zh": "TERRESTRIAL HOSPICE"
+    },
+    {
+     "title": "Włodi – III dekady z dymem",
+     "url": "https://palladium.pl/2026/11/wlodi-iii-dekady-z-dymem/",
+     "place": "Palladium",
+     "shows": [
+      {
+       "at": "2027-01-16T20:00"
+      }
+     ],
+     "id": "palladium-9",
+     "title_zh": "Włodi – 三个十年，烟雾缭绕"
+    }
+   ]
+  },
+  {
+   "id": "pik",
+   "name": "节庆 · 市集 · 展会",
+   "group": "fest",
+   "kind": "events",
+   "home": "https://pik.warszawa.pl/festiwal/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Jarmark Bożonarodzeniowy 2026 w Warszawie na Placu Defilad",
+     "url": "https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-warszawie/",
+     "tag": "Za darmo",
+     "summary": "Jarmark Bożonarodzeniowy 2026 w Warszawie pod Pałacem Kultury – termin, godziny otwarcia, atrakcje i ceny.",
+     "start": "2026-11-20",
+     "end": "2027-01-06",
+     "id": "pik-0",
+     "title_zh": "2026年华沙阅兵广场圣诞集市",
+     "summary_zh": "2026 年华沙文化宫前的圣诞集市——日期、开放时间、活动和价格。",
+     "tag_zh": "免费"
+    },
+    {
+     "title": "Zacieralia – Festiwalu Twórczości Nieograniczonej",
+     "url": "https://pik.warszawa.pl/festiwal/zacieralia-festiwalu-tworczosci-nieograniczonej/",
+     "summary": "Już 8 i 9 stycznia w warszawskim klubie Progresja będziemy świętować XX urodziny Zacieraliów.",
+     "start": "2027-01-08",
+     "end": "2027-01-09",
+     "id": "pik-1",
+     "title_zh": "扎切拉利亚——无限创意节",
+     "summary_zh": "1月8日和9日，我们将在华沙的Progresja俱乐部庆祝Zacieralia二十周年。"
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "name": "葡萄酒 · 威士忌 · 啤酒节",
+   "group": "fest",
+   "kind": "events",
+   "home": "https://facetpo40.pl/co-gdzie-kiedy/festiwale-alkoholi-kalendarium-aktualizowane/",
+   "lang": "pl",
+   "status": "ok",
+   "error": null,
+   "items": [
+    {
+     "title": "Festiwal Warsaw Spirits Competition",
+     "url": "https://warsawspiritscompetition.pl/festiwal-warsaw-spirits-competition-2026-bilety-20-taniej-tylko-do-15-wrzesnia/",
+     "summary": "Festiwal alkoholi mocnych połączony z galą wręczenia nagród w konkursie Warsaw Spirits Competition.",
+     "shows": [
+      {
+       "at": "2027-01-15"
+      }
+     ],
+     "id": "drinks-0",
+     "title_zh": "Warsaw Spirits Competition 节",
+     "summary_zh": "烈酒节暨Warsaw Spirits Competition竞赛颁奖典礼"
+    },
+    {
+     "title": "Festiwal Whisky Freedom",
+     "url": "https://whiskyfreedom.pl/",
+     "summary": "Dziesiątki wystawców i 30 dramów w cenie biletu. Na festiwalu udsostępnione będą do degustacji whisky, rumy i inne destylaty od najlepszych producentów i",
+     "shows": [
+      {
+       "at": "2027-01-16"
+      }
+     ],
+     "id": "drinks-1",
+     "title_zh": "威士忌自由节",
+     "summary_zh": "数十家参展商和30种烈酒含在门票内。音乐节上将提供来自最佳生产商的威士忌、朗姆酒和其他蒸馏酒供品鉴，以及"
+    },
+    {
+     "title": "Wine Expo Poland",
+     "url": "https://wineexpopoland.pl/",
+     "summary": "Największe wydarzenie branżowe w naszym kraju, przeznaczone dla profesjonalistów: producentów, importerów, dystrybutorów, sommelierów i miłośników wina, cydrów",
+     "start": "2027-02-26",
+     "end": "2027-02-27",
+     "id": "drinks-2",
+     "title_zh": "波兰葡萄酒博览会",
+     "summary_zh": "我国最大的行业盛会，面向专业人士：葡萄酒、苹果酒的生产商、进口商、经销商、侍酒师和爱好者"
+    },
+    {
+     "title": "Wine Warsaw Expo",
+     "url": "https://winewarsawexpo.com/",
+     "summary": "Impreza skierowana jest zarówno do profesjonalistów, importerów i dystrybutorów win, właścicieli winnic, restauratorów, sommelierów i szefów kuchni, a także",
+     "start": "2027-03-09",
+     "end": "2027-03-11",
+     "id": "drinks-3",
+     "title_zh": "华沙葡萄酒博览会",
+     "summary_zh": "该活动既面向专业人士、葡萄酒进口商和经销商、葡萄园主、餐厅经营者、侍酒师和主厨，也面向……"
+    },
+    {
+     "title": "Beer Warsaw Expo",
+     "url": "https://beerwarsawexpo.com/",
+     "summary": "Impreza skierowana jest zarówno do profesjonalistów, importerów i dystrybutorów piw, jak i do miłośnikow piwa.",
+     "start": "2027-03-09",
+     "end": "2027-03-11",
+     "id": "drinks-4",
+     "title_zh": "华沙啤酒博览会",
+     "summary_zh": "该活动既面向专业人士、啤酒进口商和经销商，也面向啤酒爱好者。"
+    },
+    {
+     "title": "Warszawski Festiwal Piwa",
+     "url": "https://warszawskifestiwalpiwa.pl/",
+     "place": "Stadion Legii",
+     "start": "2027-03-11",
+     "end": "2027-03-13",
+     "id": "drinks-5",
+     "title_zh": "华沙啤酒节"
+    }
+   ]
+  },
+  {
+   "id": "edu_protest",
+   "name": "教育与科研界 · 抗议公告",
+   "group": "protest",
+   "kind": "list",
+   "home": "https://www.solidarnosc.org.pl/ksn/",
+   "lang": "pl",
+   "status": "idle",
+   "error": null,
+   "items": []
+  }
+ ],
+ "watch": [
+  {
+   "id": "utopias",
+   "name": "《变态者乌托邦指南》The Pervert's Guide to Utopias",
+   "link": "https://en.wikipedia.org/wiki/The_Pervert%27s_Guide_to_Utopias",
+   "asof": "2026-11-04",
+   "note": "Sophie Fiennes 执导、Žižek「变态者指南」三部曲的终章，133 分钟。9 月 7 日在威尼斯（非竞赛）首映，之后在多伦多、汉堡、雅典、圣保罗、里斯本 Doclisboa 等影展放映；11 月 14、16 日在纽约 DOC NYC 美国首映。还没有在任何流媒体上线，JustWatch 波兰区没有条目；波兰发行方和华沙排片都未公布。",
+   "sources": [
+    [
+     "维基百科",
+     "https://en.wikipedia.org/wiki/The_Pervert%27s_Guide_to_Utopias"
+    ],
+    [
+     "DOC NYC",
+     "https://www.docnyc.net/film/the-perverts-guide-to-utopias/"
+    ],
+    [
+     "Hollywood Reporter",
+     "https://www.hollywoodreporter.com/movies/movie-news/slavoj-zizek-perverts-guide-to-utopias-exclusive-trailer-1236687802/"
+    ]
+   ],
+   "checked": [
+    {
+     "name": "Muranów 排片",
+     "url": "https://kinomuranow.pl/repertuar",
+     "ok": true
+    },
+    {
+     "name": "Muranów 即将上映",
+     "url": "https://kinomuranow.pl/zapowiedzi",
+     "ok": true
+    },
+    {
+     "name": "Kinoteka 排片",
+     "url": "https://kinoteka.pl/repertuar/",
+     "ok": true
+    },
+    {
+     "name": "Iluzjon 排片",
+     "url": "https://www.iluzjon.fn.org.pl/repertuar.html",
+     "ok": true
+    },
+    {
+     "name": "Kino Elektronik",
+     "url": "https://kinoelektronik.pl/",
+     "ok": true
+    },
+    {
+     "name": "Kino Kultura",
+     "url": "https://www.kinokultura.pl/",
+     "ok": true
+    },
+    {
+     "name": "Kino Amondo",
+     "url": "https://kinoamondo.pl/",
+     "ok": true
+    },
+    {
+     "name": "Against Gravity 片单",
+     "url": "https://againstgravity.pl/filmy/",
+     "ok": true
+    },
+    {
+     "name": "Millennium Docs Against Gravity",
+     "url": "https://mdag.pl/",
+     "ok": true
+    }
+   ],
+   "hits": []
+  }
+ ]
+}
